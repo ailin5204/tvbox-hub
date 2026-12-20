@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:31:09+00:00",
+  "generated_at": "2026-12-20T17:35:52+00:00",
   "active_feed": {
     "id": "wangerxiao",
     "name": "王二小-主源",
@@ -16,10 +16,9 @@
     "full_sites": 106,
     "lite_sites": 20,
     "ios_sites": 7,
-    "fourk_sites": 23,
+    "fourk_sites": 19,
     "tv_sites": 88,
     "mobile_sites": 7,
-    "chulian_sites": 94,
     "fast_sites": 15,
     "upstreams": 6,
     "healed": 0

@@ -25,15 +25,6 @@
       "enabled": true
     },
     {
-      "id": "chulian",
-      "name": "初恋-4K合集",
-      "url": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/api.json?ref=master",
-      "priority": 72,
-      "role": "fallback",
-      "cache_path": "feeds/cache/chulian.json",
-      "enabled": true
-    },
-    {
       "id": "laoliubei",
       "name": "老刘备",
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
