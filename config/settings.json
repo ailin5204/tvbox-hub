@@ -11,6 +11,7 @@
   "default_keyword": "斗罗",
   "probe_timeout": 8,
   "speed_test": true,
+  "require_direct_api": true,
   "require_speed": false,
   "min_speed_mbps": 0.5,
   "gateway": {

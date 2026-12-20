@@ -120,8 +120,8 @@ def extract_first_play_url(item: Dict[str, Any]) -> Optional[str]:
     return None
 
 
-def speed_probe(url: str, timeout: float = 6.0) -> Tuple[float, str]:
-    """Fetch the first 256 KiB of a stream and return (Mbps, note)."""
+def speed_probe(url: str, timeout: float = 6.0) -> Tuple[float, str, bool]:
+    """Fetch the first 256 KiB of a stream and return (Mbps, note, is_direct)."""
     t0 = time.monotonic()
     r = http_request(
         url,
@@ -131,10 +131,22 @@ def speed_probe(url: str, timeout: float = 6.0) -> Tuple[float, str]:
     )
     secs = max(time.monotonic() - t0, 0.001)
     body = r.get("body") or b""
-    if not r["ok"] or len(body) < 16 * 1024:
-        return 0.0, f"speed_probe failed: status={r['status']} err={r['error']}"
+    ct = str((r.get("headers") or {}).get("Content-Type") or "").lower()
+    path = url.lower().split("?", 1)[0]
+    is_direct = bool(
+        "mpegurl" in ct
+        or "video/" in ct
+        or path.endswith((".m3u8", ".mp4", ".flv", ".mkv", ".ts"))
+        or body[:7] == b"#EXTM3U"
+    )
+    if not r["ok"]:
+        return 0.0, f"speed_probe failed: status={r['status']} err={r['error']}", is_direct
+    if body[:7] == b"#EXTM3U":
+        return 0.0, "HLS playlist direct", True
+    if len(body) < 16 * 1024 or not is_direct:
+        return 0.0, f"not direct video: status={r['status']} ct={ct[:40]} bytes={len(body)}", is_direct
     mbps = (len(body) * 8.0) / 1_000_000.0 / secs
-    return round(mbps, 2), f"sampled {len(body)}B in {int(secs * 1000)}ms"
+    return round(mbps, 2), f"sampled {len(body)}B in {int(secs * 1000)}ms", True
 
 
 def maccms_query(base: str, params: Dict[str, Any], timeout: float) -> Tuple[Optional[Dict[str, Any]], Dict[str, Any]]:
@@ -183,13 +195,17 @@ def test_maccms(probe: Dict[str, Any], timeout: float, settings: Dict[str, Any])
                 latency_ms = int(meta.get("elapsed_ms") or 0)
                 speed_mbps = 0.0
                 speed_note = "not tested"
+                direct_play = False
                 play_url = None
                 for item in items[:5]:
                     play_url = extract_first_play_url(item)
                     if play_url:
                         break
                 if probe.get("speed_test", True) and play_url:
-                    speed_mbps, speed_note = speed_probe(play_url, timeout=min(6.0, timeout))
+                    speed_mbps, speed_note, direct_play = speed_probe(play_url, timeout=min(6.0, timeout))
+                elif play_url:
+                    # Even when speed testing is off, classify HTML player pages vs direct streams.
+                    _, speed_note, direct_play = speed_probe(play_url, timeout=min(6.0, timeout))
                 require_speed = bool(probe.get("require_speed", settings.get("require_speed", False)))
                 min_speed = float(settings.get("min_speed_mbps", 0.5))
                 if require_speed and speed_mbps < min_speed:
@@ -214,6 +230,7 @@ def test_maccms(probe: Dict[str, Any], timeout: float, settings: Dict[str, Any])
                     "score": round(score, 2),
                     "sample": str(items[0].get("vod_name") or "")[:80],
                     "play_url": bool(play_url),
+                    "direct_play": bool(direct_play),
                     "error": None,
                 }
     return {
@@ -306,6 +323,7 @@ def check_module(mod: Dict[str, Any], active_spider: Optional[str], feed_map: Di
                 "latency_ms": res.get("latency_ms"),
                 "speed_mbps": res.get("speed_mbps"),
                 "speed_note": res.get("speed_note"),
+                "direct_play": bool(res.get("direct_play", False)),
                 "score": res.get("score"),
                 "sample": res.get("sample"),
                 "healed": idx > 0,

@@ -168,6 +168,10 @@ def select_modules(
             if speed > 0 and speed < min_speed:
                 skipped.append({"id": mid, "reason": f"slow speed={speed}"})
                 continue
+            require_direct = bool(settings.get("require_direct_api", True))
+            if require_direct and not bool(h.get("direct_play", False)):
+                skipped.append({"id": mid, "reason": "non-direct play url (needs parser)"})
+                continue
 
         entry = {
             "id": mid,
