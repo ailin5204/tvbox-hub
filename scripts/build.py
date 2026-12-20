@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
-from common import ROOT, load_json, now_iso, save_json
+from common import ROOT, http_request, load_json, now_iso, save_json
 
 SETTINGS_FILE = ROOT / "config" / "settings.json"
 BASE_FILE = ROOT / "config" / "base.json"
@@ -321,6 +321,12 @@ def main() -> int:
     lite_entries = entries
     gateway = settings.get("gateway") or {}
     gateway_site = None
+    if gateway.get("enabled", True) and gateway.get("public_url"):
+        public = str(gateway["public_url"]).rstrip("/")
+        gw_health = http_request(public + "/healthz", timeout=4, max_bytes=4096)
+        if not (gw_health.get("ok") and b"tvbox-hub-gateway" in (gw_health.get("body") or b"")):
+            print(f"[build] gateway health check failed, skipping {public}: {gw_health.get('error')}")
+            gateway = {}
     if gateway.get("enabled", True) and gateway.get("public_url"):
         public = str(gateway["public_url"]).rstrip("/")
         gateway_site = {

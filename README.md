@@ -59,6 +59,14 @@ http://<host>:18140/api.php/provide/vod/?ac=detail&ids=...
 
 把网关公网地址配到 `config/settings.json` 的 `gateway.public_url`，`build.py` 会自动把聚合站加进订阅第一位。
 
+当前临时公网网关（Cloudflare quick tunnel，容器或隧道重启后会变化）：
+
+```
+https://disposal-constraints-safer-appreciate.trycloudflare.com/api.php/provide/vod/
+```
+
+`build.py` 发布前会请求 `/healthz`，网关不可达时自动跳过，不会把坏地址写进订阅。
+
 ## 配置订阅地址
 
 本仓库已绑定到 GitHub `ailin5204/tvbox-hub`，配置如下：
