@@ -1,0 +1,18 @@
+[build]
+  publish = "."
+
+[[edge_functions]]
+  path = "/api.php/provide/vod"
+  function = "gateway"
+
+[[edge_functions]]
+  path = "/api.php/provide/vod/*"
+  function = "gateway"
+
+[[edge_functions]]
+  path = "/healthz"
+  function = "gateway"
+
+[[edge_functions]]
+  path = "/api"
+  function = "gateway"
