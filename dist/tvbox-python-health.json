@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:46:47+00:00",
+  "generated_at": "2026-12-20T16:47:42+00:00",
   "repos": [
     {
       "name": "tvbox_share_new",
@@ -27,31 +27,13 @@
     }
   ],
   "sites": {
-    "py_9": {
-      "name": "TOPTV",
+    "py_1": {
+      "name": "4567影视",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_9.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_1.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 443,
-      "error": null
-    },
-    "py_7": {
-      "name": "MF",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_7.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 486,
-      "error": null
-    },
-    "py_5": {
-      "name": "82dj",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_5.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 509,
+      "elapsed_ms": 104,
       "error": null
     },
     "py_10": {
@@ -60,43 +42,16 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_10.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 469,
+      "elapsed_ms": 103,
       "error": null
     },
-    "py_0": {
-      "name": "1905影院",
+    "py_9": {
+      "name": "TOPTV",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_0.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_9.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 619,
-      "error": null
-    },
-    "py_1": {
-      "name": "4567影视",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_1.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 673,
-      "error": null
-    },
-    "py_2": {
-      "name": "4K影视",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_2.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 680,
-      "error": null
-    },
-    "py_6": {
-      "name": "DJ多多 (1)",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_6.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 655,
+      "elapsed_ms": 104,
       "error": null
     },
     "py_3": {
@@ -105,25 +60,25 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_3.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 696,
+      "elapsed_ms": 113,
       "error": null
     },
-    "py_8": {
-      "name": "Sparkle里面的山楂",
+    "py_6": {
+      "name": "DJ多多 (1)",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_8.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_6.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 644,
+      "elapsed_ms": 190,
       "error": null
     },
-    "lzi": {
-      "name": "量子资源",
+    "py_5": {
+      "name": "82dj",
       "repo": "tvbox_share_new",
-      "url": "https://cj.lziapi.com/api.php/provide/vod/",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_5.py",
       "ok": true,
-      "status": 200,
-      "elapsed_ms": 781,
+      "status": 206,
+      "elapsed_ms": 193,
       "error": null
     },
     "py_4": {
@@ -132,79 +87,43 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_4.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 776,
+      "elapsed_ms": 197,
       "error": null
     },
-    "py_13": {
-      "name": "七星短剧",
+    "py_7": {
+      "name": "MF",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_13.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_7.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 485,
+      "elapsed_ms": 196,
       "error": null
     },
-    "py_12": {
-      "name": "一起看",
+    "py_8": {
+      "name": "Sparkle里面的山楂",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_12.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_8.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 641,
+      "elapsed_ms": 197,
       "error": null
     },
-    "py_21": {
-      "name": "剧圈",
+    "py_0": {
+      "name": "1905影院",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_21.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_0.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 452,
+      "elapsed_ms": 206,
       "error": null
     },
-    "py_17": {
-      "name": "八戒影视",
+    "py_2": {
+      "name": "4K影视",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_17.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_2.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 555,
-      "error": null
-    },
-    "py_14": {
-      "name": "七猫",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_14.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 744,
-      "error": null
-    },
-    "py_20": {
-      "name": "农民影视",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_20.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 608,
-      "error": null
-    },
-    "py_22": {
-      "name": "华数TV",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_22.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 558,
-      "error": null
-    },
-    "py_18": {
-      "name": "共和国动漫",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_18.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 723,
+      "elapsed_ms": 216,
       "error": null
     },
     "py_11": {
@@ -213,16 +132,16 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_11.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 928,
+      "elapsed_ms": 115,
       "error": null
     },
-    "py_19": {
-      "name": "共青春",
+    "py_12": {
+      "name": "一起看",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_19.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_12.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 785,
+      "elapsed_ms": 113,
       "error": null
     },
     "py_16": {
@@ -231,7 +150,61 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_16.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 845,
+      "elapsed_ms": 105,
+      "error": null
+    },
+    "py_13": {
+      "name": "七星短剧",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_13.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 190,
+      "error": null
+    },
+    "py_14": {
+      "name": "七猫",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_14.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 190,
+      "error": null
+    },
+    "py_18": {
+      "name": "共和国动漫",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_18.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 106,
+      "error": null
+    },
+    "py_20": {
+      "name": "农民影视",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_20.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 105,
+      "error": null
+    },
+    "py_22": {
+      "name": "华数TV",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_22.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 106,
+      "error": null
+    },
+    "py_21": {
+      "name": "剧圈",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_21.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 119,
       "error": null
     },
     "py_15": {
@@ -240,16 +213,25 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_15.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 914,
+      "elapsed_ms": 194,
       "error": null
     },
-    "py_23": {
-      "name": "听友音乐",
+    "py_19": {
+      "name": "共青春",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_23.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_19.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 662,
+      "elapsed_ms": 192,
+      "error": null
+    },
+    "py_17": {
+      "name": "八戒影视",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_17.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 200,
       "error": null
     },
     "py_24": {
@@ -258,70 +240,7 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_24.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 565,
-      "error": null
-    },
-    "py_25": {
-      "name": "多多",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_25.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 554,
-      "error": null
-    },
-    "py_26": {
-      "name": "天寒影视",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_26.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 617,
-      "error": null
-    },
-    "py_27": {
-      "name": "好看短剧",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_27.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 600,
-      "error": null
-    },
-    "py_29": {
-      "name": "巨量",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_29.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 560,
-      "error": null
-    },
-    "py_33": {
-      "name": "星海music",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_33.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 459,
-      "error": null
-    },
-    "py_31": {
-      "name": "影巢",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_31.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 585,
-      "error": null
-    },
-    "py_34": {
-      "name": "星辰",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_34.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 550,
+      "elapsed_ms": 107,
       "error": null
     },
     "py_28": {
@@ -330,7 +249,34 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_28.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 916,
+      "elapsed_ms": 102,
+      "error": null
+    },
+    "py_26": {
+      "name": "天寒影视",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_26.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 112,
+      "error": null
+    },
+    "py_27": {
+      "name": "好看短剧",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_27.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 113,
+      "error": null
+    },
+    "py_23": {
+      "name": "听友音乐",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_23.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 217,
       "error": null
     },
     "py_32": {
@@ -339,7 +285,25 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_32.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 752,
+      "elapsed_ms": 99,
+      "error": null
+    },
+    "py_31": {
+      "name": "影巢",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_31.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 109,
+      "error": null
+    },
+    "py_25": {
+      "name": "多多",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_25.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 195,
       "error": null
     },
     "py_35": {
@@ -348,16 +312,25 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_35.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 606,
+      "elapsed_ms": 97,
       "error": null
     },
-    "py_30": {
-      "name": "开心影院",
+    "py_33": {
+      "name": "星海music",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_30.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_33.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 899,
+      "elapsed_ms": 113,
+      "error": null
+    },
+    "py_29": {
+      "name": "巨量",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_29.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 193,
       "error": null
     },
     "py_36": {
@@ -366,25 +339,25 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_36.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 628,
+      "elapsed_ms": 107,
       "error": null
     },
-    "py_37": {
-      "name": "柯南",
+    "py_30": {
+      "name": "开心影院",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_37.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_30.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 629,
+      "elapsed_ms": 213,
       "error": null
     },
-    "py_38": {
-      "name": "毒舌短剧",
+    "py_34": {
+      "name": "星辰",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_38.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_34.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 576,
+      "elapsed_ms": 190,
       "error": null
     },
     "py_40": {
@@ -393,25 +366,7 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_40.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 567,
-      "error": null
-    },
-    "py_41": {
-      "name": "爱看机器人",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_41.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 623,
-      "error": null
-    },
-    "py_42": {
-      "name": "玛丽影视",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_42.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 649,
+      "elapsed_ms": 104,
       "error": null
     },
     "py_44": {
@@ -420,7 +375,7 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_44.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 559,
+      "elapsed_ms": 101,
       "error": null
     },
     "py_43": {
@@ -429,25 +384,16 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_43.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 646,
+      "elapsed_ms": 106,
       "error": null
     },
-    "py_49": {
-      "name": "短剧聚合",
+    "py_37": {
+      "name": "柯南",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_49.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_37.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 444,
-      "error": null
-    },
-    "py_47": {
-      "name": "看看鸭",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_47.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 568,
+      "elapsed_ms": 200,
       "error": null
     },
     "py_46": {
@@ -456,7 +402,52 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_46.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 703,
+      "elapsed_ms": 98,
+      "error": null
+    },
+    "py_38": {
+      "name": "毒舌短剧",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_38.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 192,
+      "error": null
+    },
+    "py_47": {
+      "name": "看看鸭",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_47.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 104,
+      "error": null
+    },
+    "py_41": {
+      "name": "爱看机器人",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_41.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 191,
+      "error": null
+    },
+    "py_42": {
+      "name": "玛丽影视",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_42.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 193,
+      "error": null
+    },
+    "py_49": {
+      "name": "短剧聚合",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_49.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 112,
       "error": null
     },
     "py_51": {
@@ -465,52 +456,7 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_51.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 593,
-      "error": null
-    },
-    "py_45": {
-      "name": "番茄tv",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_45.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 853,
-      "error": null
-    },
-    "py_52": {
-      "name": "红果影视",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_52.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 648,
-      "error": null
-    },
-    "py_53": {
-      "name": "耐看点播",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_53.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 656,
-      "error": null
-    },
-    "py_54": {
-      "name": "芭蕉剧场",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_54.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 574,
-      "error": null
-    },
-    "py_48": {
-      "name": "短剧",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_48.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 931,
+      "elapsed_ms": 101,
       "error": null
     },
     "py_55": {
@@ -519,25 +465,16 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_55.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 656,
+      "elapsed_ms": 106,
       "error": null
     },
-    "py_50": {
-      "name": "稀饭动漫",
+    "py_48": {
+      "name": "短剧",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_50.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_48.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 899,
-      "error": null
-    },
-    "py_56": {
-      "name": "迷你影视(1)",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_56.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 650,
+      "elapsed_ms": 185,
       "error": null
     },
     "py_57": {
@@ -546,25 +483,25 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_57.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 530,
+      "elapsed_ms": 109,
       "error": null
     },
-    "py_60": {
-      "name": "青橙影视",
+    "py_50": {
+      "name": "稀饭动漫",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_60.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_50.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 424,
+      "elapsed_ms": 192,
       "error": null
     },
-    "py_59": {
-      "name": "闪电影视",
+    "py_52": {
+      "name": "红果影视",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_59.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_52.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 546,
+      "elapsed_ms": 196,
       "error": null
     },
     "py_58": {
@@ -573,34 +510,43 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_58.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 673,
+      "elapsed_ms": 106,
       "error": null
     },
-    "py_66": {
-      "name": "鬼片之家",
+    "py_53": {
+      "name": "耐看点播",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_66.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_53.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 375,
+      "elapsed_ms": 195,
       "error": null
     },
-    "py_65": {
-      "name": "首映网",
+    "py_45": {
+      "name": "番茄tv",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_65.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_45.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 447,
+      "elapsed_ms": 320,
       "error": null
     },
-    "py_68": {
-      "name": "黑夜影院",
+    "py_54": {
+      "name": "芭蕉剧场",
       "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_68.py",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_54.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 447,
+      "elapsed_ms": 208,
+      "error": null
+    },
+    "py_60": {
+      "name": "青橙影视",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_60.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 106,
       "error": null
     },
     "py_61": {
@@ -609,16 +555,7 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_61.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 695,
-      "error": null
-    },
-    "py_63": {
-      "name": "飞快",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_63.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 613,
+      "elapsed_ms": 108,
       "error": null
     },
     "py_62": {
@@ -627,7 +564,70 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_62.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 736,
+      "elapsed_ms": 102,
+      "error": null
+    },
+    "py_56": {
+      "name": "迷你影视(1)",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_56.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 217,
+      "error": null
+    },
+    "py_59": {
+      "name": "闪电影视",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_59.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 194,
+      "error": null
+    },
+    "py_63": {
+      "name": "飞快",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_63.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 115,
+      "error": null
+    },
+    "lzi": {
+      "name": "量子资源",
+      "repo": "tvbox_share_new",
+      "url": "https://cj.lziapi.com/api.php/provide/vod/",
+      "ok": true,
+      "status": 200,
+      "elapsed_ms": 926,
+      "error": null
+    },
+    "py_66": {
+      "name": "鬼片之家",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_66.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 105,
+      "error": null
+    },
+    "py_65": {
+      "name": "首映网",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_65.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 112,
+      "error": null
+    },
+    "py_68": {
+      "name": "黑夜影院",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_68.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 103,
       "error": null
     },
     "py_67": {
@@ -636,142 +636,7 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_67.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 571,
-      "error": null
-    },
-    "py_64": {
-      "name": "饭搭子",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_64.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 934,
-      "error": null
-    },
-    "py_72": {
-      "name": "[4K]咕噜",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_72.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 621,
-      "error": null
-    },
-    "py_71": {
-      "name": "[4K]云播",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_71.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 707,
-      "error": null
-    },
-    "py_74": {
-      "name": "[4K]枫叶",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_74.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 569,
-      "error": null
-    },
-    "py_73": {
-      "name": "[4K]影探",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_73.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 719,
-      "error": null
-    },
-    "2kzy": {
-      "name": "2K影视",
-      "repo": "tvbox_perfect",
-      "url": "https://api.1080pzy.com/api.php/provide/vod/",
-      "ok": false,
-      "status": 0,
-      "elapsed_ms": 135,
-      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    "py_75": {
-      "name": "[4K]河豚",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_75.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 665,
-      "error": null
-    },
-    "py_77": {
-      "name": "ᵀ⁴TT",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_77.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 650,
-      "error": null
-    },
-    "py_733822": {
-      "name": "真狼影视",
-      "repo": "tvbox2026",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox2026@main/%E7%9C%9F%E7%8B%BC%E5%BD%B1%E8%A7%86.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 623,
-      "error": null
-    },
-    "bfzy": {
-      "name": "暴风资源",
-      "repo": "tvbox_perfect",
-      "url": "https://bfzyapi.com/api.php/provide/vod/",
-      "ok": true,
-      "status": 200,
-      "elapsed_ms": 130,
-      "error": null
-    },
-    "py_875085": {
-      "name": "咕噜咕噜4K",
-      "repo": "tvbox2026",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox2026@main/%E5%92%95%E5%99%9C%E5%92%95%E5%99%9C4K.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 699,
-      "error": null
-    },
-    "py_76": {
-      "name": "[4K]片帝",
-      "repo": "tvbox_share_new",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_76.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 897,
-      "error": null
-    },
-    "py_237217": {
-      "name": "TT",
-      "repo": "tvbox2026",
-      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox2026@main/TT.py",
-      "ok": true,
-      "status": 206,
-      "elapsed_ms": 551,
-      "error": null
-    },
-    "hongniu": {
-      "name": "红牛资源(高码)",
-      "repo": "tvbox_perfect",
-      "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "ok": true,
-      "status": 200,
-      "elapsed_ms": 313,
-      "error": null
-    },
-    "ffzy": {
-      "name": "非凡资源",
-      "repo": "tvbox_perfect",
-      "url": "http://cj.ffzyapi.com/api.php/provide/vod/",
-      "ok": true,
-      "status": 200,
-      "elapsed_ms": 632,
+      "elapsed_ms": 110,
       "error": null
     },
     "py_69": {
@@ -780,7 +645,7 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_69.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 2281,
+      "elapsed_ms": 96,
       "error": null
     },
     "py_70": {
@@ -789,7 +654,124 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_70.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 2253,
+      "elapsed_ms": 106,
+      "error": null
+    },
+    "py_71": {
+      "name": "[4K]云播",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_71.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 102,
+      "error": null
+    },
+    "py_73": {
+      "name": "[4K]影探",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_73.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 101,
+      "error": null
+    },
+    "py_64": {
+      "name": "饭搭子",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_64.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 207,
+      "error": null
+    },
+    "py_75": {
+      "name": "[4K]河豚",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_75.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 106,
+      "error": null
+    },
+    "2kzy": {
+      "name": "2K影视",
+      "repo": "tvbox_perfect",
+      "url": "https://api.1080pzy.com/api.php/provide/vod/",
+      "ok": false,
+      "status": 0,
+      "elapsed_ms": 42,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    "py_733822": {
+      "name": "真狼影视",
+      "repo": "tvbox2026",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox2026@main/%E7%9C%9F%E7%8B%BC%E5%BD%B1%E8%A7%86.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 119,
+      "error": null
+    },
+    "py_72": {
+      "name": "[4K]咕噜",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_72.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 201,
+      "error": null
+    },
+    "py_76": {
+      "name": "[4K]片帝",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_76.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 194,
+      "error": null
+    },
+    "py_74": {
+      "name": "[4K]枫叶",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_74.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 200,
+      "error": null
+    },
+    "py_77": {
+      "name": "ᵀ⁴TT",
+      "repo": "tvbox_share_new",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox_share_new@main/source_77.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 203,
+      "error": null
+    },
+    "py_875085": {
+      "name": "咕噜咕噜4K",
+      "repo": "tvbox2026",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox2026@main/%E5%92%95%E5%99%9C%E5%92%95%E5%99%9C4K.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 201,
+      "error": null
+    },
+    "hongniu": {
+      "name": "红牛资源(高码)",
+      "repo": "tvbox_perfect",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "ok": true,
+      "status": 200,
+      "elapsed_ms": 126,
+      "error": null
+    },
+    "py_237217": {
+      "name": "TT",
+      "repo": "tvbox2026",
+      "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox2026@main/TT.py",
+      "ok": true,
+      "status": 206,
+      "elapsed_ms": 208,
       "error": null
     },
     "yingtan4k": {
@@ -798,7 +780,25 @@
       "url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox2026@main/%E5%BD%B1%E6%8E%A24K-%E7%BB%88%E6%9E%81%E8%9E%8D%E5%90%88%E7%89%88.py",
       "ok": true,
       "status": 206,
-      "elapsed_ms": 1874,
+      "elapsed_ms": 394,
+      "error": null
+    },
+    "bfzy": {
+      "name": "暴风资源",
+      "repo": "tvbox_perfect",
+      "url": "https://bfzyapi.com/api.php/provide/vod/",
+      "ok": true,
+      "status": 200,
+      "elapsed_ms": 506,
+      "error": null
+    },
+    "ffzy": {
+      "name": "非凡资源",
+      "repo": "tvbox_perfect",
+      "url": "http://cj.ffzyapi.com/api.php/provide/vod/",
+      "ok": true,
+      "status": 200,
+      "elapsed_ms": 697,
       "error": null
     },
     "czzy": {
@@ -807,7 +807,7 @@
       "url": "http://www.czzy.tv/api.php/provide/vod/",
       "ok": false,
       "status": 404,
-      "elapsed_ms": 3411,
+      "elapsed_ms": 5758,
       "error": "HTTP 404"
     }
   },
