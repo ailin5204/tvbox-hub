@@ -14,7 +14,7 @@
   "min_speed_mbps": 0.5,
   "gateway": {
     "enabled": true,
-    "public_url": "",
+    "public_url": "https://disposal-constraints-safer-appreciate.trycloudflare.com",
     "site_name": "DSH 聚合",
     "site_key": "dsh_gateway"
   }

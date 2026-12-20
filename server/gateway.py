@@ -202,21 +202,24 @@ def aggregate_list(wd: str, pg: int) -> List[Dict[str, Any]]:
         return []
     collected: List[Tuple[int, Dict[str, Any], Dict[str, Any]]] = []
     max_workers = min(8, len(upstreams))
-    with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as ex:
-        futs = {}
-        for idx, up in enumerate(upstreams):
-            futs[ex.submit(query_upstream, up, wd=wd, pg=pg, timeout=2.2)] = (idx, up)
-        try:
-            for fut in concurrent.futures.as_completed(futs, timeout=2.6):
-                idx, up = futs[fut]
-                try:
-                    res = fut.result()
-                except Exception as e:
-                    res = {"ok": False, "items": [], "error": str(e)}
-                if res.get("ok") and res.get("items"):
-                    collected.append((idx, up, res))
-        except concurrent.futures.TimeoutError:
-            pass
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=max_workers)
+    futs = {}
+    for idx, up in enumerate(upstreams):
+        futs[ex.submit(query_upstream, up, wd=wd, pg=pg, timeout=2.0)] = (idx, up)
+    try:
+        for fut in concurrent.futures.as_completed(futs, timeout=2.2):
+            idx, up = futs[fut]
+            try:
+                res = fut.result()
+            except Exception as e:
+                res = {"ok": False, "items": [], "error": str(e)}
+            if res.get("ok") and res.get("items"):
+                collected.append((idx, up, res))
+    except concurrent.futures.TimeoutError:
+        pass
+    finally:
+        # Do not wait for slow upstreams after the latency budget expires.
+        ex.shutdown(wait=False, cancel_futures=True)
     collected.sort(key=lambda x: x[0])
 
     merged: List[Dict[str, Any]] = []
@@ -270,19 +273,21 @@ def aggregate_detail(ids_param: str) -> List[Dict[str, Any]]:
     if not jobs:
         return []
     results: List[Tuple[int, Dict[str, Any], List[Dict[str, Any]]]] = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=min(6, len(jobs))) as ex:
-        futs = {ex.submit(query_upstream, up, ids=ids, timeout=4.0): (idx, up) for idx, (up, ids) in enumerate(jobs)}
-        try:
-            for fut in concurrent.futures.as_completed(futs, timeout=5.5):
-                idx, up = futs[fut]
-                try:
-                    res = fut.result()
-                except Exception:
-                    res = {"ok": False, "items": []}
-                if res.get("ok") and res.get("items"):
-                    results.append((idx, up, res["items"]))
-        except concurrent.futures.TimeoutError:
-            pass
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=min(6, len(jobs)))
+    futs = {ex.submit(query_upstream, up, ids=ids, timeout=4.0): (idx, up) for idx, (up, ids) in enumerate(jobs)}
+    try:
+        for fut in concurrent.futures.as_completed(futs, timeout=5.5):
+            idx, up = futs[fut]
+            try:
+                res = fut.result()
+            except Exception:
+                res = {"ok": False, "items": []}
+            if res.get("ok") and res.get("items"):
+                results.append((idx, up, res["items"]))
+    except concurrent.futures.TimeoutError:
+        pass
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
     results.sort(key=lambda x: x[0])
     out: List[Dict[str, Any]] = []
     seen = set()

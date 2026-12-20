@@ -199,6 +199,15 @@
   ],
   "sites": [
     {
+      "key": "dsh_gateway",
+      "name": "DSH 聚合",
+      "type": 1,
+      "api": "https://disposal-constraints-safer-appreciate.trycloudflare.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "虎牙",
       "name": "🐯虎牙采集",
       "type": 1,
@@ -520,15 +529,6 @@
       "name": "💓多多┃4K💓",
       "type": 3,
       "api": "csp_AiNewDuoDuoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "AiNewKuaiYing",
-      "name": "💓快影┃4K💓",
-      "type": 3,
-      "api": "csp_AiNewKuaiYingGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
