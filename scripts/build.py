@@ -384,6 +384,61 @@ def main() -> int:
     fourk_cfg: Dict[str, Any] = copy.deepcopy(cfg)
     fourk_cfg["sites"] = fourk_sites
 
+    # Extra full profile from another spider feed (e.g. 初恋 4K 合集).
+    feeds_state = load_json(STATE_FEEDS, {}) or {}
+    feed_by_id = {
+        f.get("id"): f
+        for f in feeds_state.get("feeds") or []
+        if isinstance(f, dict) and f.get("ok") and f.get("id")
+    }
+
+    def build_spider_profile(feed_id: str) -> Optional[Dict[str, Any]]:
+        f = feed_by_id.get(feed_id)
+        if not f or not f.get("spider_key"):
+            return None
+        p = copy.deepcopy(cfg)
+        for k in ("wallpaper", "logo", "parses", "lives", "rules", "ads", "doh", "headers", "flags", "ijk"):
+            if f.get(k):
+                p[k] = copy.deepcopy(f[k])
+        sv = choose_spider_value(f, settings)
+        if sv:
+            p["spider"] = sv
+        out_sites = []
+        used = set()
+        for _mid, mod in modules.items():
+            if not mod.get("enabled", True) or mod.get("type") != 3:
+                continue
+            cand = next((c for c in candidates_of(mod) if c.get("feed_id") == feed_id), None)
+            if not cand:
+                continue
+            tv = copy.deepcopy(cand.get("tvbox") or {})
+            key = str(tv.get("key") or "")
+            if not key or key in used:
+                continue
+            used.add(key)
+            out_sites.append(tv)
+        p["sites"] = out_sites
+        return p
+
+    chulian_cfg = build_spider_profile("chulian")
+    chulian_sites: List[Dict[str, Any]] = []
+    if chulian_cfg and chulian_cfg.get("sites"):
+        profile_sites = list(chulian_cfg["sites"])
+        if gateway_site:
+            profile_sites.insert(0, copy.deepcopy(gateway_site))
+        chulian_cfg["sites"] = profile_sites
+        chulian_sites = profile_sites
+        chulian_4k = []
+        for s in profile_sites:
+            if s.get("type") != 3:
+                continue
+            if str(s.get("group") or "").upper() == "4K" or fourk_pattern.search(str(s.get("name") or "")):
+                chulian_4k.append(copy.deepcopy(s))
+        selected_4k = ([copy.deepcopy(gateway_site)] if gateway_site else []) + chulian_4k
+        if selected_4k:
+            fourk_cfg = copy.deepcopy(chulian_cfg)
+            fourk_cfg["sites"] = selected_4k
+
     # TV compatibility config: drop 4K/HEVC-heavy sites that older TV decoders fail on.
     tv_sites = [
         copy.deepcopy(s)
@@ -403,6 +458,41 @@ def main() -> int:
     mobile_cfg: Dict[str, Any] = {
         "sites": [copy.deepcopy(s) for s in cfg["sites"] if s.get("type") == 1],
         "warningText": cfg.get("warningText", ""),
+    }
+
+    # Fast-start config: gateway + a few direct APIs + a few premium spider sites.
+    fast_sites: List[Dict[str, Any]] = []
+    if gateway_site:
+        fast_sites.append(copy.deepcopy(gateway_site))
+    fast_apis = [
+        copy.deepcopy(s)
+        for s in cfg["sites"]
+        if s.get("type") == 1 and (not gateway_key or s.get("key") != gateway_key)
+    ][:4]
+    fast_spiders = [
+        copy.deepcopy(s)
+        for s in cfg["sites"]
+        if s.get("type") == 3 and fourk_pattern.search(str(s.get("name") or ""))
+    ][:10]
+    if len(fast_spiders) < 6:
+        existing_keys = {s.get("key") for s in fast_spiders}
+        for s in cfg["sites"]:
+            if s.get("type") == 3 and s.get("key") not in existing_keys:
+                fast_spiders.append(copy.deepcopy(s))
+                existing_keys.add(s.get("key"))
+            if len(fast_spiders) >= 10:
+                break
+    fast_cfg: Dict[str, Any] = copy.deepcopy(cfg)
+    fast_cfg["sites"] = fast_sites + fast_apis + fast_spiders
+
+    repo_base = str(settings.get("repo_raw_base") or "").rstrip("/")
+    multi_cfg: Dict[str, Any] = {
+        "urls": [
+            {"name": "琳琳自用·快速启动", "url": f"{repo_base}/dist/tvbox-fast.json"},
+            {"name": "琳琳自用·标准", "url": f"{repo_base}/dist/tvbox.json"},
+            {"name": "琳琳自用·初恋4K", "url": f"{repo_base}/dist/tvbox-chulian.json"},
+            {"name": "琳琳自用·4K精选", "url": f"{repo_base}/dist/tvbox-4k.json"},
+        ]
     }
 
     # If there is a gateway entry, make sure it was not deduplicated out.
@@ -448,6 +538,10 @@ def main() -> int:
     save_json(DIST_DIR / "tvbox-4k.json", fourk_cfg)
     save_json(DIST_DIR / "tvbox-tv.json", tv_cfg)
     save_json(DIST_DIR / "tvbox-mobile.json", mobile_cfg)
+    save_json(DIST_DIR / "tvbox-fast.json", fast_cfg)
+    if chulian_cfg and chulian_sites:
+        save_json(DIST_DIR / "tvbox-chulian.json", chulian_cfg)
+    save_json(DIST_DIR / "tvbox-multi.json", multi_cfg)
     save_json(UPSTREAMS_FILE, {"generated_at": now_iso(), "upstreams": upstreams})
 
     # Health summary for the public dist folder.
@@ -468,6 +562,8 @@ def main() -> int:
             "fourk_sites": len(fourk_cfg["sites"]),
             "tv_sites": len(tv_cfg["sites"]),
             "mobile_sites": len(mobile_cfg["sites"]),
+            "chulian_sites": len(chulian_sites),
+            "fast_sites": len(fast_cfg["sites"]),
             "upstreams": len(upstreams),
             "healed": sum(1 for e in entries if e["healed"]),
         },
@@ -541,6 +637,8 @@ def main() -> int:
             "fourk_sites": len(fourk_cfg["sites"]),
             "tv_sites": len(tv_cfg["sites"]),
             "mobile_sites": len(mobile_cfg["sites"]),
+            "chulian_sites": len(chulian_sites),
+            "fast_sites": len(fast_cfg["sites"]),
             "upstreams": len(upstreams),
             "known_modules": len(modules),
             "selected_modules": entries_total,

@@ -51,6 +51,7 @@ def load_feeds() -> List[Dict[str, Any]]:
                 "url": str(f["url"]),
                 "priority": int(f.get("priority", 50)),
                 "role": str(f.get("role") or "fallback"),
+                "cache_path": str(f.get("cache_path") or ""),
             }
         )
     out.sort(key=lambda x: (-x["priority"], x["id"]))
@@ -59,6 +60,17 @@ def load_feeds() -> List[Dict[str, Any]]:
 
 def fetch_feed(feed: Dict[str, Any], timeout: float) -> Tuple[Dict[str, Any], List[Dict[str, Any]]]:
     data, meta = fetch_json(feed["url"], timeout=timeout)
+    cache_fallback = False
+    if not isinstance(data, dict) and feed.get("cache_path"):
+        cache_file = ROOT / feed["cache_path"]
+        if cache_file.exists():
+            try:
+                data = json.loads(cache_file.read_text(encoding="utf-8-sig"))
+                meta["ok"] = True
+                meta["error"] = None
+                cache_fallback = True
+            except Exception:
+                pass
     record = {
         "id": feed["id"],
         "name": feed["name"],
@@ -70,6 +82,7 @@ def fetch_feed(feed: Dict[str, Any], timeout: float) -> Tuple[Dict[str, Any], Li
         "http_status": meta.get("http_status"),
         "elapsed_ms": meta.get("elapsed_ms"),
         "error": meta.get("error"),
+        "cache_fallback": cache_fallback,
         "sha256": meta.get("sha256"),
         "sites_count": 0,
         "spider": "",
@@ -84,6 +97,8 @@ def fetch_feed(feed: Dict[str, Any], timeout: float) -> Tuple[Dict[str, Any], Li
         "ads": [],
         "doh": [],
         "headers": [],
+        "flags": [],
+        "ijk": [],
     }
     if not isinstance(data, dict):
         record["error"] = record["error"] or "not a JSON object"
@@ -112,6 +127,8 @@ def fetch_feed(feed: Dict[str, Any], timeout: float) -> Tuple[Dict[str, Any], Li
             "ads": data.get("ads") or [],
             "doh": data.get("doh") or [],
             "headers": data.get("headers") or [],
+            "flags": data.get("flags") or [],
+            "ijk": data.get("ijk") or [],
         }
     )
     return record, sites

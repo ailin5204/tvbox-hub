@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:24:55+00:00",
+  "generated_at": "2026-12-20T17:29:49+00:00",
   "feeds": [
     {
       "id": "wangerxiao",
@@ -7,11 +7,12 @@
       "url": "https://9280.kstore.space/wex.json",
       "priority": 100,
       "role": "primary",
-      "fetched_at": "2026-12-20T17:24:55+00:00",
+      "fetched_at": "2026-12-20T17:29:34+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 735,
+      "elapsed_ms": 835,
       "error": null,
+      "cache_fallback": false,
       "sha256": "658aab6b6741b47807f88d8d0a9d9098e15ec163af5c52db1b4e58e8f991d4d9",
       "sites_count": 98,
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
@@ -214,7 +215,9 @@
             "User-Agent": "bingcha/1.1 (mianfeifenxiang) "
           }
         }
-      ]
+      ],
+      "flags": [],
+      "ijk": []
     },
     {
       "id": "wangerxiao_vip",
@@ -222,11 +225,12 @@
       "url": "https://9280.kstore.vip/wex.json",
       "priority": 96,
       "role": "primary",
-      "fetched_at": "2026-12-20T17:24:55+00:00",
+      "fetched_at": "2026-12-20T17:29:34+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 717,
+      "elapsed_ms": 865,
       "error": null,
+      "cache_fallback": false,
       "sha256": "658aab6b6741b47807f88d8d0a9d9098e15ec163af5c52db1b4e58e8f991d4d9",
       "sites_count": 98,
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
@@ -429,7 +433,9 @@
             "User-Agent": "bingcha/1.1 (mianfeifenxiang) "
           }
         }
-      ]
+      ],
+      "flags": [],
+      "ijk": []
     },
     {
       "id": "wangerxiao_gh",
@@ -437,11 +443,12 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json",
       "priority": 88,
       "role": "primary",
-      "fetched_at": "2026-12-20T17:24:55+00:00",
+      "fetched_at": "2026-12-20T17:29:34+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 118,
+      "elapsed_ms": 94,
       "error": null,
+      "cache_fallback": false,
       "sha256": "6b98b76c9e3f7e63e051d400d7d78ac33baa8b1ed2396b0c9c317b8646d85b41",
       "sites_count": 97,
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
@@ -644,6 +651,377 @@
             "User-Agent": "bingcha/1.1 (mianfeifenxiang) "
           }
         }
+      ],
+      "flags": [],
+      "ijk": []
+    },
+    {
+      "id": "chulian",
+      "name": "初恋-4K合集",
+      "url": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/api.json?ref=master",
+      "priority": 72,
+      "role": "fallback",
+      "fetched_at": "2026-12-20T17:29:49+00:00",
+      "ok": true,
+      "http_status": 0,
+      "elapsed_ms": 15023,
+      "error": null,
+      "cache_fallback": true,
+      "sha256": null,
+      "sites_count": 93,
+      "spider": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/spider.jar?ref=master;md5;48c01f41f2295c2fae7ce86df4d5bd68",
+      "spider_url": "https://www.gitlink.org.cn/attachments/entries/get_file?download_url=https://www.gitlink.org.cn/api/cykj/cy/raw/spider.jar?ref=master",
+      "spider_md5": "48c01f41f2295c2fae7ce86df4d5bd68",
+      "spider_key": "48c01f41f2295c2fae7ce86df4d5bd68",
+      "wallpaper": "https://t.alcy.cc/pc",
+      "logo": "https://q1.qlogo.cn/g?b=qq&nk=1838555724&s=640",
+      "parses": [
+        {
+          "name": "4K解析",
+          "type": "1",
+          "url": "http://zhuimi.xn--v4q818bf34b.com/moyu/zhuimi?token=gKZXJs5f&url=",
+          "ext": {
+            "flag": [
+              "qq",
+              "腾讯",
+              "qiyi",
+              "爱奇艺",
+              "奇异",
+              "iqiyi",
+              "youku",
+              "优酷",
+              "bilibili",
+              "哔哩哔哩",
+              "yk",
+              "mgtv",
+              "芒果"
+            ]
+          }
+        },
+        {
+          "name": "极速解析",
+          "type": 0,
+          "url": "https://jx.xmflv.com/?url="
+        },
+        {
+          "name": "备用解析",
+          "type": 0,
+          "url": "https://jiexi.789jiexi.com/?url="
+        }
+      ],
+      "lives": [
+        {
+          "name": "直播1",
+          "type": "0",
+          "pass": true,
+          "url": "http://1.94.31.214/live/live9/dgtv.txt"
+        },
+        {
+          "name": "直播2",
+          "type": "0",
+          "pass": true,
+          "url": "https://raw.giteeusercontent.com/kent110/tv/raw/master/%E4%B8%8A%E6%B5%B7%E7%94%B5%E4%BF%A1.txt"
+        },
+        {
+          "name": "直播3",
+          "type": "0",
+          "pass": true,
+          "url": "https://16268.kstore.space/ylyq.txt"
+        },
+        {
+          "name": "直播4",
+          "type": "0",
+          "pass": true,
+          "url": "http://xiang.hyperphp.com/quan.txt"
+        },
+        {
+          "name": "直播5",
+          "type": "0",
+          "pass": true,
+          "url": "https://live.zbds.top/tv/iptv4.txt"
+        },
+        {
+          "name": "直播6",
+          "type": "0",
+          "pass": true,
+          "url": "https://gh-proxy.org/https://raw.githubusercontent.com/tianze889/dstvupn/refs/heads/main/tvupan.txt"
+        }
+      ],
+      "rules": [],
+      "ads": [
+        "mimg.0c1q0l.cn",
+        "www.googletagmanager.com",
+        "www.google-analytics.com",
+        "mc.usihnbcq.cn",
+        "mg.g1mm3d.cn",
+        "mscs.svaeuzh.cn",
+        "cnzz.hhttm.top",
+        "tp.vinuxhome.com",
+        "cnzz.mmstat.com",
+        "www.baihuillq.com",
+        "s23.cnzz.com",
+        "z3.cnzz.com",
+        "c.cnzz.com",
+        "stj.v1vo.top",
+        "z12.cnzz.com",
+        "img.mosflower.cn",
+        "tips.gamevvip.com",
+        "ehwe.yhdtns.com",
+        "xdn.cqqc3.com",
+        "www.jixunkyy.cn",
+        "sp.chemacid.cn",
+        "hm.baidu.com",
+        "s9.cnzz.com",
+        "z6.cnzz.com",
+        "um.cavuc.com",
+        "mav.mavuz.com",
+        "wofwk.aoidf3.com",
+        "z5.cnzz.com",
+        "xc.hubeijieshikj.cn",
+        "tj.tianwenhu.com",
+        "xg.gars57.cn",
+        "k.jinxiuzhilv.com",
+        "ppl.xunzhuo123.com",
+        "xomk.jiangjunmh.top",
+        "img.xunzhuo123.com",
+        "z1.cnzz.com",
+        "s13.cnzz.com",
+        "xg.huataisangao.cn",
+        "z7.cnzz.com",
+        "z2.cnzz.com",
+        "s96.cnzz.com",
+        "q11.cnzz.com",
+        "thy.dacedsfa.cn",
+        "xg.whsbpw.cn",
+        "s19.cnzz.com",
+        "z8.cnzz.com",
+        "s4.cnzz.com",
+        "f5w.as12df.top",
+        "www.92424.cn",
+        "k.wudejia.com",
+        "vivovip.mmszxc.top",
+        "qiu.xixiqiu.com",
+        "cdnjs.hnfenxun.com",
+        "cms.qdwght.com"
+      ],
+      "doh": [],
+      "headers": [],
+      "flags": [
+        "youku",
+        "qq",
+        "iqiyi",
+        "letv",
+        "sohu",
+        "tudou",
+        "pptv",
+        "mgtv",
+        "wasu",
+        "bilibili",
+        "cntv",
+        "xigua",
+        "douyin"
+      ],
+      "ijk": [
+        {
+          "group": "硬解码",
+          "options": [
+            {
+              "category": 4,
+              "name": "mediacodec",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-all-videos",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-hevc",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-auto-rotate",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-handle-resolution-change",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-sync",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "start-on-prepared",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "fflags",
+              "value": "fastseek"
+            },
+            {
+              "category": 4,
+              "name": "max-buffer-size",
+              "value": "5242880"
+            },
+            {
+              "category": 4,
+              "name": "packet-buffering",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "reconnect",
+              "value": "5"
+            },
+            {
+              "category": 4,
+              "name": "framedrop",
+              "value": "2"
+            },
+            {
+              "category": 2,
+              "name": "skip_loop_filter",
+              "value": "8"
+            },
+            {
+              "category": 2,
+              "name": "skip_frame",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "soundtouch",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "sync-audio",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "dns_cache_timeout",
+              "value": "600000"
+            },
+            {
+              "category": 4,
+              "name": "overlay-format",
+              "value": "842225234"
+            },
+            {
+              "category": 4,
+              "name": "enable-accurate-seek",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "opensles",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "group": "软解码",
+          "options": [
+            {
+              "category": 4,
+              "name": "mediacodec",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-hevc",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-auto-rotate",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-handle-resolution-change",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "start-on-prepared",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "fflags",
+              "value": "fastseek"
+            },
+            {
+              "category": 4,
+              "name": "max-buffer-size",
+              "value": "5242880"
+            },
+            {
+              "category": 4,
+              "name": "packet-buffering",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "reconnect",
+              "value": "5"
+            },
+            {
+              "category": 4,
+              "name": "framedrop",
+              "value": "2"
+            },
+            {
+              "category": 2,
+              "name": "skip_loop_filter",
+              "value": "16"
+            },
+            {
+              "category": 2,
+              "name": "skip_frame",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "soundtouch",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "sync-audio",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "dns_cache_timeout",
+              "value": "600000"
+            },
+            {
+              "category": 4,
+              "name": "overlay-format",
+              "value": "842225234"
+            },
+            {
+              "category": 4,
+              "name": "enable-accurate-seek",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "opensles",
+              "value": "0"
+            }
+          ]
+        }
       ]
     },
     {
@@ -652,11 +1030,12 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
       "priority": 70,
       "role": "fallback",
-      "fetched_at": "2026-12-20T17:24:55+00:00",
+      "fetched_at": "2026-12-20T17:29:34+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 156,
+      "elapsed_ms": 65,
       "error": null,
+      "cache_fallback": false,
       "sha256": "7b26d7925c1cd9f0c3778e9353f49692c6fede7311ae60b455104a3a11f6ba99",
       "sites_count": 234,
       "spider": "./fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
@@ -1469,7 +1848,9 @@
           ]
         }
       ],
-      "headers": []
+      "headers": [],
+      "flags": [],
+      "ijk": []
     },
     {
       "id": "xiaoma",
@@ -1477,11 +1858,12 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json",
       "priority": 64,
       "role": "fallback",
-      "fetched_at": "2026-12-20T17:24:55+00:00",
+      "fetched_at": "2026-12-20T17:29:34+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 91,
+      "elapsed_ms": 92,
       "error": null,
+      "cache_fallback": false,
       "sha256": "23588087368f92fdddb39701f906e5555a7279d17c056e8a9e6c54b0ebc3357c",
       "sites_count": 62,
       "spider": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c",
@@ -2141,7 +2523,232 @@
           ]
         }
       ],
-      "headers": []
+      "headers": [],
+      "flags": [
+        "youku",
+        "优酷",
+        "优 酷",
+        "优酷视频",
+        "qq",
+        "腾讯",
+        "腾 讯",
+        "腾讯视频",
+        "iqiyi",
+        "qiyi",
+        "奇艺",
+        "爱奇艺",
+        "爱 奇 艺",
+        "m1905",
+        "xigua",
+        "letv",
+        "leshi",
+        "乐视",
+        "乐 视",
+        "sohu",
+        "搜狐",
+        "搜 狐",
+        "搜狐视频",
+        "tudou",
+        "mgtv",
+        "芒果",
+        "imgo",
+        "芒果TV",
+        "芒 果 T V",
+        "bilibili",
+        "哔 哩",
+        "哔 哩 哔 哩",
+        "SPA",
+        "YuMi-vip",
+        "pptv",
+        "PPTV",
+        "ltnb",
+        "rx",
+        "SLYS4k",
+        "tucheng",
+        "BYGA",
+        "luanzi",
+        "dxzy",
+        "QEYSS",
+        "aliyun",
+        "AliS",
+        "122",
+        "chuangying",
+        "CL4K",
+        "xfyun",
+        "wuduzy",
+        "wasu",
+        "renrenmi",
+        "ppayun",
+        "haiwaikan",
+        "cool",
+        "dbm3u8",
+        "xmm",
+        "funshion",
+        "ruyi1080",
+        "ruyib1080"
+      ],
+      "ijk": [
+        {
+          "group": "软解码",
+          "options": [
+            {
+              "category": 4,
+              "name": "opensles",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "overlay-format",
+              "value": "842225234"
+            },
+            {
+              "category": 4,
+              "name": "framedrop",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "soundtouch",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "start-on-prepared",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "http-detect-range-support",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "fflags",
+              "value": "fastseek"
+            },
+            {
+              "category": 2,
+              "name": "skip_loop_filter",
+              "value": "48"
+            },
+            {
+              "category": 4,
+              "name": "reconnect",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "enable-accurate-seek",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-auto-rotate",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-handle-resolution-change",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-hevc",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "dns_cache_timeout",
+              "value": "600000000"
+            }
+          ]
+        },
+        {
+          "group": "硬解码",
+          "options": [
+            {
+              "category": 4,
+              "name": "opensles",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "overlay-format",
+              "value": "842225234"
+            },
+            {
+              "category": 4,
+              "name": "framedrop",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "soundtouch",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "start-on-prepared",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "http-detect-range-support",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "fflags",
+              "value": "fastseek"
+            },
+            {
+              "category": 2,
+              "name": "skip_loop_filter",
+              "value": "48"
+            },
+            {
+              "category": 4,
+              "name": "reconnect",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "enable-accurate-seek",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-auto-rotate",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-handle-resolution-change",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-hevc",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "dns_cache_timeout",
+              "value": "600000000"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "feimao",
@@ -2149,11 +2756,12 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
       "priority": 58,
       "role": "fallback",
-      "fetched_at": "2026-12-20T17:24:55+00:00",
+      "fetched_at": "2026-12-20T17:29:34+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 108,
+      "elapsed_ms": 75,
       "error": null,
+      "cache_fallback": false,
       "sha256": "9d36fde8c300376a1a1bbdbe722c0ed17d18ef55fd4e7601257d28c506c7ce41",
       "sites_count": 43,
       "spider": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58‎",
@@ -2435,7 +3043,9 @@
             "User-Agent": "okHttp/Mod-1.5.0.0"
           }
         }
-      ]
+      ],
+      "flags": [],
+      "ijk": []
     },
     {
       "id": "xiaohezi",
@@ -2443,11 +3053,12 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json",
       "priority": 54,
       "role": "fallback",
-      "fetched_at": "2026-12-20T17:24:55+00:00",
+      "fetched_at": "2026-12-20T17:29:34+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 141,
+      "elapsed_ms": 321,
       "error": null,
+      "cache_fallback": false,
       "sha256": "a5d80ce4d920952aa4aaf7182a7518e81bb49e7157b54e491179f3eece681c26",
       "sites_count": 54,
       "spider": "http://xhztv.top/xhz/Yoursmile.jar;md5;69DADB9A99A618EA9E2F4E2B92968E41",
@@ -2858,7 +3469,222 @@
           ]
         }
       ],
-      "headers": []
+      "headers": [],
+      "flags": [
+        "youku",
+        "qq",
+        "QQ",
+        "iqiyi",
+        "qiyi",
+        "letv",
+        "sohu",
+        "tudou",
+        "pptv",
+        "PPTV",
+        "mgtv",
+        "ltnb",
+        "rx",
+        "SLYS4k",
+        "BYGA",
+        "BYGB",
+        "luanzi",
+        "dxzy",
+        "QEYSS",
+        "aliyun",
+        "AliS",
+        "122",
+        "chuangying",
+        "CL4K",
+        "xfyun",
+        "wuduzy",
+        "wasu",
+        "bilibili",
+        "renrenmi",
+        "xmm",
+        "xigua",
+        "m1905",
+        "funshion",
+        "优酷",
+        "芒果",
+        "腾讯",
+        "爱奇艺",
+        "奇艺",
+        "哔哩哔哩",
+        "哔哩",
+        "西瓜视频",
+        "腾讯视频",
+        "奇艺视频",
+        "优酷视频",
+        "芒果视频",
+        "乐视视频",
+        "FY",
+        "fy",
+        "FeiYun",
+        "feiyun",
+        "飞云"
+      ],
+      "ijk": [
+        {
+          "group": "软解码",
+          "options": [
+            {
+              "category": 4,
+              "name": "opensles",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "overlay-format",
+              "value": "842225234"
+            },
+            {
+              "category": 4,
+              "name": "framedrop",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "soundtouch",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "start-on-prepared",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "http-detect-rangeupport",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "fflags",
+              "value": "fastseek"
+            },
+            {
+              "category": 2,
+              "name": "skip_loop_filter",
+              "value": "48"
+            },
+            {
+              "category": 4,
+              "name": "reconnect",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "enable-accurateeek",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-auto-rotate",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-handle-resolution-change",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-hevc",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "dns_cache_timeout",
+              "value": "600000000"
+            }
+          ]
+        },
+        {
+          "group": "硬解码",
+          "options": [
+            {
+              "category": 4,
+              "name": "opensles",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "overlay-format",
+              "value": "842225234"
+            },
+            {
+              "category": 4,
+              "name": "framedrop",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "soundtouch",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "start-on-prepared",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "http-detect-rangeupport",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "fflags",
+              "value": "fastseek"
+            },
+            {
+              "category": 2,
+              "name": "skip_loop_filter",
+              "value": "48"
+            },
+            {
+              "category": 4,
+              "name": "reconnect",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "enable-accurateeek",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-auto-rotate",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-handle-resolution-change",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-hevc",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "dns_cache_timeout",
+              "value": "600000000"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "4k",
@@ -2866,11 +3692,12 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
       "priority": 50,
       "role": "fallback",
-      "fetched_at": "2026-12-20T17:24:55+00:00",
+      "fetched_at": "2026-12-20T17:29:34+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 75,
+      "elapsed_ms": 43,
       "error": null,
+      "cache_fallback": false,
       "sha256": "35fe6927060dec7616a6378465032f741e5d3e049ec3d79f2b6d458d4467874d",
       "sites_count": 53,
       "spider": "https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2",
@@ -3502,7 +4329,242 @@
           ]
         }
       ],
-      "headers": []
+      "headers": [],
+      "flags": [
+        "youku",
+        "优酷",
+        "优 酷",
+        "优酷视频",
+        "qq",
+        "腾讯",
+        "腾 讯",
+        "腾讯视频",
+        "iqiyi",
+        "qiyi",
+        "奇艺",
+        "爱奇艺",
+        "爱 奇 艺",
+        "m1905",
+        "xigua",
+        "letv",
+        "leshi",
+        "乐视",
+        "乐 视",
+        "sohu",
+        "搜狐",
+        "搜 狐",
+        "搜狐视频",
+        "tudou",
+        "mgtv",
+        "芒果",
+        "imgo",
+        "芒果TV",
+        "芒 果 T V",
+        "bilibili",
+        "哔 哩",
+        "哔 哩 哔 哩",
+        "SPA",
+        "YuMi-vip",
+        "pptv",
+        "PPTV",
+        "ltnb",
+        "rx",
+        "SLYS4k",
+        "tucheng",
+        "BYGA",
+        "luanzi",
+        "dxzy",
+        "QEYSS",
+        "aliyun",
+        "AliS",
+        "122",
+        "chuangying",
+        "CL4K",
+        "xfyun",
+        "wuduzy",
+        "wasu",
+        "renrenmi",
+        "ppayun",
+        "haiwaikan",
+        "cool",
+        "dbm3u8",
+        "xmm",
+        "funshion",
+        "ruyi1080",
+        "ruyib1080"
+      ],
+      "ijk": [
+        {
+          "group": "软解码",
+          "options": [
+            {
+              "category": 4,
+              "name": "opensles",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "overlay-format",
+              "value": "842225234"
+            },
+            {
+              "category": 4,
+              "name": "framedrop",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "soundtouch",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "start-on-prepared",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "http-detect-range-support",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "fflags",
+              "value": "fastseek"
+            },
+            {
+              "category": 2,
+              "name": "skip_loop_filter",
+              "value": "48"
+            },
+            {
+              "category": 4,
+              "name": "reconnect",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "max-buffer-size",
+              "value": "5242880"
+            },
+            {
+              "category": 4,
+              "name": "enable-accurate-seek",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-auto-rotate",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-handle-resolution-change",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-hevc",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "dns_cache_timeout",
+              "value": "600000000"
+            }
+          ]
+        },
+        {
+          "group": "硬解码",
+          "options": [
+            {
+              "category": 4,
+              "name": "opensles",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "overlay-format",
+              "value": "842225234"
+            },
+            {
+              "category": 4,
+              "name": "framedrop",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "soundtouch",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "start-on-prepared",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "http-detect-range-support",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "fflags",
+              "value": "fastseek"
+            },
+            {
+              "category": 2,
+              "name": "skip_loop_filter",
+              "value": "48"
+            },
+            {
+              "category": 4,
+              "name": "reconnect",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "max-buffer-size",
+              "value": "5242880"
+            },
+            {
+              "category": 4,
+              "name": "enable-accurate-seek",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-auto-rotate",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-handle-resolution-change",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-hevc",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "dns_cache_timeout",
+              "value": "600000000"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "ouge",
@@ -3510,11 +4572,12 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
       "priority": 46,
       "role": "fallback",
-      "fetched_at": "2026-12-20T17:24:55+00:00",
+      "fetched_at": "2026-12-20T17:29:34+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 91,
+      "elapsed_ms": 29,
       "error": null,
+      "cache_fallback": false,
       "sha256": "f6710da9864e5401b5176b3ecfe5814a32c39f0e510f027befeb5a4e8b238641",
       "sites_count": 12,
       "spider": "https://ncstatic-file.clewm.net/rsrc/2026/0820/00/fabb11d153077bd3f42e017a99d88e9e.jpg;md5;445f75929716e42ffc40a31cec0f9fe0",
@@ -3688,9 +4751,172 @@
         "cms.qdwght.com"
       ],
       "doh": [],
-      "headers": []
+      "headers": [],
+      "flags": [],
+      "ijk": [
+        {
+          "group": "软解码",
+          "options": [
+            {
+              "category": 4,
+              "name": "opensles",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "overlay-format",
+              "value": "842225234"
+            },
+            {
+              "category": 4,
+              "name": "framedrop",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "soundtouch",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "start-on-prepared",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "http-detect-range-support",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "fflags",
+              "value": "fastseek"
+            },
+            {
+              "category": 2,
+              "name": "skip_loop_filter",
+              "value": "48"
+            },
+            {
+              "category": 4,
+              "name": "reconnect",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "enable-accurate-seek",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-auto-rotate",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-handle-resolution-change",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-hevc",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "dns_cache_timeout",
+              "value": "600000000"
+            }
+          ]
+        },
+        {
+          "group": "硬解码",
+          "options": [
+            {
+              "category": 4,
+              "name": "opensles",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "overlay-format",
+              "value": "842225234"
+            },
+            {
+              "category": 4,
+              "name": "framedrop",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "soundtouch",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "start-on-prepared",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "http-detect-range-support",
+              "value": "0"
+            },
+            {
+              "category": 1,
+              "name": "fflags",
+              "value": "fastseek"
+            },
+            {
+              "category": 2,
+              "name": "skip_loop_filter",
+              "value": "48"
+            },
+            {
+              "category": 4,
+              "name": "reconnect",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "enable-accurate-seek",
+              "value": "0"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-auto-rotate",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-handle-resolution-change",
+              "value": "1"
+            },
+            {
+              "category": 4,
+              "name": "mediacodec-hevc",
+              "value": "1"
+            },
+            {
+              "category": 1,
+              "name": "dns_cache_timeout",
+              "value": "600000000"
+            }
+          ]
+        }
+      ]
     }
   ],
-  "ok_feeds": 9,
-  "total_feeds": 9
+  "ok_feeds": 10,
+  "total_feeds": 10
 }
