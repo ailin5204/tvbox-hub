@@ -115,6 +115,14 @@
       "filterable": 0
     },
     {
+      "key": "暴風",
+      "name": "影视 | 暴風[直连]",
+      "type": 1,
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "changeable": 1
+    },
+    {
       "key": "电影天堂",
       "name": "️天堂┃采集",
       "type": 1,
@@ -124,14 +132,6 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 10
-    },
-    {
-      "key": "暴風",
-      "name": "影视 | 暴風[直连]",
-      "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "changeable": 1
     }
   ],
   "parses": [
