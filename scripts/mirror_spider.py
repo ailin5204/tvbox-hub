@@ -54,9 +54,11 @@ def main() -> int:
 
     added = 0
     for src in sources:
-        url = src.get("spider_url")
+        url = src.get("spider_url") or ""
         md5 = (src.get("spider_md5") or "").lower() or None
-        if not url:
+        if not isinstance(url, str) or not url.startswith(("http://", "https://")):
+            if url:
+                print(f"[mirror] skip non-http spider url for {src.get('feed_id')}: {url!r}")
             continue
         target = SPIDER_DIR / f"{md5}.jpg" if md5 else SPIDER_DIR / "spider.jpg"
         if target.exists() and md5 and md5_file(target) == md5:
@@ -78,7 +80,11 @@ def main() -> int:
             if p.exists():
                 data = p.read_bytes()
         if data is None:
-            r = http_request(url, timeout=args.timeout, max_bytes=32 * 1024 * 1024)
+            try:
+                r = http_request(url, timeout=args.timeout, max_bytes=32 * 1024 * 1024)
+            except Exception as e:
+                print(f"[mirror] download error {url}: {type(e).__name__}: {e}", file=sys.stderr)
+                r = {"ok": False, "error": str(e), "body": b""}
             if r["ok"]:
                 data = r["body"]
             else:

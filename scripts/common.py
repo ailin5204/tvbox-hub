@@ -62,7 +62,11 @@ def parse_spider_field(value: str) -> Tuple[str, Optional[str]]:
     md5 = None
     for i, part in enumerate(parts):
         if part.lower() == "md5" and i + 1 < len(parts):
-            md5 = parts[i + 1].lower()
+            candidate = parts[i + 1].strip().lower()
+            import re as _re
+
+            m = _re.search(r"[0-9a-f]{32}", candidate)
+            md5 = m.group(0) if m else None
             break
     return url, md5
 
