@@ -1,5 +1,6 @@
 {
-  "repo_raw_base": "",
+  "repo_raw_base": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main",
+  "spider_base_url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main",
   "min_sites": 5,
   "max_sites": 150,
   "lite_sites": 20,

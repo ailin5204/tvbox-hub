@@ -92,7 +92,7 @@ def pick_active_feed() -> Optional[Dict[str, Any]]:
 def choose_spider_value(feed: Optional[Dict[str, Any]], settings: Dict[str, Any]) -> Optional[str]:
     if not feed:
         return None
-    repobase = str(settings.get("repo_raw_base") or "").rstrip("/")
+    repobase = str(settings.get("spider_base_url") or settings.get("repo_raw_base") or "").rstrip("/")
     md5 = feed.get("spider_md5")
     if repobase and md5:
         local = ROOT / "assets" / "spiders" / f"{md5}.jpg"

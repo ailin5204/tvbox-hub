@@ -61,24 +61,23 @@ http://<host>:18140/api.php/provide/vod/?ac=detail&ids=...
 
 ## 配置订阅地址
 
-仓库推到远端后，在 `config/settings.json` 填：
+本仓库已绑定到 GitHub `ailin5204/tvbox-hub`，配置如下：
 
 ```json
-"repo_raw_base": "https://raw.githubusercontent.com/<user>/<repo>/main"
+"repo_raw_base": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main",
+"spider_base_url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main"
 ```
-
-然后重新跑 `mirror_spider.py` 和 `build.py`，spider 会自动改用仓库镜像地址。
 
 TVBox 填：
 
 ```
-https://raw.githubusercontent.com/<user>/<repo>/main/dist/tvbox.json
+https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/tvbox.json
 ```
 
 或国内更快可用 jsDelivr：
 
 ```
-https://cdn.jsdelivr.net/gh/<user>/<repo>@main/dist/tvbox.json
+https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/dist/tvbox.json
 ```
 
 ## 定时任务
