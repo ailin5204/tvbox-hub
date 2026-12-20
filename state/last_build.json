@@ -1,14 +1,15 @@
 {
   "ok": true,
-  "built_at": "2026-12-20T17:16:28+00:00",
+  "built_at": "2026-12-20T17:19:26+00:00",
   "active_feed": "wangerxiao",
   "sites": 106,
   "lite_sites": 20,
   "ios_sites": 7,
   "fourk_sites": 19,
+  "tv_sites": 88,
   "upstreams": 6,
   "known_modules": 469,
   "selected_modules": 105,
   "healed": 0,
-  "spider": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d972360452f7c9599f9d5a2f4fa6471f.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+  "spider": "https://tvbox-hub.netlify.app/assets/spiders/d972360452f7c9599f9d5a2f4fa6471f.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
 }

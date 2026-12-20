@@ -384,6 +384,15 @@ def main() -> int:
     fourk_cfg: Dict[str, Any] = copy.deepcopy(cfg)
     fourk_cfg["sites"] = fourk_sites
 
+    # TV compatibility config: drop 4K/HEVC-heavy sites that older TV decoders fail on.
+    tv_sites = [
+        copy.deepcopy(s)
+        for s in cfg["sites"]
+        if not (s.get("type") == 3 and fourk_pattern.search(str(s.get("name") or "")))
+    ]
+    tv_cfg: Dict[str, Any] = copy.deepcopy(cfg)
+    tv_cfg["sites"] = tv_sites
+
     # If there is a gateway entry, make sure it was not deduplicated out.
     if gateway_site and not any(s.get("key") == gateway_site["key"] for s in cfg["sites"]):
         cfg["sites"].insert(0, gateway_site)
@@ -425,6 +434,7 @@ def main() -> int:
     save_json(DIST_DIR / "tvbox-lite.json", lite_cfg)
     save_json(DIST_DIR / "tvbox-ios.json", ios_cfg)
     save_json(DIST_DIR / "tvbox-4k.json", fourk_cfg)
+    save_json(DIST_DIR / "tvbox-tv.json", tv_cfg)
     save_json(UPSTREAMS_FILE, {"generated_at": now_iso(), "upstreams": upstreams})
 
     # Health summary for the public dist folder.
@@ -443,6 +453,7 @@ def main() -> int:
             "lite_sites": len(lite_cfg["sites"]),
             "ios_sites": len(ios_cfg["sites"]),
             "fourk_sites": len(fourk_cfg["sites"]),
+            "tv_sites": len(tv_cfg["sites"]),
             "upstreams": len(upstreams),
             "healed": sum(1 for e in entries if e["healed"]),
         },
@@ -514,6 +525,7 @@ def main() -> int:
             "lite_sites": len(lite_cfg["sites"]),
             "ios_sites": len(ios_cfg["sites"]),
             "fourk_sites": len(fourk_cfg["sites"]),
+            "tv_sites": len(tv_cfg["sites"]),
             "upstreams": len(upstreams),
             "known_modules": len(modules),
             "selected_modules": entries_total,
