@@ -11,6 +11,7 @@ while true; do
   python3 scripts/check.py
   python3 scripts/mirror_spider.py
   python3 scripts/build.py
+  python3 scripts/build_python.py
 
   if git remote | grep -q .; then
     git add dist state sources/auto assets/spiders config/base.json 2>/dev/null || true

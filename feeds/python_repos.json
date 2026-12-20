@@ -1,0 +1,16 @@
+{
+  "repos": [
+    {
+      "name": "tvbox_share_new",
+      "url": "https://raw.githubusercontent.com/ailin5204/tvbox_share_new/main/tvbox.json"
+    },
+    {
+      "name": "tvbox2026",
+      "url": "https://raw.githubusercontent.com/ailin5204/tvbox2026/main/tvbox.json"
+    },
+    {
+      "name": "tvbox_perfect",
+      "url": "https://raw.githubusercontent.com/ailin5204/tvbox_perfect/main/tvbox.json"
+    }
+  ]
+}

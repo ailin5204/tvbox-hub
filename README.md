@@ -23,6 +23,7 @@ feeds/feeds.json  →  discover.py  →  sources/auto/sites.json
 - `state/upstreams.json`：可供网关聚合的可用 API 源
 - `dist/tvbox.json`：完整订阅
 - `dist/tvbox-lite.json`：精简订阅
+- `dist/tvbox-python.json`：你自己的 Python spider 源合集（需支持 Python 的 TVBox）
 - `assets/spiders/`：按 MD5 镜像的 spider jar，避免第三方链接失效
 
 ## 自动修复策略
