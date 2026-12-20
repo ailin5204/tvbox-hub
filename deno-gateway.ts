@@ -329,7 +329,7 @@ async function handle(req: Request): Promise<Response> {
       JSON.stringify({
         ok: true,
         service: "linlin-tvbox-gateway",
-        runtime: "deno-deploy",
+        runtime: "netlify-edge",
         upstreams: ups.length,
         top: ups.slice(0, 5).map((u) => u.name),
         time: Math.floor(Date.now() / 1000),
@@ -368,7 +368,9 @@ async function handle(req: Request): Promise<Response> {
     } else {
       items = await aggregateList(wd, pg);
     }
-    responseCache.set(cacheKey, { expires: Date.now() + (ids ? 600_000 : 120_000), data: items });
+    if (items.length) {
+      responseCache.set(cacheKey, { expires: Date.now() + (ids ? 600_000 : 120_000), data: items });
+    }
     if (responseCache.size > 500) {
       const first = responseCache.keys().next().value;
       if (first) responseCache.delete(first);

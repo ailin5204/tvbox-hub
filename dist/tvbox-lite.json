@@ -205,7 +205,7 @@
       "key": "dsh_gateway",
       "name": "琳琳自用·聚合",
       "type": 1,
-      "api": "https://disposal-constraints-safer-appreciate.trycloudflare.com/api.php/provide/vod/",
+      "api": "https://tvbox-hub.netlify.app/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

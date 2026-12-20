@@ -329,7 +329,11 @@ def main() -> int:
     if gateway.get("enabled", True) and gateway.get("public_url"):
         public = str(gateway["public_url"]).rstrip("/")
         gw_health = http_request(public + "/healthz", timeout=4, max_bytes=4096)
-        if not (gw_health.get("ok") and b"tvbox-hub-gateway" in (gw_health.get("body") or b"")):
+        gw_body = gw_health.get("body") or b""
+        if not (
+            gw_health.get("ok")
+            and (b"tvbox-hub-gateway" in gw_body or b"linlin-tvbox-gateway" in gw_body)
+        ):
             print(f"[build] gateway health check failed, skipping {public}: {gw_health.get('error')}")
             gateway = {}
     if gateway.get("enabled", True) and gateway.get("public_url"):

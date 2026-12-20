@@ -15,7 +15,7 @@
   "min_speed_mbps": 0.5,
   "gateway": {
     "enabled": true,
-    "public_url": "https://disposal-constraints-safer-appreciate.trycloudflare.com",
+    "public_url": "https://tvbox-hub.netlify.app",
     "site_name": "琳琳自用·聚合",
     "site_key": "dsh_gateway"
   }
