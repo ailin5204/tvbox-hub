@@ -24,6 +24,7 @@ feeds/feeds.json  →  discover.py  →  sources/auto/sites.json
 - `dist/tvbox.json`：完整订阅
 - `dist/tvbox-lite.json`：精简订阅
 - `dist/tvbox-ios.json`：iPhone/iPad 兼容版（仅保留标准 MacCMS API 源，不含 Java spider）
+- `dist/tvbox-4k.json`：4K/原盘/Emby/蓝光专版（网关 + 4K 类 spider 站点）
 - `assets/spiders/`：按 MD5 镜像的 spider jar，避免第三方链接失效
 
 ## 自动修复策略
