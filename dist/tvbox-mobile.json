@@ -1,15 +1,6 @@
 {
   "sites": [
     {
-      "key": "dsh_gateway",
-      "name": "琳琳自用·聚合",
-      "type": 1,
-      "api": "https://tvbox-hub.netlify.app/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "虎牙",
       "name": "🐯虎牙采集",
       "type": 1,
