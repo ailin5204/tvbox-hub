@@ -354,6 +354,18 @@ def main() -> int:
     lite_cfg = copy.deepcopy(cfg)
     lite_cfg["sites"] = make_site_list(lite_entries, settings, lite=True)
 
+    # iOS / CMS-only config: keep only standard MacCMS (type=1) sites so apps
+    # that cannot run Android Java spider jars still work.
+    ios_cfg: Dict[str, Any] = {
+        "name": cfg.get("name", ""),
+        "title": cfg.get("title", ""),
+        "warningText": cfg.get("warningText", ""),
+        "sites": [copy.deepcopy(s) for s in cfg["sites"] if s.get("type") == 1],
+        "parses": copy.deepcopy(cfg.get("parses", [])),
+        "lives": copy.deepcopy(cfg.get("lives", [])),
+        "rules": copy.deepcopy(cfg.get("rules", [])),
+    }
+
     # If there is a gateway entry, make sure it was not deduplicated out.
     if gateway_site and not any(s.get("key") == gateway_site["key"] for s in cfg["sites"]):
         cfg["sites"].insert(0, gateway_site)
@@ -393,6 +405,7 @@ def main() -> int:
     DIST_DIR.mkdir(parents=True, exist_ok=True)
     save_json(DIST_DIR / "tvbox.json", cfg)
     save_json(DIST_DIR / "tvbox-lite.json", lite_cfg)
+    save_json(DIST_DIR / "tvbox-ios.json", ios_cfg)
     save_json(UPSTREAMS_FILE, {"generated_at": now_iso(), "upstreams": upstreams})
 
     # Health summary for the public dist folder.
@@ -409,6 +422,7 @@ def main() -> int:
         "published": {
             "full_sites": len(cfg["sites"]),
             "lite_sites": len(lite_cfg["sites"]),
+            "ios_sites": len(ios_cfg["sites"]),
             "upstreams": len(upstreams),
             "healed": sum(1 for e in entries if e["healed"]),
         },
@@ -478,6 +492,7 @@ def main() -> int:
             "active_feed": active_feed.get("id") if active_feed else None,
             "sites": len(cfg["sites"]),
             "lite_sites": len(lite_cfg["sites"]),
+            "ios_sites": len(ios_cfg["sites"]),
             "upstreams": len(upstreams),
             "known_modules": len(modules),
             "selected_modules": entries_total,
