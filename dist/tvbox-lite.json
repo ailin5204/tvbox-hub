@@ -197,10 +197,13 @@
       }
     }
   ],
+  "name": "琳琳自用 自动更新",
+  "title": "琳琳自用 自动更新",
+  "warningText": "琳琳自用 自动更新",
   "sites": [
     {
       "key": "dsh_gateway",
-      "name": "DSH 聚合",
+      "name": "琳琳自用·聚合",
       "type": 1,
       "api": "https://disposal-constraints-safer-appreciate.trycloudflare.com/api.php/provide/vod/",
       "searchable": 1,

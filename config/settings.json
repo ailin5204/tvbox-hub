@@ -1,4 +1,5 @@
 {
+  "config_name": "琳琳自用 自动更新",
   "repo_raw_base": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main",
   "spider_base_url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main",
   "min_sites": 5,
@@ -15,7 +16,7 @@
   "gateway": {
     "enabled": true,
     "public_url": "https://disposal-constraints-safer-appreciate.trycloudflare.com",
-    "site_name": "DSH 聚合",
+    "site_name": "琳琳自用·聚合",
     "site_key": "dsh_gateway"
   }
 }

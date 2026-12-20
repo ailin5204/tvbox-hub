@@ -298,6 +298,11 @@ def main() -> int:
 
     # Base config fields, then override volatile metadata from the active feed.
     cfg: Dict[str, Any] = copy.deepcopy(base)
+    config_name = str(settings.get("config_name") or "").strip()
+    if config_name:
+        cfg["name"] = config_name
+        cfg["title"] = config_name
+        cfg["warningText"] = config_name
     cfg.pop("sites", None)
     cfg.setdefault("spider", "")
     cfg.setdefault("parses", [])
