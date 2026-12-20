@@ -392,6 +392,12 @@ def main() -> int:
     ]
     tv_cfg: Dict[str, Any] = copy.deepcopy(cfg)
     tv_cfg["sites"] = tv_sites
+    tv_spider_base = str(settings.get("tv_spider_base_url") or "").rstrip("/")
+    if tv_spider_base and active_feed and active_feed.get("spider_md5"):
+        md5 = active_feed["spider_md5"]
+        local_asset = ROOT / "assets" / "spiders" / f"{md5}.jpg"
+        if local_asset.exists():
+            tv_cfg["spider"] = f"{tv_spider_base}/assets/spiders/{md5}.jpg;md5;{md5}"
 
     # If there is a gateway entry, make sure it was not deduplicated out.
     if gateway_site and not any(s.get("key") == gateway_site["key"] for s in cfg["sites"]):

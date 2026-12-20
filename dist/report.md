@@ -1,8 +1,8 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-20T17:20:13+00:00
+- generated_at: 2026-12-20T17:22:48+00:00
 - active_feed: 王二小-主源 (`wangerxiao`)
-- spider: `https://tvbox-hub.netlify.app/assets/spiders/d972360452f7c9599f9d5a2f4fa6471f.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f`
+- spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d972360452f7c9599f9d5a2f4fa6471f.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f`
 - published sites: **106** (lite: 20)
 - healthy API upstreams: **6**
 - healed modules: **0**

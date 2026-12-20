@@ -1,7 +1,8 @@
 {
   "config_name": "琳琳自用 自动更新",
   "repo_raw_base": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main",
-  "spider_base_url": "https://tvbox-hub.netlify.app",
+  "spider_base_url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main",
+  "tv_spider_base_url": "https://tvbox-hub.netlify.app",
   "min_sites": 5,
   "max_sites": 150,
   "lite_sites": 20,
