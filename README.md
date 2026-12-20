@@ -26,6 +26,7 @@ feeds/feeds.json  →  discover.py  →  sources/auto/sites.json
 - `dist/tvbox-ios.json`：iPhone/iPad 兼容版（仅保留标准 MacCMS API 源，不含 Java spider）
 - `dist/tvbox-4k.json`：4K/原盘/Emby/蓝光专版（网关 + 4K 类 spider 站点）
 - `dist/tvbox-tv.json`：海信/老电视兼容版（去掉 4K 高码率站点，spider 走 Netlify）
+- `dist/tvbox-mobile.json`：手机极简兼容版（只有 sites + warningText，无 spider/parses）
 - `assets/spiders/`：按 MD5 镜像的 spider jar，避免第三方链接失效
 
 ## 自动修复策略

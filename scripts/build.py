@@ -399,6 +399,12 @@ def main() -> int:
         if local_asset.exists():
             tv_cfg["spider"] = f"{tv_spider_base}/assets/spiders/{md5}.jpg;md5;{md5}"
 
+    # Ultra-compatible mobile config: only the fields present in classic TVBox JSON.
+    mobile_cfg: Dict[str, Any] = {
+        "sites": [copy.deepcopy(s) for s in cfg["sites"] if s.get("type") == 1],
+        "warningText": cfg.get("warningText", ""),
+    }
+
     # If there is a gateway entry, make sure it was not deduplicated out.
     if gateway_site and not any(s.get("key") == gateway_site["key"] for s in cfg["sites"]):
         cfg["sites"].insert(0, gateway_site)
@@ -441,6 +447,7 @@ def main() -> int:
     save_json(DIST_DIR / "tvbox-ios.json", ios_cfg)
     save_json(DIST_DIR / "tvbox-4k.json", fourk_cfg)
     save_json(DIST_DIR / "tvbox-tv.json", tv_cfg)
+    save_json(DIST_DIR / "tvbox-mobile.json", mobile_cfg)
     save_json(UPSTREAMS_FILE, {"generated_at": now_iso(), "upstreams": upstreams})
 
     # Health summary for the public dist folder.
@@ -460,6 +467,7 @@ def main() -> int:
             "ios_sites": len(ios_cfg["sites"]),
             "fourk_sites": len(fourk_cfg["sites"]),
             "tv_sites": len(tv_cfg["sites"]),
+            "mobile_sites": len(mobile_cfg["sites"]),
             "upstreams": len(upstreams),
             "healed": sum(1 for e in entries if e["healed"]),
         },
@@ -532,6 +540,7 @@ def main() -> int:
             "ios_sites": len(ios_cfg["sites"]),
             "fourk_sites": len(fourk_cfg["sites"]),
             "tv_sites": len(tv_cfg["sites"]),
+            "mobile_sites": len(mobile_cfg["sites"]),
             "upstreams": len(upstreams),
             "known_modules": len(modules),
             "selected_modules": entries_total,
