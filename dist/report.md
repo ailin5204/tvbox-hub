@@ -1,6 +1,6 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-20T17:19:26+00:00
+- generated_at: 2026-12-20T17:20:13+00:00
 - active_feed: 王二小-主源 (`wangerxiao`)
 - spider: `https://tvbox-hub.netlify.app/assets/spiders/d972360452f7c9599f9d5a2f4fa6471f.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f`
 - published sites: **106** (lite: 20)
@@ -13,18 +13,18 @@
 
 | site | latency | speed | score |
 |---|---:|---:|---:|
-| 🐯虎牙采集 | 208 ms | 0.0 MB/s | 1158.4 |
-| ️天堂┃采集 | 629 ms | 0.0 MB/s | 1074.2 |
-| 🕹️淘片┃采集 | 731 ms | 0.0 MB/s | 1053.8 |
-| 影视 | 暴風[直连] | 846 ms | 0.0 MB/s | 1030.8 |
-| 🌪️暴风影音 | 854 ms | 0.0 MB/s | 1029.2 |
-| 🎏百度┃采集 | 1265 ms | 0.0 MB/s | 947.0 |
+| ️天堂┃采集 | 410 ms | 0.0 MB/s | 1118.0 |
+| 🐯虎牙采集 | 411 ms | 0.0 MB/s | 1117.8 |
+| 🕹️淘片┃采集 | 616 ms | 0.0 MB/s | 1076.8 |
+| 🌪️暴风影音 | 827 ms | 0.0 MB/s | 1034.6 |
+| 影视 | 暴風[直连] | 857 ms | 0.0 MB/s | 1028.6 |
+| 🎏百度┃采集 | 908 ms | 0.0 MB/s | 1018.4 |
 
 ## Failed / skipped (first 30)
 
 - `t1-49zy-79f61cdcd3`: health=failed
 - `t1-MV_vod-037a4dedaa`: health=failed
-- `t1-csp-8590610f82`: health=failed
+- `t1-csp-8590610f82`: non-direct play url (needs parser)
 - `t1-csp-deb18178a2`: health=failed
 - `t1-csp_SNzy-1a1f8c9bca`: health=failed
 - `t1-feisu-75628b7fb0`: health=failed
@@ -42,7 +42,7 @@
 - `t1-site-a4f30cd2b6`: non-direct play url (needs parser)
 - `t1-site-a939cb5450`: non-direct play url (needs parser)
 - `t1-site-b1479e02ed`: health=failed
-- `t1-site-c25272cdbc`: health=failed
+- `t1-site-c25272cdbc`: non-direct play url (needs parser)
 - `t1-site-c53aca10e9`: non-direct play url (needs parser)
 - `t1-site-c8ecb3ede4`: non-direct play url (needs parser)
 - `t1-site-eb0fff054e`: non-direct play url (needs parser)
