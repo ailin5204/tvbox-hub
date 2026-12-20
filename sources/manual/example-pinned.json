@@ -1,0 +1,33 @@
+{
+  "id": "manual-example",
+  "name": "示例手工源（可删除）",
+  "type": 1,
+  "enabled": false,
+  "priority": 200,
+  "primary": {
+    "feed_id": "manual",
+    "feed_name": "manual",
+    "feed_priority": 200,
+    "feed_role": "primary",
+    "spider_key": "",
+    "spider_url": "",
+    "spider_md5": null,
+    "tvbox": {
+      "key": "manual_example",
+      "name": "示例手工源",
+      "type": 1,
+      "api": "https://example.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    "probe": {
+      "type": "maccms",
+      "base_url": "https://example.com/api.php/provide/vod/",
+      "keyword": "斗罗",
+      "speed_test": false,
+      "require_speed": false
+    }
+  },
+  "fallbacks": []
+}

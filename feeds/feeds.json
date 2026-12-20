@@ -1,0 +1,76 @@
+{
+  "feeds": [
+    {
+      "id": "wangerxiao",
+      "name": "王二小-主源",
+      "url": "https://9280.kstore.space/wex.json",
+      "priority": 100,
+      "role": "primary",
+      "enabled": true
+    },
+    {
+      "id": "wangerxiao_vip",
+      "name": "王二小-备用",
+      "url": "https://9280.kstore.vip/wex.json",
+      "priority": 96,
+      "role": "primary",
+      "enabled": true
+    },
+    {
+      "id": "wangerxiao_gh",
+      "name": "王二小-GitHub聚合备份",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json",
+      "priority": 88,
+      "role": "primary",
+      "enabled": true
+    },
+    {
+      "id": "laoliubei",
+      "name": "老刘备",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
+      "priority": 70,
+      "role": "fallback",
+      "enabled": true
+    },
+    {
+      "id": "xiaoma",
+      "name": "小马",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json",
+      "priority": 64,
+      "role": "fallback",
+      "enabled": true
+    },
+    {
+      "id": "feimao",
+      "name": "肥猫",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
+      "priority": 58,
+      "role": "fallback",
+      "enabled": true
+    },
+    {
+      "id": "xiaohezi",
+      "name": "小盒子",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json",
+      "priority": 54,
+      "role": "fallback",
+      "enabled": true
+    },
+    {
+      "id": "4k",
+      "name": "4K小盒子",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
+      "priority": 50,
+      "role": "fallback",
+      "enabled": true
+    },
+    {
+      "id": "ouge",
+      "name": "欧歌",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
+      "priority": 46,
+      "role": "fallback",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+name: update-tvbox
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "config/**"
+      - "feeds/**"
+      - "sources/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-tvbox
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Discover feeds
+        run: python scripts/discover.py
+      - name: Check sources
+        run: python scripts/check.py
+      - name: Mirror spider
+        run: python scripts/mirror_spider.py
+      - name: Build config
+        run: python scripts/build.py
+      - name: Commit results
+        run: |
+          git config user.name "tvbox-hub-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add dist state sources/auto assets/spiders config/base.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: auto-update TVBox sources [skip ci]"
+            git push
+          fi
