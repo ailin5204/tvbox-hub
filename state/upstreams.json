@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T04:50:25+00:00",
+  "generated_at": "2026-12-21T12:46:21+00:00",
   "upstreams": [
     {
       "id": "t1-site-f5f8bb46e6",
       "key": "虎牙",
       "name": "🐯虎牙采集",
       "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-      "score": 1133.2,
-      "latency_ms": 334,
+      "score": 1132.8,
+      "latency_ms": 336,
       "speed_mbps": 0.0,
       "priority": 70
     },
@@ -16,8 +16,8 @@
       "key": "taopian",
       "name": "🕹️淘片┃采集",
       "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-      "score": 1114.2,
-      "latency_ms": 429,
+      "score": 1104.2,
+      "latency_ms": 479,
       "speed_mbps": 0.0,
       "priority": 70
     },
@@ -26,8 +26,18 @@
       "key": "电影天堂",
       "name": "️天堂┃采集",
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
-      "score": 1110.8,
-      "latency_ms": 446,
+      "score": 1102.0,
+      "latency_ms": 490,
+      "speed_mbps": 0.0,
+      "priority": 64
+    },
+    {
+      "id": "t1-site-0fde3bc5d0",
+      "key": "暴風",
+      "name": "影视 | 暴風[直连]",
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "score": 1082.6,
+      "latency_ms": 587,
       "speed_mbps": 0.0,
       "priority": 64
     },
@@ -36,28 +46,18 @@
       "key": "暴风采集",
       "name": "🌪️暴风影音",
       "api": "https://app.bfzyapi.com/api.php/provide/vod/",
-      "score": 1078.0,
-      "latency_ms": 610,
+      "score": 1082.4,
+      "latency_ms": 588,
       "speed_mbps": 0.0,
       "priority": 70
-    },
-    {
-      "id": "t1-site-0fde3bc5d0",
-      "key": "暴風",
-      "name": "影视 | 暴風[直连]",
-      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-      "score": 1069.8,
-      "latency_ms": 651,
-      "speed_mbps": 0.0,
-      "priority": 64
     },
     {
       "id": "t1-site-5a2af4e12f",
       "key": "百度",
       "name": "🎏百度┃采集",
       "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "score": 697.2,
-      "latency_ms": 2514,
+      "score": 731.0,
+      "latency_ms": 2345,
       "speed_mbps": 0.0,
       "priority": 70
     }
