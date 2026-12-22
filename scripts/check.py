@@ -264,15 +264,41 @@ def probe_candidate(cand: Dict[str, Any], timeout: float, settings: Dict[str, An
     if ptype == "http":
         return test_http(probe, timeout)
     if ptype == "local":
+        # A local Python spider is only healthy if it compiles and exposes
+        # the Spider entry points; file existence alone hid broken sources.
         rel = str(probe.get("path") or "").lstrip("/")
         p = ROOT / rel if rel else None
         ok = bool(p and p.is_file() and p.stat().st_size > 0)
+        error = None if ok else f"local file missing: {rel}"
+        if ok and p.suffix == ".py":
+            try:
+                import ast
+
+                tree = ast.parse(p.read_text(encoding="utf-8"), filename=rel)
+                spider = next(
+                    (n for n in tree.body
+                     if isinstance(n, ast.ClassDef) and n.name == "Spider"),
+                    None,
+                )
+                methods = {
+                    n.name for n in (spider.body if spider else [])
+                    if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))
+                }
+                required = {"init", "homeContent", "categoryContent",
+                            "detailContent", "playerContent", "searchContent"}
+                missing = sorted(required - methods)
+                if spider is None or missing:
+                    ok = False
+                    error = f"local spider missing entry points: {missing or ['Spider']}"
+            except Exception as exc:
+                ok = False
+                error = f"local spider compile failed: {exc}"
         return {
             "ok": ok,
             "latency_ms": 0,
             "speed_mbps": 0.0,
             "score": 800.0 if ok else 0.0,
-            "error": None if ok else f"local file missing: {rel}",
+            "error": error,
         }
     if ptype == "spider":
         ext_url = probe.get("ext_url")

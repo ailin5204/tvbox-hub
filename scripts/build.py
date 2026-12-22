@@ -354,7 +354,11 @@ def main() -> int:
     gateway_site = None
     if gateway.get("enabled", True) and gateway.get("public_url"):
         public = str(gateway["public_url"]).rstrip("/")
+        # Retry once with a longer budget: a single slow TLS handshake must
+        # not drop the aggregate site from every published config.
         gw_health = http_request(public + "/healthz", timeout=4, max_bytes=4096)
+        if not gw_health.get("ok"):
+            gw_health = http_request(public + "/healthz", timeout=10, max_bytes=4096)
         gw_body = gw_health.get("body") or b""
         if not (
             gw_health.get("ok")
@@ -374,7 +378,8 @@ def main() -> int:
             "filterable": 1,
         }
         site_entries = [{"tvbox": gateway_site, "type": 1, "manual": True, "id": "gateway", "priority": 9999, "score": 9999, "order": -1}] + entries
-        lite_entries = [{"tvbox": gateway_site, "type": 1, "manual": True, "id": "gateway", "priority": 9999, "score": 9999, "order": -1}] + entries
+        # Lite stays Python-free for broad compatibility; gateway + regular only.
+        lite_entries = [{"tvbox": gateway_site, "type": 1, "manual": True, "id": "gateway", "priority": 9999, "score": 9999, "order": -1}] + regular_entries
 
     cfg["sites"] = make_site_list(site_entries, settings, lite=False)
     lite_cfg = copy.deepcopy(cfg)

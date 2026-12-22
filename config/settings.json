@@ -4,8 +4,8 @@
   "spider_base_url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main",
   "tv_spider_base_url": "https://tvbox-hub.netlify.app",
   "min_sites": 5,
-  "max_sites": 150,
-  "lite_sites": 20,
+  "max_sites": 64,
+  "lite_sites": 16,
   "max_api_sites": 20,
   "max_age_seconds": 21600,
   "min_site_ratio": 0.5,
@@ -17,7 +17,7 @@
   "require_speed": false,
   "min_speed_mbps": 0.5,
   "gateway": {
-    "enabled": false,
+    "enabled": true,
     "public_url": "https://tvbox-hub.netlify.app",
     "site_name": "琳琳自用·聚合",
     "site_key": "dsh_gateway"

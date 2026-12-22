@@ -89,7 +89,9 @@ def make_session(ua=MOBILE_UA):
     s.headers.update({"User-Agent": ua})
     if HTTPAdapter is not None and Retry is not None:
         try:
-            retry = Retry(total=1, backoff_factor=0.2, status_forcelist=[429, 500, 502, 503])
+            # No transport retries: callers already fail over to mirrors, and a
+            # retry here doubles the wait when a mirror is dead.
+            retry = Retry(total=0)
             adapter = HTTPAdapter(max_retries=retry, pool_connections=8, pool_maxsize=32)
             s.mount("https://", adapter)
             s.mount("http://", adapter)
@@ -101,25 +103,44 @@ def make_session(ua=MOBILE_UA):
 def _ensure_url(site):
     if site.get("_url_ok"):
         return
-    ok = False
     strict = site.get("type") == "wogg"
-    for u in site["site"]:
+    urls = list(site["site"])
+
+    def probe(u):
+        t0 = time.time()
         try:
-            r = site["session"].head(u, timeout=3 if strict else 1.5, allow_redirects=True)
+            # Fresh session per probe: requests.Session is not thread-safe.
+            s = make_session(site["session"].headers.get("User-Agent", MOBILE_UA))
+            r = s.head(u, timeout=(2, 2.5), allow_redirects=True)
             if strict and r.status_code >= 400:
-                continue
-            site["url"] = u
-            ok = True
-            break
+                return None
+            return (time.time() - t0, u)
         except Exception:
-            continue
+            return None
+
+    # Probe mirrors in parallel and take the fastest, instead of waiting
+    # for each dead mirror in sequence.
+    results = []
+    with ThreadPoolExecutor(max_workers=max(1, len(urls))) as ex:
+        futs = [ex.submit(probe, u) for u in urls]
+        _fwait(futs, timeout=3)
+        for f in futs:
+            if f.done():
+                try:
+                    r = f.result()
+                except Exception:
+                    r = None
+                if r:
+                    results.append(r)
     site["_url_ok"] = True
-    if not ok:
+    if results:
+        site["url"] = min(results)[1]
+    else:
         site["_dead_until"] = time.time() + 300
 
 
-def http_get(session, url, timeout=8, headers=None, binary=False):
-    r = session.get(url, timeout=timeout, headers=headers or {})
+def http_get(session, url, timeout=6, headers=None, binary=False):
+    r = session.get(url, timeout=(3, timeout), headers=headers or {})
     r.encoding = 'utf-8'
     return r.content if binary else r.text
 
@@ -1530,7 +1551,7 @@ def maccms_search(site, key, pg):
 
 
 def maccms_detail_pans(site, detail_url):
-    html = http_get(site["session"], _to_detail_url(detail_url), timeout=10)
+    html = http_get(site["session"], _to_detail_url(detail_url), timeout=7)
     found = {}
     if BeautifulSoup is not None:
         soup = BeautifulSoup(html, "html.parser")
@@ -1573,7 +1594,7 @@ def maccms_api_list(site, cat_id, pg):
     try:
         url = (f"{site['url']}/index.php/ajax/data?mid=1&tid={quote(str(cat_id))}"
                f"&page={pg}&limit=20")
-        data = json.loads(http_get(site["session"], url, timeout=8))
+        data = json.loads(http_get(site["session"], url, timeout=5))
     except Exception:
         return [], []
     if not isinstance(data, dict) or str(data.get("code")) not in ("1", "200"):
@@ -1817,7 +1838,19 @@ class Spider(Spider):
         if ent and time.time() - ent[1] < 300:
             return {"list": [dict(v) for v in ent[0]], "page": pg, "pagecount": 999,
                     "limit": 90, "total": 999999}
-        vods = self._call(site, lambda: maccms_category(site, site["id"], pg, ext))
+        # Hard deadline: a dead mirror must not hang the category page for
+        # a minute (api attempt + html attempt + mirror retry).
+        try:
+            with ThreadPoolExecutor(max_workers=1) as ex:
+                vods = ex.submit(
+                    self._call, site,
+                    lambda: maccms_category(site, site["id"], pg, ext),
+                ).result(timeout=12)
+        except Exception:
+            if ent:
+                return {"list": [dict(v) for v in ent[0]], "page": pg,
+                        "pagecount": 999, "limit": 90, "total": 999999}
+            return {"list": [], "page": pg, "pagecount": 1, "limit": 90, "total": 0}
         if vods and str(ext.get("quark")) == "1":
             vods = self._verify_pan(site, vods, check_play=not self.fast_filter)
         for v in vods:
@@ -1850,7 +1883,7 @@ class Spider(Spider):
             order = [self.sites[i] for i in SITE_IDS]
         ex = ThreadPoolExecutor(max_workers=len(order))
         futs = [ex.submit(self._search_one, s, key, pg) for s in order]
-        _fwait(futs, timeout=15)
+        _fwait(futs, timeout=8)
         ex.shutdown(wait=False)
         out = []
         for f in futs:
