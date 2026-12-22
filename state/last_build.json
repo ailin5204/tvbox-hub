@@ -1,6 +1,10 @@
 {
   "ok": true,
+<<<<<<< HEAD
   "built_at": "2026-12-22T14:43:19+00:00",
+=======
+  "built_at": "2026-12-22T14:50:02+00:00",
+>>>>>>> d916a5e (feat: add extreme speed config with fastest direct APIs)
   "active_feed": "wangerxiao",
   "sites": 106,
   "lite_sites": 20,
@@ -9,6 +13,7 @@
   "tv_sites": 87,
   "mobile_sites": 6,
   "fast_sites": 14,
+  "speed_sites": 6,
   "upstreams": 6,
   "known_modules": 470,
   "selected_modules": 106,

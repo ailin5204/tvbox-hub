@@ -445,9 +445,22 @@ def main() -> int:
     fast_cfg: Dict[str, Any] = copy.deepcopy(cfg)
     fast_cfg["sites"] = fast_sites + fast_apis + fast_spiders
 
+    # Extreme speed config: only the fastest direct MacCMS APIs, no spider jar
+    # and no extra metadata, so app startup and page loading stay minimal.
+    speed_apis = [
+        copy.deepcopy(s)
+        for s in cfg["sites"]
+        if s.get("type") == 1 and (not gateway_key or s.get("key") != gateway_key)
+    ][:10]
+    speed_cfg: Dict[str, Any] = {
+        "sites": speed_apis,
+        "warningText": cfg.get("warningText", ""),
+    }
+
     repo_base = str(settings.get("repo_raw_base") or "").rstrip("/")
     multi_cfg: Dict[str, Any] = {
         "urls": [
+            {"name": "琳琳自用·极速版", "url": f"{repo_base}/dist/tvbox-speed.json"},
             {"name": "琳琳自用·快速启动", "url": f"{repo_base}/dist/tvbox-fast.json"},
             {"name": "琳琳自用·标准", "url": f"{repo_base}/dist/tvbox.json"},
             {"name": "琳琳自用·4K精选", "url": f"{repo_base}/dist/tvbox-4k.json"},
@@ -498,6 +511,7 @@ def main() -> int:
     save_json(DIST_DIR / "tvbox-tv.json", tv_cfg)
     save_json(DIST_DIR / "tvbox-mobile.json", mobile_cfg)
     save_json(DIST_DIR / "tvbox-fast.json", fast_cfg)
+    save_json(DIST_DIR / "tvbox-speed.json", speed_cfg)
     save_json(DIST_DIR / "tvbox-multi.json", multi_cfg)
     save_json(UPSTREAMS_FILE, {"generated_at": now_iso(), "upstreams": upstreams})
 
@@ -520,6 +534,7 @@ def main() -> int:
             "tv_sites": len(tv_cfg["sites"]),
             "mobile_sites": len(mobile_cfg["sites"]),
             "fast_sites": len(fast_cfg["sites"]),
+            "speed_sites": len(speed_cfg["sites"]),
             "upstreams": len(upstreams),
             "healed": sum(1 for e in entries if e["healed"]),
         },
@@ -546,7 +561,7 @@ def main() -> int:
         f"- generated_at: {now_iso()}",
         f"- active_feed: {active_feed.get('name') if active_feed else 'none'} (`{active_feed.get('id') if active_feed else '-'}`)",
         f"- spider: `{cfg.get('spider')}`",
-        f"- published sites: **{len(cfg['sites'])}** (lite: {len(lite_cfg['sites'])})",
+        f"- published sites: **{len(cfg['sites'])}** (lite: {len(lite_cfg['sites'])}, speed: {len(speed_cfg['sites'])})",
         f"- healthy API upstreams: **{len(upstreams)}**",
         f"- healed modules: **{pub_health['published']['healed']}**",
         f"- total known modules: {len(modules)}",
@@ -594,6 +609,7 @@ def main() -> int:
             "tv_sites": len(tv_cfg["sites"]),
             "mobile_sites": len(mobile_cfg["sites"]),
             "fast_sites": len(fast_cfg["sites"]),
+            "speed_sites": len(speed_cfg["sites"]),
             "upstreams": len(upstreams),
             "known_modules": len(modules),
             "selected_modules": entries_total,

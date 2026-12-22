@@ -29,6 +29,7 @@ feeds/feeds.json  →  discover.py  →  sources/auto/sites.json
 - `dist/tvbox-mobile.json`：手机极简兼容版（只有 sites + warningText，无 spider/parses）
 - `dist/tvbox-multi.json`：多仓入口（快速启动 / 标准版 / 4K精选）
 - `dist/tvbox-fast.json`：快速启动版（聚合 + 4 个直连 API + 10 个优质站点）
+- `dist/tvbox-speed.json`：极速版（仅保留最快的直连 API，无 spider/parses，适合追求页面秒开）
 - `assets/spiders/`：按 MD5 镜像的 spider jar，避免第三方链接失效
 
 ## 自动修复策略

@@ -1,6 +1,10 @@
 {
   "urls": [
     {
+      "name": "琳琳自用·极速版",
+      "url": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/tvbox-speed.json"
+    },
+    {
       "name": "琳琳自用·快速启动",
       "url": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/tvbox-fast.json"
     },
