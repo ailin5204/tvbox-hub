@@ -146,8 +146,10 @@ def select_modules(
         cand = cands[idx]
         stype = mod.get("type", cand.get("tvbox", {}).get("type"))
 
-        # Spider sites must match the active feed's spider jar/profile.
-        if stype == 3 and active_spider and cand.get("spider_key") != active_spider:
+        # Spider sites must match the active feed's spider jar/profile, except
+        # standalone Python/JS modules that carry their own runtime file.
+        standalone = bool(mod.get("standalone"))
+        if stype == 3 and active_spider and not standalone and cand.get("spider_key") != active_spider:
             skipped.append({"id": mid, "reason": "spider standby"})
             continue
 
@@ -188,6 +190,7 @@ def select_modules(
             "healed": bool(h.get("healed")),
             "feed_id": cand.get("feed_id"),
             "active_base": active_base,
+            "python": bool(mod.get("python") or mod.get("runtime") == "python"),
         }
         selected.append(entry)
         if stype == 1 and st == "ok":
@@ -298,6 +301,12 @@ def main() -> int:
     modules = load_modules()
 
     entries, upstreams, skipped = select_modules(modules, health, active_feed, settings)
+    python_entries = [e for e in entries if e.get("python")]
+    regular_entries = [e for e in entries if not e.get("python")]
+    python_keys = {
+        str((e.get("tvbox") or {}).get("key") or e.get("id"))
+        for e in python_entries
+    }
     site_limit_max = int(settings.get("max_sites", 150))
     entries_total = len(entries)
 
@@ -328,7 +337,8 @@ def main() -> int:
                 cfg[k] = active_feed[k]
 
     site_entries = entries
-    lite_entries = entries
+    # Keep LITE broadly compatible: no standalone Python spiders there.
+    lite_entries = regular_entries
     gateway = settings.get("gateway") or {}
     gateway_site = None
     if gateway.get("enabled", True) and gateway.get("public_url"):
@@ -377,6 +387,8 @@ def main() -> int:
     fourk_sites = []
     for s in cfg["sites"]:
         name = str(s.get("name") or "")
+        if s.get("key") in python_keys:
+            continue
         if (gateway_key and s.get("key") == gateway_key) or (
             s.get("type") == 3 and fourk_pattern.search(name)
         ):
@@ -388,7 +400,8 @@ def main() -> int:
     tv_sites = [
         copy.deepcopy(s)
         for s in cfg["sites"]
-        if not (s.get("type") == 3 and fourk_pattern.search(str(s.get("name") or "")))
+        if s.get("key") not in python_keys
+        and not (s.get("type") == 3 and fourk_pattern.search(str(s.get("name") or "")))
     ]
     tv_cfg: Dict[str, Any] = copy.deepcopy(cfg)
     tv_cfg["sites"] = tv_sites
@@ -417,12 +430,14 @@ def main() -> int:
     fast_spiders = [
         copy.deepcopy(s)
         for s in cfg["sites"]
-        if s.get("type") == 3 and fourk_pattern.search(str(s.get("name") or ""))
+        if s.get("key") not in python_keys
+        and s.get("type") == 3
+        and fourk_pattern.search(str(s.get("name") or ""))
     ][:10]
     if len(fast_spiders) < 6:
         existing_keys = {s.get("key") for s in fast_spiders}
         for s in cfg["sites"]:
-            if s.get("type") == 3 and s.get("key") not in existing_keys:
+            if s.get("type") == 3 and s.get("key") not in python_keys and s.get("key") not in existing_keys:
                 fast_spiders.append(copy.deepcopy(s))
                 existing_keys.add(s.get("key"))
             if len(fast_spiders) >= 10:

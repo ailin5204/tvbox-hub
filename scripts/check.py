@@ -263,6 +263,17 @@ def probe_candidate(cand: Dict[str, Any], timeout: float, settings: Dict[str, An
         return test_maccms(probe, timeout, settings)
     if ptype == "http":
         return test_http(probe, timeout)
+    if ptype == "local":
+        rel = str(probe.get("path") or "").lstrip("/")
+        p = ROOT / rel if rel else None
+        ok = bool(p and p.is_file() and p.stat().st_size > 0)
+        return {
+            "ok": ok,
+            "latency_ms": 0,
+            "speed_mbps": 0.0,
+            "score": 800.0 if ok else 0.0,
+            "error": None if ok else f"local file missing: {rel}",
+        }
     if ptype == "spider":
         ext_url = probe.get("ext_url")
         if ext_url:
@@ -288,7 +299,10 @@ def check_module(mod: Dict[str, Any], active_spider: Optional[str], feed_map: Di
         return {"status": "failed", "checked_at": now, "error": "no candidates"}
 
     stype = mod.get("type")
-    if stype == 3 and active_spider:
+    # Standalone Python/JS modules run directly from their own api file and do
+    # not depend on the active feed's spider jar profile.
+    standalone = bool(mod.get("standalone"))
+    if stype == 3 and active_spider and not standalone:
         # Only the spider profile matching the active feed can be used by TVBox.
         eligible = [c for c in cands if c.get("spider_key") == active_spider]
         if not eligible:
@@ -306,7 +320,7 @@ def check_module(mod: Dict[str, Any], active_spider: Optional[str], feed_map: Di
         if cand not in eligible:
             continue
         feed = feed_map.get(cand.get("feed_id"), {})
-        if stype == 3:
+        if stype == 3 and not standalone:
             if not feed or not feed.get("ok"):
                 last_error = f"feed {cand.get('feed_id')} not ok"
                 continue

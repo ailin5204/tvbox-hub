@@ -1,30 +1,30 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-22T10:40:06+00:00
+- generated_at: 2026-12-22T14:42:24+00:00
 - active_feed: 王二小-主源 (`wangerxiao`)
 - spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d972360452f7c9599f9d5a2f4fa6471f.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f`
-- published sites: **105** (lite: 20)
+- published sites: **106** (lite: 20)
 - healthy API upstreams: **6**
 - healed modules: **0**
-- total known modules: 469
+- total known modules: 470
 - skipped/unhealthy: 364
 
 ## Fastest API sources
 
 | site | latency | speed | score |
 |---|---:|---:|---:|
-| 🐯虎牙采集 | 383 ms | 0.0 MB/s | 1123.4 |
-| ️天堂┃采集 | 620 ms | 0.0 MB/s | 1076.0 |
-| 🕹️淘片┃采集 | 676 ms | 0.0 MB/s | 1064.8 |
-| 🌪️暴风影音 | 827 ms | 0.0 MB/s | 1034.6 |
-| 影视 | 暴風[直连] | 848 ms | 0.0 MB/s | 1030.4 |
-| 🎏百度┃采集 | 1154 ms | 0.0 MB/s | 969.2 |
+| 影视 | 暴風[直连] | 485 ms | 0.0 MB/s | 1103.0 |
+| 🌪️暴风影音 | 850 ms | 0.0 MB/s | 1030.0 |
+| 🐯虎牙采集 | 881 ms | 0.0 MB/s | 1023.8 |
+| ️天堂┃采集 | 1203 ms | 0.0 MB/s | 959.4 |
+| 🎏百度┃采集 | 2202 ms | 0.0 MB/s | 759.6 |
+| 🕹️淘片┃采集 | 3356 ms | 0.0 MB/s | 528.8 |
 
 ## Failed / skipped (first 30)
 
 - `t1-49zy-79f61cdcd3`: health=failed
 - `t1-MV_vod-037a4dedaa`: health=failed
-- `t1-csp-8590610f82`: health=failed
+- `t1-csp-8590610f82`: non-direct play url (needs parser)
 - `t1-csp-deb18178a2`: health=failed
 - `t1-csp_SNzy-1a1f8c9bca`: health=failed
 - `t1-feisu-75628b7fb0`: health=failed
@@ -42,7 +42,7 @@
 - `t1-site-a4f30cd2b6`: non-direct play url (needs parser)
 - `t1-site-a939cb5450`: non-direct play url (needs parser)
 - `t1-site-b1479e02ed`: health=failed
-- `t1-site-c25272cdbc`: health=failed
+- `t1-site-c25272cdbc`: non-direct play url (needs parser)
 - `t1-site-c53aca10e9`: non-direct play url (needs parser)
 - `t1-site-c8ecb3ede4`: non-direct play url (needs parser)
 - `t1-site-eb0fff054e`: non-direct play url (needs parser)
