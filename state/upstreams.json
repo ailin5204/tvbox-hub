@@ -1,33 +1,13 @@
 {
-  "generated_at": "2026-12-22T14:42:24+00:00",
+  "generated_at": "2026-12-22T14:43:19+00:00",
   "upstreams": [
-    {
-      "id": "t1-site-0fde3bc5d0",
-      "key": "暴風",
-      "name": "影视 | 暴風[直连]",
-      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-      "score": 1103.0,
-      "latency_ms": 485,
-      "speed_mbps": 0.0,
-      "priority": 64
-    },
-    {
-      "id": "t1-site-ac47920ebd",
-      "key": "暴风采集",
-      "name": "🌪️暴风影音",
-      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
-      "score": 1030.0,
-      "latency_ms": 850,
-      "speed_mbps": 0.0,
-      "priority": 70
-    },
     {
       "id": "t1-site-f5f8bb46e6",
       "key": "虎牙",
       "name": "🐯虎牙采集",
       "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-      "score": 1023.8,
-      "latency_ms": 881,
+      "score": 1140.4,
+      "latency_ms": 298,
       "speed_mbps": 0.0,
       "priority": 70
     },
@@ -36,30 +16,50 @@
       "key": "电影天堂",
       "name": "️天堂┃采集",
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
-      "score": 959.4,
-      "latency_ms": 1203,
+      "score": 1094.2,
+      "latency_ms": 529,
       "speed_mbps": 0.0,
       "priority": 64
-    },
-    {
-      "id": "t1-site-5a2af4e12f",
-      "key": "百度",
-      "name": "🎏百度┃采集",
-      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "score": 759.6,
-      "latency_ms": 2202,
-      "speed_mbps": 0.0,
-      "priority": 70
     },
     {
       "id": "t1-taopian-5d1a457e47",
       "key": "taopian",
       "name": "🕹️淘片┃采集",
       "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-      "score": 528.8,
-      "latency_ms": 3356,
+      "score": 1060.6,
+      "latency_ms": 697,
       "speed_mbps": 0.0,
       "priority": 70
+    },
+    {
+      "id": "t1-site-5a2af4e12f",
+      "key": "百度",
+      "name": "🎏百度┃采集",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+      "score": 1037.8,
+      "latency_ms": 811,
+      "speed_mbps": 0.0,
+      "priority": 70
+    },
+    {
+      "id": "t1-site-ac47920ebd",
+      "key": "暴风采集",
+      "name": "🌪️暴风影音",
+      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+      "score": 1036.8,
+      "latency_ms": 816,
+      "speed_mbps": 0.0,
+      "priority": 70
+    },
+    {
+      "id": "t1-site-0fde3bc5d0",
+      "key": "暴風",
+      "name": "影视 | 暴風[直连]",
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "score": 1024.0,
+      "latency_ms": 880,
+      "speed_mbps": 0.0,
+      "priority": 64
     }
   ]
 }
