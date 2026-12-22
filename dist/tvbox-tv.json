@@ -202,6 +202,7 @@
   "warningText": "琳琳自用 自动更新",
   "sites": [
     {
+<<<<<<< HEAD
       "key": "虎牙",
       "name": "🐯虎牙采集",
       "type": 1,
@@ -332,6 +333,8 @@
       "changeable": 1
     },
     {
+=======
+>>>>>>> 8919594 (feat: exclude direct APIs, keep spider and Python sources)
       "key": "Douban",
       "name": "🐮【免费分享】🐮",
       "type": 3,
@@ -1141,41 +1144,6 @@
       "api": "csp_SoAiQuanPanGuard",
       "searchable": 1,
       "changeable": 0
-    },
-    {
-      "key": "索尼",
-      "name": "影视 | 索尼[直连]",
-      "type": 0,
-      "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "欧美剧",
-        "港剧",
-        "台剧",
-        "韩剧",
-        "日剧",
-        "泰剧",
-        "纪录片",
-        "海外剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫",
-        "影视解说"
-      ]
     }
   ]
 }

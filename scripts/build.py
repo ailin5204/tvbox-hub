@@ -301,6 +301,17 @@ def main() -> int:
     modules = load_modules()
 
     entries, upstreams, skipped = select_modules(modules, health, active_feed, settings)
+    exclude_direct = bool(settings.get("exclude_direct_apis", False))
+    direct_compat_sites = [
+        copy.deepcopy(e["tvbox"])
+        for e in entries
+        if e.get("type") == 1 and isinstance(e.get("tvbox"), dict)
+    ]
+    if exclude_direct:
+        # User preference: publish only spider/Python sources, never direct
+        # MacCMS/XML API sites. Keep them only for the compatibility variants
+        # that cannot run Java/Python spiders.
+        entries = [e for e in entries if e.get("type") not in (0, 1)]
     python_entries = [e for e in entries if e.get("python")]
     regular_entries = [e for e in entries if not e.get("python")]
     python_keys = {
@@ -375,7 +386,11 @@ def main() -> int:
         "name": cfg.get("name", ""),
         "title": cfg.get("title", ""),
         "warningText": cfg.get("warningText", ""),
-        "sites": [copy.deepcopy(s) for s in cfg["sites"] if s.get("type") == 1],
+        "sites": (
+            copy.deepcopy(direct_compat_sites)
+            if exclude_direct
+            else [copy.deepcopy(s) for s in cfg["sites"] if s.get("type") == 1]
+        ),
         "parses": copy.deepcopy(cfg.get("parses", [])),
         "lives": copy.deepcopy(cfg.get("lives", [])),
         "rules": copy.deepcopy(cfg.get("rules", [])),
@@ -414,7 +429,11 @@ def main() -> int:
 
     # Ultra-compatible mobile config: only the fields present in classic TVBox JSON.
     mobile_cfg: Dict[str, Any] = {
-        "sites": [copy.deepcopy(s) for s in cfg["sites"] if s.get("type") == 1],
+        "sites": (
+            copy.deepcopy(direct_compat_sites)
+            if exclude_direct
+            else [copy.deepcopy(s) for s in cfg["sites"] if s.get("type") == 1]
+        ),
         "warningText": cfg.get("warningText", ""),
     }
 
@@ -445,15 +464,20 @@ def main() -> int:
     fast_cfg: Dict[str, Any] = copy.deepcopy(cfg)
     fast_cfg["sites"] = fast_sites + fast_apis + fast_spiders
 
-    # Extreme speed config: only the fastest direct MacCMS APIs, no spider jar
-    # and no extra metadata, so app startup and page loading stay minimal.
-    speed_apis = [
-        copy.deepcopy(s)
-        for s in cfg["sites"]
-        if s.get("type") == 1 and (not gateway_key or s.get("key") != gateway_key)
-    ][:10]
+    # Extreme speed config: a small set of fastest spider sites (plus the
+    # standalone Python source when available), no direct APIs and no extra
+    # metadata. The spider jar is required because all remaining sites use it.
+    speed_sites: List[Dict[str, Any]] = []
+    if python_entries:
+        speed_sites.append(copy.deepcopy(python_entries[0]["tvbox"]))
+    speed_sites += [
+        copy.deepcopy(e["tvbox"])
+        for e in regular_entries
+        if e.get("type") == 3
+    ][: max(0, 10 - len(speed_sites))]
     speed_cfg: Dict[str, Any] = {
-        "sites": speed_apis,
+        "spider": cfg.get("spider", ""),
+        "sites": speed_sites,
         "warningText": cfg.get("warningText", ""),
     }
 

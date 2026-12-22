@@ -202,6 +202,7 @@
   "warningText": "琳琳自用 自动更新",
   "sites": [
     {
+<<<<<<< HEAD
       "key": "虎牙",
       "name": "🐯虎牙采集",
       "type": 1,
@@ -313,6 +314,8 @@
       "filterable": 0
     },
     {
+=======
+>>>>>>> 8919594 (feat: exclude direct APIs, keep spider and Python sources)
       "key": "花卷",
       "name": "💓花卷┃4K💓‍",
       "type": 3,

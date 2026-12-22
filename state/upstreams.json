@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "generated_at": "2026-12-22T14:51:48+00:00",
+=======
+  "generated_at": "2026-12-22T14:54:51+00:00",
+>>>>>>> 8919594 (feat: exclude direct APIs, keep spider and Python sources)
   "upstreams": [
     {
       "id": "t1-site-f5f8bb46e6",

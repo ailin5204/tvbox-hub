@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "generated_at": "2026-12-22T14:51:48+00:00",
+=======
+  "generated_at": "2026-12-22T14:54:51+00:00",
+>>>>>>> 8919594 (feat: exclude direct APIs, keep spider and Python sources)
   "active_feed": {
     "id": "wangerxiao",
     "name": "王二小-主源",
@@ -13,14 +17,14 @@
     "disabled": 1
   },
   "published": {
-    "full_sites": 106,
+    "full_sites": 99,
     "lite_sites": 20,
     "ios_sites": 6,
     "fourk_sites": 18,
-    "tv_sites": 87,
+    "tv_sites": 80,
     "mobile_sites": 6,
-    "fast_sites": 14,
-    "speed_sites": 6,
+    "fast_sites": 10,
+    "speed_sites": 10,
     "upstreams": 6,
     "healed": 0
   },
