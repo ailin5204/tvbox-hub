@@ -113,6 +113,12 @@ cat /root/dsh/projects/tvbox-hub-probe/state/probe_summary.json
 
 - 独立目录：`/root/dsh/projects/tvbox-hub-probe`，每轮 `git reset --hard origin/main`，不保留本地改动
 - 周期：默认 600 秒，可用 `PROBE_INTERVAL` 覆盖
-- 检测项：feed 可用数、健康模块数、完整版/4K/极速版数量、是否误混入直连 API、`quark_fast` 是否正常
+- 检测项：feed 可用数、健康模块数、完整版/4K/极速版数量、是否误混入直连 API、六个 `quark_fast_*` 站点是否正常
 - 停止：`bash deploy/stop_probe.sh`
 - 正式发布仍由 GitHub Actions 每 30 分钟执行
+
+## 夸克满速版（六个独立站点）
+
+`assets/py/quark-fast.py` 支持通过 `ext.site` 单独指定站点，主配置里拆成六个独立入口：
+`多多·夸克满速`、`花卷·夸克满速`、`木偶·夸克满速`、`玩偶·夸克满速`、`虎斑·夸克满速`、`欧歌·夸克满速`。
+每个入口都有各自的分类（电影/剧集/综艺/动漫/纪录片/短剧，玩偶为专属分类）、筛选、搜索和详情。

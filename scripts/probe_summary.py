@@ -45,16 +45,25 @@ def main() -> int:
         problems.append(f"full config too small: {len(sites)}")
     if any(s.get("type") in (0, 1) for s in sites if isinstance(s, dict)):
         problems.append("direct API site found in full config")
-    if not any(s.get("key") == "quark_fast" for s in sites if isinstance(s, dict)):
-        problems.append("quark_fast missing from full config")
+    quark_slugs = ("duoduo", "huajuan", "muou", "wanao", "huban", "ouge")
+    quark_keys = {f"quark_fast_{slug}" for slug in quark_slugs}
+    full_keys = {str(s.get("key")) for s in sites if isinstance(s, dict)}
+    missing_quark = sorted(quark_keys - full_keys)
+    if missing_quark:
+        problems.append(f"quark_fast sites missing: {missing_quark}")
     if len(fourk_sites) < 5:
         problems.append(f"4k config too small: {len(fourk_sites)}")
     if int(counts.get("ok") or 0) < 50:
         problems.append(f"healthy modules low: {counts.get('ok')}")
 
-    quark_health = (health.get("modules") or {}).get("manual-python-quark-fast")
-    if not isinstance(quark_health, dict) or quark_health.get("status") not in ("ok", "degraded"):
-        problems.append("quark_fast health check is not ok")
+    mod_health = health.get("modules") or {}
+    bad_quark = []
+    for slug in quark_slugs:
+        h = mod_health.get(f"manual-python-quark-{slug}")
+        if not isinstance(h, dict) or h.get("status") not in ("ok", "degraded"):
+            bad_quark.append(slug)
+    if bad_quark:
+        problems.append(f"quark_fast health check failed: {bad_quark}")
 
     ok_feeds = int(feeds.get("ok_feeds") or 0)
     total_feeds = int(feeds.get("total_feeds") or 0)
@@ -78,7 +87,8 @@ def main() -> int:
             "lite": len(lite.get("sites") or []),
             "fourk": len(fourk_sites),
             "speed": len(speed.get("sites") or []),
-            "quark_fast": any(s.get("key") == "quark_fast" for s in sites if isinstance(s, dict)),
+            "quark_fast": not missing_quark,
+            "quark_fast_sites": sorted(quark_keys & full_keys),
         },
     }
     out = ROOT / "state" / "probe_summary.json"

@@ -1633,6 +1633,7 @@ def maccms_category(site, tid, pg, extend):
 class Spider(Spider):
     def __init__(self):
         self.sites = {}
+        self.only_site = ""
         self.quark = None
         self.proxy = None
         self.accel_on = True
@@ -1654,6 +1655,7 @@ class Spider(Spider):
             ext = json.loads(extend) if isinstance(extend, str) and extend else (extend or {})
         except Exception:
             ext = {}
+        self.only_site = str(ext.get("site") or ext.get("site_id") or "").strip()
         self.sites = {}
         for cfg in SITES:
             site = dict(cfg)
@@ -1751,6 +1753,27 @@ class Spider(Spider):
 
     def homeContent(self, filter):
         self._ensure_sites()
+        if self.only_site:
+            site = self.sites.get(self.only_site)
+            if site is None:
+                return {"class": [], "filters": {}}
+            cats = self._site_cats(site)
+            classes = [{"type_id": str(c["v"]), "type_name": c["n"]} for c in cats]
+            res = {"class": classes}
+            if filter:
+                f = FILTERS_WOGG if site["type"] == "wogg" else FILTERS_WEBSHARE
+                filters = {}
+                for c in cats:
+                    filters[str(c["v"])] = [
+                        {"key": "by", "name": "排序", "value": f["by"]},
+                        {"key": "class", "name": "类型", "value": f["class"]},
+                        {"key": "area", "name": "地区", "value": f["area"]},
+                        {"key": "year", "name": "年份", "value": f["year"]},
+                        {"key": "quark", "name": "夸克",
+                         "value": [{"n": "不限", "v": "0"}, {"n": "仅夸克免登", "v": "1"}]},
+                    ]
+                res["filters"] = filters
+            return res
         classes = [{"type_id": s["id"], "type_name": s["name"]} for s in SITES]
         res = {"class": classes}
         if filter:
@@ -1776,11 +1799,16 @@ class Spider(Spider):
     def categoryContent(self, tid, pg, filter, extend):
         self._ensure_sites()
         pg = int(pg or 1)
-        site = self.sites.get(str(tid))
+        if self.only_site:
+            site = self.sites.get(self.only_site)
+        else:
+            site = self.sites.get(str(tid))
         if site is None:
             return {"list": [], "page": pg, "pagecount": 1, "limit": 90, "total": 0}
         _ensure_url(site)
         ext = dict(extend or {})
+        if self.only_site:
+            ext["cateId"] = str(tid)
         if not ext.get("cateId"):
             ext["cateId"] = self._site_cats(site)[0]["v"]
         ckey = (site["id"], pg, json.dumps(ext, sort_keys=True, ensure_ascii=False),
@@ -1789,7 +1817,7 @@ class Spider(Spider):
         if ent and time.time() - ent[1] < 300:
             return {"list": [dict(v) for v in ent[0]], "page": pg, "pagecount": 999,
                     "limit": 90, "total": 999999}
-        vods = self._call(site, lambda: maccms_category(site, tid, pg, ext))
+        vods = self._call(site, lambda: maccms_category(site, site["id"], pg, ext))
         if vods and str(ext.get("quark")) == "1":
             vods = self._verify_pan(site, vods, check_play=not self.fast_filter)
         for v in vods:
@@ -1816,7 +1844,10 @@ class Spider(Spider):
     def searchContent(self, key, quick, pg="1"):
         self._ensure_sites()
         pg = int(pg or 1)
-        order = [self.sites[i] for i in SITE_IDS]
+        if self.only_site:
+            order = [self.sites[self.only_site]] if self.only_site in self.sites else []
+        else:
+            order = [self.sites[i] for i in SITE_IDS]
         ex = ThreadPoolExecutor(max_workers=len(order))
         futs = [ex.submit(self._search_one, s, key, pg) for s in order]
         _fwait(futs, timeout=15)
@@ -1917,7 +1948,7 @@ class Spider(Spider):
                     pass
                 return other, links
 
-            others = [self.sites[i] for i in SITE_IDS if i != cur["id"]]
+            others = [] if self.only_site else [self.sites[i] for i in SITE_IDS if i != cur["id"]]
             with ThreadPoolExecutor(max_workers=len(others)) as ex:
                 res = list(ex.map(probe, others))
             found, seen = [], set(tried)

@@ -1,34 +1,208 @@
 {
-  "id": "manual-python-quark-fast",
-  "name": "免登录夸克·满速版",
-  "type": 3,
-  "enabled": true,
-  "priority": 180,
-  "standalone": true,
-  "python": true,
-  "primary": {
-    "feed_id": "manual",
-    "feed_name": "manual-pinned",
-    "feed_priority": 180,
-    "feed_role": "primary",
-    "spider_key": "",
-    "spider_url": "",
-    "spider_md5": null,
-    "tvbox": {
-      "key": "quark_fast",
-      "name": "免登录夸克·满速版",
+  "modules": [
+    {
+      "id": "manual-python-quark-duoduo",
+      "name": "多多·夸克满速",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/assets/py/quark-fast.py",
-      "ext": "{\"accel\":\"1\",\"fast\":\"1\"}",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "enabled": true,
+      "priority": 180,
+      "standalone": true,
+      "python": true,
+      "primary": {
+        "feed_id": "manual",
+        "feed_name": "manual-pinned",
+        "feed_priority": 180,
+        "feed_role": "primary",
+        "spider_key": "",
+        "spider_url": "",
+        "spider_md5": null,
+        "tvbox": {
+          "key": "quark_fast_duoduo",
+          "name": "多多·夸克满速",
+          "type": 3,
+          "api": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/assets/py/quark-fast.py",
+          "ext": "{\"site\":\"多多\",\"accel\":\"1\",\"fast\":\"1\"}",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1
+        },
+        "probe": {
+          "type": "local",
+          "path": "assets/py/quark-fast.py",
+          "optional": false
+        }
+      },
+      "fallbacks": []
     },
-    "probe": {
-      "type": "local",
-      "path": "assets/py/quark-fast.py",
-      "optional": false
+    {
+      "id": "manual-python-quark-huajuan",
+      "name": "花卷·夸克满速",
+      "type": 3,
+      "enabled": true,
+      "priority": 180,
+      "standalone": true,
+      "python": true,
+      "primary": {
+        "feed_id": "manual",
+        "feed_name": "manual-pinned",
+        "feed_priority": 180,
+        "feed_role": "primary",
+        "spider_key": "",
+        "spider_url": "",
+        "spider_md5": null,
+        "tvbox": {
+          "key": "quark_fast_huajuan",
+          "name": "花卷·夸克满速",
+          "type": 3,
+          "api": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/assets/py/quark-fast.py",
+          "ext": "{\"site\":\"花卷\",\"accel\":\"1\",\"fast\":\"1\"}",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1
+        },
+        "probe": {
+          "type": "local",
+          "path": "assets/py/quark-fast.py",
+          "optional": false
+        }
+      },
+      "fallbacks": []
+    },
+    {
+      "id": "manual-python-quark-muou",
+      "name": "木偶·夸克满速",
+      "type": 3,
+      "enabled": true,
+      "priority": 180,
+      "standalone": true,
+      "python": true,
+      "primary": {
+        "feed_id": "manual",
+        "feed_name": "manual-pinned",
+        "feed_priority": 180,
+        "feed_role": "primary",
+        "spider_key": "",
+        "spider_url": "",
+        "spider_md5": null,
+        "tvbox": {
+          "key": "quark_fast_muou",
+          "name": "木偶·夸克满速",
+          "type": 3,
+          "api": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/assets/py/quark-fast.py",
+          "ext": "{\"site\":\"木偶\",\"accel\":\"1\",\"fast\":\"1\"}",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1
+        },
+        "probe": {
+          "type": "local",
+          "path": "assets/py/quark-fast.py",
+          "optional": false
+        }
+      },
+      "fallbacks": []
+    },
+    {
+      "id": "manual-python-quark-wanao",
+      "name": "玩偶·夸克满速",
+      "type": 3,
+      "enabled": true,
+      "priority": 180,
+      "standalone": true,
+      "python": true,
+      "primary": {
+        "feed_id": "manual",
+        "feed_name": "manual-pinned",
+        "feed_priority": 180,
+        "feed_role": "primary",
+        "spider_key": "",
+        "spider_url": "",
+        "spider_md5": null,
+        "tvbox": {
+          "key": "quark_fast_wanao",
+          "name": "玩偶·夸克满速",
+          "type": 3,
+          "api": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/assets/py/quark-fast.py",
+          "ext": "{\"site\":\"玩偶\",\"accel\":\"1\",\"fast\":\"1\"}",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1
+        },
+        "probe": {
+          "type": "local",
+          "path": "assets/py/quark-fast.py",
+          "optional": false
+        }
+      },
+      "fallbacks": []
+    },
+    {
+      "id": "manual-python-quark-huban",
+      "name": "虎斑·夸克满速",
+      "type": 3,
+      "enabled": true,
+      "priority": 180,
+      "standalone": true,
+      "python": true,
+      "primary": {
+        "feed_id": "manual",
+        "feed_name": "manual-pinned",
+        "feed_priority": 180,
+        "feed_role": "primary",
+        "spider_key": "",
+        "spider_url": "",
+        "spider_md5": null,
+        "tvbox": {
+          "key": "quark_fast_huban",
+          "name": "虎斑·夸克满速",
+          "type": 3,
+          "api": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/assets/py/quark-fast.py",
+          "ext": "{\"site\":\"虎斑\",\"accel\":\"1\",\"fast\":\"1\"}",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1
+        },
+        "probe": {
+          "type": "local",
+          "path": "assets/py/quark-fast.py",
+          "optional": false
+        }
+      },
+      "fallbacks": []
+    },
+    {
+      "id": "manual-python-quark-ouge",
+      "name": "欧歌·夸克满速",
+      "type": 3,
+      "enabled": true,
+      "priority": 180,
+      "standalone": true,
+      "python": true,
+      "primary": {
+        "feed_id": "manual",
+        "feed_name": "manual-pinned",
+        "feed_priority": 180,
+        "feed_role": "primary",
+        "spider_key": "",
+        "spider_url": "",
+        "spider_md5": null,
+        "tvbox": {
+          "key": "quark_fast_ouge",
+          "name": "欧歌·夸克满速",
+          "type": 3,
+          "api": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/assets/py/quark-fast.py",
+          "ext": "{\"site\":\"欧歌\",\"accel\":\"1\",\"fast\":\"1\"}",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1
+        },
+        "probe": {
+          "type": "local",
+          "path": "assets/py/quark-fast.py",
+          "optional": false
+        }
+      },
+      "fallbacks": []
     }
-  },
-  "fallbacks": []
+  ]
 }

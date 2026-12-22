@@ -462,19 +462,17 @@ def main() -> int:
             if len(fast_spiders) >= 10:
                 break
     fast_cfg: Dict[str, Any] = copy.deepcopy(cfg)
-    fast_cfg["sites"] = fast_sites + fast_apis + fast_spiders
+    fast_cfg["sites"] = [copy.deepcopy(e["tvbox"]) for e in python_entries] + fast_sites + fast_apis + fast_spiders
 
     # Extreme speed config: a small set of fastest spider sites (plus the
     # standalone Python source when available), no direct APIs and no extra
     # metadata. The spider jar is required because all remaining sites use it.
-    speed_sites: List[Dict[str, Any]] = []
-    if python_entries:
-        speed_sites.append(copy.deepcopy(python_entries[0]["tvbox"]))
+    speed_sites: List[Dict[str, Any]] = [copy.deepcopy(e["tvbox"]) for e in python_entries]
     speed_sites += [
         copy.deepcopy(e["tvbox"])
         for e in regular_entries
         if e.get("type") == 3
-    ][: max(0, 10 - len(speed_sites))]
+    ][: max(0, 14 - len(speed_sites))]
     speed_cfg: Dict[str, Any] = {
         "spider": cfg.get("spider", ""),
         "sites": speed_sites,
