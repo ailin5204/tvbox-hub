@@ -99,3 +99,20 @@ https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/dist/tvbox.json
 
 - GitHub 仓库：`.github/workflows/update.yml`，每 30 分钟自动执行
 - 沙盒服务器：`deploy/run_cycle.sh` + `deploy/start.sh`（无 systemd，容器重启后需重新执行 `deploy/start.sh`）
+
+## 沙盒预检（不参与发布）
+
+沙盒只跑 10 分钟一次的独立预检，不修改线上 `dist`，也不与 GitHub Actions 抢提交：
+
+```bash
+cd /root/dsh/projects/tvbox-hub
+bash deploy/start_probe.sh
+tail -f logs/probe-daemon.log
+cat /root/dsh/projects/tvbox-hub-probe/state/probe_summary.json
+```
+
+- 独立目录：`/root/dsh/projects/tvbox-hub-probe`，每轮 `git reset --hard origin/main`，不保留本地改动
+- 周期：默认 600 秒，可用 `PROBE_INTERVAL` 覆盖
+- 检测项：feed 可用数、健康模块数、完整版/4K/极速版数量、是否误混入直连 API、`quark_fast` 是否正常
+- 停止：`bash deploy/stop_probe.sh`
+- 正式发布仍由 GitHub Actions 每 30 分钟执行
