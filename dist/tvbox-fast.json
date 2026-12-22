@@ -275,14 +275,6 @@
       ]
     },
     {
-      "key": "百度",
-      "name": "🎏百度┃采集",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 0
-    },
-    {
       "key": "暴风采集",
       "name": "🌪️暴风影音",
       "type": 1,
@@ -311,6 +303,14 @@
         "新马泰综艺",
         "纪录片"
       ]
+    },
+    {
+      "key": "百度",
+      "name": "🎏百度┃采集",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "filterable": 0
     },
     {
       "key": "花卷",

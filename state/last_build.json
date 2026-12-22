@@ -1,10 +1,6 @@
 {
   "ok": true,
-<<<<<<< HEAD
-  "built_at": "2026-12-22T14:43:19+00:00",
-=======
-  "built_at": "2026-12-22T14:50:02+00:00",
->>>>>>> d916a5e (feat: add extreme speed config with fastest direct APIs)
+  "built_at": "2026-12-22T14:51:48+00:00",
   "active_feed": "wangerxiao",
   "sites": 106,
   "lite_sites": 20,
