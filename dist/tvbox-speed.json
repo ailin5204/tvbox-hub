@@ -1,5 +1,5 @@
 {
-  "spider": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/9f06d14f985ad1cd1c8853aa29e283cd.jpg;md5;9f06d14f985ad1cd1c8853aa29e283cd",
+  "spider": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/65595ad82b08ccd88b5b520535e4bb19.jpg;md5;65595ad82b08ccd88b5b520535e4bb19",
   "sites": [
     {
       "key": "花卷",
@@ -56,23 +56,6 @@
         "version": "1.0.0.3",
         "decrypt": "1"
       },
-      "changeable": 1
-    },
-    {
-      "key": "半日99",
-      "name": "半日暇 | 免扫4K",
-      "type": 3,
-      "api": "csp_App99",
-      "ext": {
-        "host": "http://103.217.190.91:19987/app/bn",
-        "versionName": "3.5.8",
-        "name": "半日闲",
-        "package": "com.yf.lelian",
-        "buildNumber": "2001",
-        "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
-      },
-      "searchable": 1,
-      "quickSearch": 1,
       "changeable": 1
     },
     {
@@ -169,6 +152,42 @@
         "分类url": "https://www.foxjun.com/channel/{cateId}.html?apage1={catepg}",
         "分类": "国产剧$guochanju#电影$dianying#动画$donghua#美欧剧$meiouju#日韩剧$rihanju"
       }
+    },
+    {
+      "key": "乐哥特供-4K动漫",
+      "name": "4K┃动漫",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "请求头": "User-Agent$MOBILE_UA",
+        "编码": "UTF-8",
+        "主页url": "https://cn.agekkkk.com/",
+        "数组": "lazyload\"&&</a>",
+        "标题": "title=\"&&\"",
+        "图片": "data-original=\"&&\"",
+        "副标题": "bbFB text-right\"><b>&&</b>",
+        "链接": "href=\"&&\"",
+        "播放数组": "class=\"play-list-content\"&&</ul>",
+        "播放列表": "<a&&a>",
+        "播放链接": "href=\"&&\"",
+        "播放标题": ">&&</",
+        "线路数组": "href=\"\\#playlist&&</a>",
+        "线路标题": "陆城专线",
+        "跳转播放链接": "urlDecode(var player_*\"url\":\"&&\")",
+        "搜索url": "https://cn.agekkkk.com/search/{wd}----------{pg}---.html",
+        "搜索数组": "lazyload\"&&</a>",
+        "搜索标题": "title=\"&&\"",
+        "搜索图片": "data-original=\"&&\"",
+        "搜索副标题": "bbFB text-right\"><b>&&</b>",
+        "搜索链接": "href=\"&&\"",
+        "简介": "style=\"display: none;\">&&</span>",
+        "分类url": "https://cn.agekkkk.com/type/{cateId}-{catePg}.html",
+        "分类": "日韩漫$1#国产漫$2#动态漫$5#特摄片$4#欧美漫$3"
+      },
+      "changeable": 1
     }
   ],
   "warningText": "琳琳自用 自动更新"

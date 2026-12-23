@@ -1,8 +1,8 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-23T00:29:14+00:00
+- generated_at: 2026-12-23T00:30:05+00:00
 - active_feed: 牛虎-主源 (`niubihu`)
-- spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/9f06d14f985ad1cd1c8853aa29e283cd.jpg;md5;9f06d14f985ad1cd1c8853aa29e283cd`
+- spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/65595ad82b08ccd88b5b520535e4bb19.jpg;md5;65595ad82b08ccd88b5b520535e4bb19`
 - published sites: **40** (lite: 12, speed: 10)
 - healthy API upstreams: **14**
 - healed modules: **0**
@@ -13,20 +13,20 @@
 
 | site | latency | speed | score |
 |---|---:|---:|---:|
-| 🐯虎牙采集 | 172 ms | 0.0 MB/s | 1165.6 |
-| ❤光速资源 | 276 ms | 0.0 MB/s | 1144.8 |
-| 魔都资源 | 305 ms | 0.0 MB/s | 1139.0 |
-| 大众影视 | 310 ms | 0.0 MB/s | 1138.0 |
-| ❤ikun资源 | 370 ms | 0.0 MB/s | 1126.0 |
-| ♾️┃无尽┃采集 | 381 ms | 0.0 MB/s | 1123.8 |
-| ️天堂┃采集 | 461 ms | 0.0 MB/s | 1107.8 |
-| ❤优质资源 | 483 ms | 0.0 MB/s | 1103.4 |
-| ❤淘片资源 | 807 ms | 0.0 MB/s | 1038.6 |
-| 🌪️暴风影音 | 821 ms | 0.0 MB/s | 1035.8 |
-| 🌪️┃暴风┃采集 | 882 ms | 0.0 MB/s | 1023.6 |
-| ❤百度 | 1442 ms | 0.0 MB/s | 911.6 |
-| 360zy | 1752 ms | 0.0 MB/s | 849.6 |
-| 如意资源 | 2280 ms | 0.0 MB/s | 744.0 |
+| 大众影视 | 156 ms | 0.0 MB/s | 1168.8 |
+| 影视 • 最大 | 197 ms | 0.0 MB/s | 1160.6 |
+| ❤ikun资源 | 205 ms | 0.0 MB/s | 1159.0 |
+| 🐯虎牙采集 | 213 ms | 0.0 MB/s | 1157.4 |
+| ♾️┃无尽┃采集 | 219 ms | 0.0 MB/s | 1156.2 |
+| ❤光速资源 | 238 ms | 0.0 MB/s | 1152.4 |
+| ❤优质资源 | 239 ms | 0.0 MB/s | 1152.2 |
+| ❤淘片资源 | 251 ms | 0.0 MB/s | 1149.8 |
+| ️天堂┃采集 | 392 ms | 0.0 MB/s | 1121.6 |
+| 🌪️暴风影音 | 675 ms | 0.0 MB/s | 1065.0 |
+| 🌪️┃暴风┃采集 | 705 ms | 0.0 MB/s | 1059.0 |
+| ❤百度 | 791 ms | 0.0 MB/s | 1041.8 |
+| 360zy | 881 ms | 0.0 MB/s | 1023.8 |
+| 如意资源 | 1868 ms | 0.0 MB/s | 826.4 |
 
 ## Failed / skipped (first 30)
 
