@@ -1,6 +1,6 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-23T00:26:16+00:00
+- generated_at: 2026-12-23T00:27:23+00:00
 - active_feed: 牛虎-主源 (`niubihu`)
 - spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/9f06d14f985ad1cd1c8853aa29e283cd.jpg;md5;9f06d14f985ad1cd1c8853aa29e283cd`
 - published sites: **64** (lite: 16, speed: 14)

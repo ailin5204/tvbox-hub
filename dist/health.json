@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:26:16+00:00",
+  "generated_at": "2026-12-23T00:27:23+00:00",
   "active_feed": {
     "id": "niubihu",
     "name": "牛虎-主源",
@@ -17,10 +17,10 @@
     "full_sites": 64,
     "lite_sites": 16,
     "ios_sites": 14,
-    "fourk_sites": 9,
-    "tv_sites": 56,
+    "fourk_sites": 30,
+    "tv_sites": 29,
     "mobile_sites": 14,
-    "fast_sites": 9,
+    "fast_sites": 11,
     "speed_sites": 14,
     "upstreams": 14,
     "healed": 0

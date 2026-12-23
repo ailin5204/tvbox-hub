@@ -220,7 +220,16 @@ def select_modules(
             feed_rank[f.get("id")] = -int(f.get("priority", 0))
     except Exception:
         pass
-    spider.sort(key=lambda e: (feed_rank.get(e["feed_id"], 0), e["order"], -e["priority"]))
+    # Premium first: 4K/原盘/Emby/蓝光 sites lead, then faster/healthier
+    # entries; slow or ordinary sites fall off the published cap.
+    premium = re.compile(r"4K|原盘|Emby|蓝光|HDR|杜比|UHD|超清", re.I)
+    spider.sort(key=lambda e: (
+        0 if premium.search(str(e["name"])) else 1,
+        feed_rank.get(e["feed_id"], 0),
+        -e["score"],
+        e["latency_ms"] if isinstance(e["latency_ms"], (int, float)) and e["latency_ms"] else 99999,
+        e["order"],
+    ))
     upstreams.sort(key=lambda u: (-float(u.get("score") or 0), u.get("latency_ms") or 99999))
     return manual + api + spider, upstreams, skipped
 
@@ -404,15 +413,23 @@ def main() -> int:
     # 4K / premium oriented config: keep the gateway plus 4K/原盘/Emby/蓝光 spider sites.
     fourk_pattern = re.compile(r"4K|4k|原盘|Emby|蓝光|HDR|杜比|UHD|超清")
     gateway_key = str(gateway.get("site_key") or "dsh_gateway") if gateway else ""
+    # Build the 4K list from every healthy selected entry, not only the
+    # capped main list, and keep it tight (<=30) so it stays fast.
     fourk_sites = []
-    for s in cfg["sites"]:
-        name = str(s.get("name") or "")
-        if s.get("key") in python_keys:
+    seen_keys = set()
+    if gateway_site:
+        fourk_sites.append(copy.deepcopy(gateway_site))
+        seen_keys.add(gateway_site.get("key"))
+    for e in entries:
+        s = e["tvbox"]
+        name = str(s.get("name") or e["name"])
+        if s.get("key") in python_keys or s.get("key") in seen_keys:
             continue
-        if (gateway_key and s.get("key") == gateway_key) or (
-            s.get("type") == 3 and fourk_pattern.search(name)
-        ):
+        if e.get("type") == 3 and fourk_pattern.search(name):
             fourk_sites.append(copy.deepcopy(s))
+            seen_keys.add(s.get("key"))
+        if len(fourk_sites) >= 30:
+            break
     fourk_cfg: Dict[str, Any] = copy.deepcopy(cfg)
     fourk_cfg["sites"] = fourk_sites
 
