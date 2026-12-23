@@ -2,17 +2,17 @@
   "feeds": [
     {
       "id": "niubihu",
-      "name": "牛虎-主源",
+      "name": "牛虎-备用",
       "url": "https://cdn.jsdelivr.net/gh/niubihu1/tvbox@main/1.json",
-      "priority": 110,
-      "role": "primary",
+      "priority": 44,
+      "role": "fallback",
       "enabled": true
     },
     {
       "id": "wangerxiao",
       "name": "王二小-主源",
       "url": "https://9280.kstore.space/wex.json",
-      "priority": 100,
+      "priority": 110,
       "role": "primary",
       "enabled": true
     },
