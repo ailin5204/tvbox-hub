@@ -1,6 +1,6 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-23T00:05:12+00:00
+- generated_at: 2026-12-23T00:05:50+00:00
 - active_feed: 王二小-主源 (`wangerxiao`)
 - spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d972360452f7c9599f9d5a2f4fa6471f.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f`
 - published sites: **64** (lite: 16, speed: 14)
@@ -13,12 +13,12 @@
 
 | site | latency | speed | score |
 |---|---:|---:|---:|
-| 🐯虎牙采集 | 150 ms | 0.0 MB/s | 1170.0 |
-| ️天堂┃采集 | 349 ms | 0.0 MB/s | 1130.2 |
-| 🕹️淘片┃采集 | 579 ms | 0.0 MB/s | 1084.2 |
-| 🌪️暴风影音 | 594 ms | 0.0 MB/s | 1081.2 |
-| 影视 | 暴風[直连] | 634 ms | 0.0 MB/s | 1073.2 |
-| 🎏百度┃采集 | 1027 ms | 0.0 MB/s | 994.6 |
+| 🐯虎牙采集 | 475 ms | 0.0 MB/s | 1105.0 |
+| ️天堂┃采集 | 634 ms | 0.0 MB/s | 1073.2 |
+| 🕹️淘片┃采集 | 682 ms | 0.0 MB/s | 1063.6 |
+| 🌪️暴风影音 | 807 ms | 0.0 MB/s | 1038.6 |
+| 影视 | 暴風[直连] | 825 ms | 0.0 MB/s | 1035.0 |
+| 🎏百度┃采集 | 859 ms | 0.0 MB/s | 1028.2 |
 
 ## Failed / skipped (first 30)
 
