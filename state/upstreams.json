@@ -1,103 +1,33 @@
 {
-  "generated_at": "2026-12-23T00:27:23+00:00",
+  "generated_at": "2026-12-23T00:28:10+00:00",
   "upstreams": [
-    {
-      "id": "t1-site-2c0767df11",
-      "key": "魔都资源",
-      "name": "魔都资源",
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
-      "score": 1151.2,
-      "latency_ms": 244,
-      "speed_mbps": 0.0,
-      "priority": 110
-    },
-    {
-      "id": "t1-wujin-7efb584bf2",
-      "key": "wujin_无尽",
-      "name": "♾️┃无尽┃采集",
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "score": 1143.0,
-      "latency_ms": 285,
-      "speed_mbps": 0.0,
-      "priority": 110
-    },
     {
       "id": "t1-site-f5f8bb46e6",
       "key": "虎牙",
       "name": "🐯虎牙采集",
       "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-      "score": 1141.0,
-      "latency_ms": 295,
+      "score": 1165.6,
+      "latency_ms": 172,
       "speed_mbps": 0.0,
       "priority": 70
-    },
-    {
-      "id": "t1-site-dc89d77de6",
-      "key": "电影天堂",
-      "name": "️天堂┃采集",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
-      "score": 1129.2,
-      "latency_ms": 354,
-      "speed_mbps": 0.0,
-      "priority": 64
     },
     {
       "id": "t1-csp_xml-744c81ef45",
       "key": "csp_xml_光速",
       "name": "❤光速资源",
       "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-      "score": 1122.2,
-      "latency_ms": 389,
+      "score": 1144.8,
+      "latency_ms": 276,
       "speed_mbps": 0.0,
       "priority": 110
     },
     {
-      "id": "t1-site-5d1a457e47",
-      "key": "淘片资源",
-      "name": "❤淘片资源",
-      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-      "score": 1089.0,
-      "latency_ms": 555,
-      "speed_mbps": 0.0,
-      "priority": 110
-    },
-    {
-      "id": "t1-csp_xml-b5bcc79910",
-      "key": "csp_xml_优质",
-      "name": "❤优质资源",
-      "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
-      "score": 1083.8,
-      "latency_ms": 581,
-      "speed_mbps": 0.0,
-      "priority": 110
-    },
-    {
-      "id": "t1-site-ac47920ebd",
-      "key": "暴风采集",
-      "name": "🌪️暴风影音",
-      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
-      "score": 1083.4,
-      "latency_ms": 583,
-      "speed_mbps": 0.0,
-      "priority": 70
-    },
-    {
-      "id": "t1-bfzy-0fde3bc5d0",
-      "key": "bfzy_暴风",
-      "name": "🌪️┃暴风┃采集",
-      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-      "score": 1078.0,
-      "latency_ms": 610,
-      "speed_mbps": 0.0,
-      "priority": 110
-    },
-    {
-      "id": "t1-csp_xml_ikun-cf83da901a",
-      "key": "csp_xml_ikun",
-      "name": "❤ikun资源",
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
-      "score": 1069.6,
-      "latency_ms": 652,
+      "id": "t1-site-2c0767df11",
+      "key": "魔都资源",
+      "name": "魔都资源",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+      "score": 1139.0,
+      "latency_ms": 305,
       "speed_mbps": 0.0,
       "priority": 110
     },
@@ -106,8 +36,78 @@
       "key": "大众影视",
       "name": "大众影视",
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-      "score": 1055.6,
-      "latency_ms": 722,
+      "score": 1138.0,
+      "latency_ms": 310,
+      "speed_mbps": 0.0,
+      "priority": 110
+    },
+    {
+      "id": "t1-csp_xml_ikun-cf83da901a",
+      "key": "csp_xml_ikun",
+      "name": "❤ikun资源",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+      "score": 1126.0,
+      "latency_ms": 370,
+      "speed_mbps": 0.0,
+      "priority": 110
+    },
+    {
+      "id": "t1-wujin-7efb584bf2",
+      "key": "wujin_无尽",
+      "name": "♾️┃无尽┃采集",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "score": 1123.8,
+      "latency_ms": 381,
+      "speed_mbps": 0.0,
+      "priority": 110
+    },
+    {
+      "id": "t1-site-dc89d77de6",
+      "key": "电影天堂",
+      "name": "️天堂┃采集",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
+      "score": 1107.8,
+      "latency_ms": 461,
+      "speed_mbps": 0.0,
+      "priority": 64
+    },
+    {
+      "id": "t1-csp_xml-b5bcc79910",
+      "key": "csp_xml_优质",
+      "name": "❤优质资源",
+      "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
+      "score": 1103.4,
+      "latency_ms": 483,
+      "speed_mbps": 0.0,
+      "priority": 110
+    },
+    {
+      "id": "t1-site-5d1a457e47",
+      "key": "淘片资源",
+      "name": "❤淘片资源",
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "score": 1038.6,
+      "latency_ms": 807,
+      "speed_mbps": 0.0,
+      "priority": 110
+    },
+    {
+      "id": "t1-site-ac47920ebd",
+      "key": "暴风采集",
+      "name": "🌪️暴风影音",
+      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+      "score": 1035.8,
+      "latency_ms": 821,
+      "speed_mbps": 0.0,
+      "priority": 70
+    },
+    {
+      "id": "t1-bfzy-0fde3bc5d0",
+      "key": "bfzy_暴风",
+      "name": "🌪️┃暴风┃采集",
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "score": 1023.6,
+      "latency_ms": 882,
       "speed_mbps": 0.0,
       "priority": 110
     },
@@ -116,8 +116,8 @@
       "key": "csp_xml_百度",
       "name": "❤百度",
       "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "score": 1012.6,
-      "latency_ms": 937,
+      "score": 911.6,
+      "latency_ms": 1442,
       "speed_mbps": 0.0,
       "priority": 110
     },
@@ -126,8 +126,8 @@
       "key": "360zy",
       "name": "360zy",
       "api": "https://360zy.com/api.php/provide/vod",
-      "score": 899.0,
-      "latency_ms": 1505,
+      "score": 849.6,
+      "latency_ms": 1752,
       "speed_mbps": 0.0,
       "priority": 110
     },
@@ -136,8 +136,8 @@
       "key": "ruyi",
       "name": "如意资源",
       "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
-      "score": 797.8,
-      "latency_ms": 2011,
+      "score": 744.0,
+      "latency_ms": 2280,
       "speed_mbps": 0.0,
       "priority": 110
     }

@@ -965,6 +965,17 @@
       "changeable": 1
     },
     {
+      "key": "qiyue",
+      "name": "👑七月蓝光👑",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E4%B8%83%E6%9C%88%E5%BD%B1%E8%A7%86.json",
+      "changeable": 1
+    },
+    {
       "key": "csp_slgq",
       "name": "👑石榴蓝光👑",
       "type": 3,
@@ -984,17 +995,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E8%8F%B2%E5%85%8B.json",
-      "changeable": 1
-    },
-    {
-      "key": "qiyue",
-      "name": "👑七月蓝光👑",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E4%B8%83%E6%9C%88%E5%BD%B1%E8%A7%86.json",
       "changeable": 1
     },
     {
