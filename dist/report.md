@@ -1,13 +1,13 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-22T23:37:53+00:00
+- generated_at: 2026-12-23T00:05:12+00:00
 - active_feed: 王二小-主源 (`wangerxiao`)
 - spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d972360452f7c9599f9d5a2f4fa6471f.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f`
 - published sites: **64** (lite: 16, speed: 14)
 - healthy API upstreams: **6**
 - healed modules: **0**
 - total known modules: 475
-- skipped/unhealthy: 364
+- skipped/unhealthy: 370
 
 ## Fastest API sources
 
