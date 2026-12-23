@@ -1,23 +1,13 @@
 {
-  "generated_at": "2026-12-23T10:43:38+00:00",
+  "generated_at": "2026-12-23T17:47:07+00:00",
   "upstreams": [
     {
       "id": "t1-site-b0564e6a88",
       "key": "大众影视",
       "name": "大众影视",
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-      "score": 1173.2,
-      "latency_ms": 134,
-      "speed_mbps": 0.0,
-      "priority": 44
-    },
-    {
-      "id": "t1-zuidazy-29d9495f84",
-      "key": "zuidazy",
-      "name": "影视 • 最大",
-      "api": "https://api.zuidapi.com/api.php/provide/vod/",
-      "score": 1164.8,
-      "latency_ms": 176,
+      "score": 1138.2,
+      "latency_ms": 309,
       "speed_mbps": 0.0,
       "priority": 44
     },
@@ -26,38 +16,8 @@
       "key": "csp_xml_ikun",
       "name": "❤ikun资源",
       "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
-      "score": 1161.0,
-      "latency_ms": 195,
-      "speed_mbps": 0.0,
-      "priority": 44
-    },
-    {
-      "id": "t1-modu-4201d195ac",
-      "key": "modu",
-      "name": "影视 • 魔都",
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "score": 1156.2,
-      "latency_ms": 219,
-      "speed_mbps": 0.0,
-      "priority": 44
-    },
-    {
-      "id": "t1-taopian-5d1a457e47",
-      "key": "taopian",
-      "name": "🕹️淘片┃采集",
-      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
-      "score": 1155.6,
-      "latency_ms": 222,
-      "speed_mbps": 0.0,
-      "priority": 70
-    },
-    {
-      "id": "t1-wujin-7efb584bf2",
-      "key": "wujin_无尽",
-      "name": "♾️┃无尽┃采集",
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "score": 1154.4,
-      "latency_ms": 228,
+      "score": 1136.0,
+      "latency_ms": 320,
       "speed_mbps": 0.0,
       "priority": 44
     },
@@ -66,18 +26,48 @@
       "key": "虎牙",
       "name": "🐯虎牙采集",
       "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-      "score": 1149.4,
-      "latency_ms": 253,
+      "score": 1135.0,
+      "latency_ms": 325,
       "speed_mbps": 0.0,
       "priority": 70
+    },
+    {
+      "id": "t1-zuidazy-29d9495f84",
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "score": 1133.8,
+      "latency_ms": 331,
+      "speed_mbps": 0.0,
+      "priority": 44
     },
     {
       "id": "t1-csp_xml-744c81ef45",
       "key": "csp_xml_光速",
       "name": "❤光速资源",
       "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-      "score": 1140.6,
-      "latency_ms": 297,
+      "score": 1117.6,
+      "latency_ms": 412,
+      "speed_mbps": 0.0,
+      "priority": 44
+    },
+    {
+      "id": "t1-wujin-7efb584bf2",
+      "key": "wujin_无尽",
+      "name": "♾️┃无尽┃采集",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "score": 1115.0,
+      "latency_ms": 425,
+      "speed_mbps": 0.0,
+      "priority": 44
+    },
+    {
+      "id": "t1-modu-4201d195ac",
+      "key": "modu",
+      "name": "影视 • 魔都",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "score": 1083.4,
+      "latency_ms": 583,
       "speed_mbps": 0.0,
       "priority": 44
     },
@@ -86,68 +76,78 @@
       "key": "电影天堂",
       "name": "️天堂┃采集",
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
-      "score": 1130.0,
-      "latency_ms": 350,
+      "score": 1076.8,
+      "latency_ms": 616,
       "speed_mbps": 0.0,
       "priority": 64
-    },
-    {
-      "id": "t1-site-ac47920ebd",
-      "key": "暴风采集",
-      "name": "🌪️暴风影音",
-      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
-      "score": 1126.4,
-      "latency_ms": 368,
-      "speed_mbps": 0.0,
-      "priority": 70
     },
     {
       "id": "t1-site-0fde3bc5d0",
       "key": "暴風",
       "name": "影视 | 暴風[直连]",
       "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-      "score": 1117.4,
-      "latency_ms": 413,
+      "score": 1038.4,
+      "latency_ms": 808,
       "speed_mbps": 0.0,
       "priority": 64
+    },
+    {
+      "id": "t1-taopian-5d1a457e47",
+      "key": "taopian",
+      "name": "🕹️淘片┃采集",
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "score": 1036.6,
+      "latency_ms": 817,
+      "speed_mbps": 0.0,
+      "priority": 70
     },
     {
       "id": "t1-csp_xml-b5bcc79910",
       "key": "csp_xml_优质",
       "name": "❤优质资源",
       "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
-      "score": 1111.2,
-      "latency_ms": 444,
+      "score": 1010.8,
+      "latency_ms": 946,
       "speed_mbps": 0.0,
       "priority": 44
     },
     {
-      "id": "t1-360zy-06ed1cd63e",
-      "key": "360zy",
-      "name": "360zy",
-      "api": "https://360zy.com/api.php/provide/vod",
-      "score": 1014.6,
-      "latency_ms": 927,
+      "id": "t1-site-ac47920ebd",
+      "key": "暴风采集",
+      "name": "🌪️暴风影音",
+      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+      "score": 1010.8,
+      "latency_ms": 946,
       "speed_mbps": 0.0,
-      "priority": 44
+      "priority": 70
     },
     {
       "id": "t1-site-5a2af4e12f",
       "key": "百度",
       "name": "🎏百度┃采集",
       "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "score": 996.6,
-      "latency_ms": 1017,
+      "score": 1001.6,
+      "latency_ms": 992,
       "speed_mbps": 0.0,
       "priority": 70
+    },
+    {
+      "id": "t1-360zy-06ed1cd63e",
+      "key": "360zy",
+      "name": "360zy",
+      "api": "https://360zy.com/api.php/provide/vod",
+      "score": 985.2,
+      "latency_ms": 1074,
+      "speed_mbps": 0.0,
+      "priority": 44
     },
     {
       "id": "t1-ruyi-aa36596108",
       "key": "ruyi",
       "name": "如意资源",
       "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
-      "score": 781.6,
-      "latency_ms": 2092,
+      "score": 771.0,
+      "latency_ms": 2145,
       "speed_mbps": 0.0,
       "priority": 44
     }
