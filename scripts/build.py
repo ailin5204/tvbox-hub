@@ -494,7 +494,7 @@ def main() -> int:
         copy.deepcopy(e["tvbox"])
         for e in regular_entries
         if e.get("type") == 3
-    ][: max(0, 14 - len(speed_sites))]
+    ][: max(0, 10 - len(speed_sites))]
     speed_cfg: Dict[str, Any] = {
         "spider": cfg.get("spider", ""),
         "sites": speed_sites,
