@@ -99,6 +99,9 @@ def main() -> int:
     (ROOT / "sources/manual/library.json").write_text(
         json.dumps({"modules": modules}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8")
+    remote_file = ROOT / "library/remote.json"
+    if remote_file.exists():
+        sites = sites + json.loads(remote_file.read_text(encoding="utf-8"))
     (ROOT / "dist/library.json").write_text(
         json.dumps({"spider": "", "wallpaper": "", "sites": sites,
                     "lives": [], "parses": [], "flags": [], "ijk": [],
