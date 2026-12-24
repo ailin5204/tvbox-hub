@@ -220,32 +220,6 @@
       "changeable": 0
     },
     {
-      "key": "AppV7 | 追剧达人",
-      "name": "琳琳私有·💥追剧┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAppV7Guard",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "config": "AppV7Zjdr",
-        "proxyImg": false
-      },
-      "timeout": 120
-    },
-    {
-      "key": "AppV7 | 小黄人",
-      "name": "琳琳私有·💥黄人┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAppV7Guard",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "config": "AppV7Xhr",
-        "proxyImg": false
-      },
-      "timeout": 120
-    },
-    {
       "key": "Emby",
       "name": "琳琳私有·💓Emby┃4K💓",
       "type": 3,
