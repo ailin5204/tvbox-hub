@@ -4,7 +4,7 @@
   "spider_base_url": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main",
   "tv_spider_base_url": "https://tvbox-hub.netlify.app",
   "min_sites": 5,
-  "max_sites": 40,
+  "max_sites": 45,
   "lite_sites": 12,
   "max_api_sites": 20,
   "max_age_seconds": 21600,
