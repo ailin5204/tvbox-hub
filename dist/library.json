@@ -21,6 +21,33 @@
       "filterable": 0
     },
     {
+      "key": "lib_eporner",
+      "name": "Eporner",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/eporner.py?v=12bc779b",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "lib_hscangku",
+      "name": "黄色仓库",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/hscangku.py?v=ffd7dc3e",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "lib_xiaohuangya",
+      "name": "小黄鸭",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/xiaohuangya.py?v=aedde178",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "key": "py_src_46747630",
       "name": "[18+][瑟影]黄色仓库动态",
       "type": 3,

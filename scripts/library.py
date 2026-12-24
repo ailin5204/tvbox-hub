@@ -78,18 +78,19 @@ def main() -> int:
         if meta.get("ext") is not None:
             site["ext"] = meta["ext"] if isinstance(meta["ext"], str) \
                 else json.dumps(meta["ext"], ensure_ascii=False)
-        modules.append({
-            "id": f"library-{key}", "name": name, "type": 3,
-            "enabled": enabled, "priority": int(meta.get("priority", 170)),
-            "standalone": True, "python": True,
-            "primary": {
-                "feed_id": "manual", "feed_name": "library",
-                "feed_priority": int(meta.get("priority", 170)),
-                "feed_role": "primary", "spider_key": "", "spider_url": "",
-                "spider_md5": None, "tvbox": site,
-                "probe": {"type": "local", "path": f"library/py/{py.name}",
-                          "optional": False},
-            },
+        if not meta.get("library_only"):
+                modules.append({
+                "id": f"library-{key}", "name": name, "type": 3,
+                "enabled": enabled, "priority": int(meta.get("priority", 170)),
+                "standalone": True, "python": True,
+                "primary": {
+                    "feed_id": "manual", "feed_name": "library",
+                    "feed_priority": int(meta.get("priority", 170)),
+                    "feed_role": "primary", "spider_key": "", "spider_url": "",
+                    "spider_md5": None, "tvbox": site,
+                    "probe": {"type": "local", "path": f"library/py/{py.name}",
+                              "optional": False},
+                },
             "fallbacks": [],
         })
         if enabled:
