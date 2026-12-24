@@ -1,0 +1,192 @@
+{
+  "modules": [
+    {
+      "id": "t3-88-5520507dd5",
+      "name": "88观赛 | 体育",
+      "identity": "spider:88看球",
+      "site_key": "88看球",
+      "type": 3,
+      "order": 162,
+      "first_seen": "2026-12-23T00:25:57+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 175,
+      "role": "fallback",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "niubihu"
+      ],
+      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "primary": {
+        "feed_id": "niubihu",
+        "feed_name": "牛虎-备用",
+        "feed_priority": 44,
+        "feed_role": "fallback",
+        "spider_key": "4180420526d70160333d3badbbaf05fe",
+        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
+        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "tvbox": {
+          "key": "88看球",
+          "name": "88观赛 | 体育",
+          "type": 3,
+          "api": "csp_Sports88",
+          "searchable": 1,
+          "quickSearch": 0,
+          "changeable": 0,
+          "style": {
+            "type": "list"
+          }
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 162
+      },
+      "fallbacks": [],
+      "manual": true
+    },
+    {
+      "id": "t3-site-107811e4f5",
+      "name": "球达 | 体育",
+      "identity": "spider:球通体育",
+      "site_key": "球通体育",
+      "type": 3,
+      "order": 165,
+      "first_seen": "2026-12-23T00:25:57+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 175,
+      "role": "fallback",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "niubihu"
+      ],
+      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "primary": {
+        "feed_id": "niubihu",
+        "feed_name": "牛虎-备用",
+        "feed_priority": 44,
+        "feed_role": "fallback",
+        "spider_key": "4180420526d70160333d3badbbaf05fe",
+        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
+        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "tvbox": {
+          "key": "球通体育",
+          "name": "球达 | 体育",
+          "type": 3,
+          "api": "csp_SportQiutong",
+          "searchable": 1,
+          "quickSearch": 0,
+          "changeable": 0,
+          "style": {
+            "type": "list"
+          }
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 165
+      },
+      "fallbacks": [],
+      "manual": true
+    },
+    {
+      "id": "t3-site-79d1d1ce4b",
+      "name": "翔球 | 体育",
+      "identity": "spider:飞球体育",
+      "site_key": "飞球体育",
+      "type": 3,
+      "order": 163,
+      "first_seen": "2026-12-23T00:25:57+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 175,
+      "role": "fallback",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "niubihu"
+      ],
+      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "primary": {
+        "feed_id": "niubihu",
+        "feed_name": "牛虎-备用",
+        "feed_priority": 44,
+        "feed_role": "fallback",
+        "spider_key": "4180420526d70160333d3badbbaf05fe",
+        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
+        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "tvbox": {
+          "key": "飞球体育",
+          "name": "翔球 | 体育",
+          "type": 3,
+          "api": "csp_SportsFeiqiu",
+          "searchable": 0,
+          "quickSearch": 0,
+          "changeable": 0,
+          "style": {
+            "type": "list"
+          }
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 163
+      },
+      "fallbacks": [],
+      "manual": true
+    },
+    {
+      "id": "t3-site-b698e3034c",
+      "name": "浓咖 | 体育",
+      "identity": "spider:咖啡体育",
+      "site_key": "咖啡体育",
+      "type": 3,
+      "order": 164,
+      "first_seen": "2026-12-23T00:25:57+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 175,
+      "role": "fallback",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "niubihu"
+      ],
+      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "primary": {
+        "feed_id": "niubihu",
+        "feed_name": "牛虎-备用",
+        "feed_priority": 44,
+        "feed_role": "fallback",
+        "spider_key": "4180420526d70160333d3badbbaf05fe",
+        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
+        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "tvbox": {
+          "key": "咖啡体育",
+          "name": "浓咖 | 体育",
+          "type": 3,
+          "api": "csp_SportsKafei",
+          "searchable": 1,
+          "quickSearch": 0,
+          "changeable": 0,
+          "style": {
+            "type": "list"
+          }
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 164
+      },
+      "fallbacks": [],
+      "manual": true
+    }
+  ]
+}
