@@ -2069,11 +2069,24 @@ class Spider(Spider):
         for attempt in range(retries + 1):
             try:
                 resp = self.net.req(target_url, options)
-            except Exception as e:
-                last_err = str(e)
-                if attempt < retries:
-                    continue
-                return 0, "", last_err
+                if not resp or resp.get("error") or not resp.get("code"):
+                    raise RuntimeError(str((resp or {}).get("error") or "net empty"))
+            except Exception:
+                try:
+                    import ssl as _ssl
+                    import urllib.request as _ur
+                    _req = _ur.Request(target_url, headers=headers,
+                                       data=(body.encode("utf-8") if isinstance(body, str) else body) if method == "POST" else None,
+                                       method=method)
+                    _ctx = _ssl._create_unverified_context()
+                    with _ur.urlopen(_req, timeout=max(3, timeout_ms // 1000), context=_ctx) as _r:
+                        resp = {"code": _r.status, "content": _r.read(),
+                                "headers": dict(_r.headers.items())}
+                except Exception as e:
+                    last_err = str(e)
+                    if attempt < retries:
+                        continue
+                    return 0, "", last_err
             if resp.get("error"):
                 last_err = str(resp.get("error"))
                 if attempt < retries:
