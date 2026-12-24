@@ -323,6 +323,21 @@ async function handle(req: Request): Promise<Response> {
   const url = new URL(req.url);
   const path = url.pathname;
 
+  if (path === "/private.json" || path === "/library.json" || path === "/tvbox.json") {
+    const file = path.slice(1);
+    const r = await fetch(
+      "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/" + file,
+      { headers: { "User-Agent": UA } },
+    );
+    return new Response(await r.text(), {
+      status: r.status,
+      headers: {
+        "Content-Type": "application/json; charset=utf-8",
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=300",
+      },
+    });
+  }
   if (path === "/" || path === "/healthz") {
     const ups = await loadUpstreams();
     return new Response(

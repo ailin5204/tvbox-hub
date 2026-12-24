@@ -21,3 +21,15 @@
   from = "/private.json"
   to = "/dist/private.json"
   status = 200
+
+[[edge_functions]]
+  path = "/private.json"
+  function = "gateway"
+
+[[edge_functions]]
+  path = "/library.json"
+  function = "gateway"
+
+[[edge_functions]]
+  path = "/tvbox.json"
+  function = "gateway"
