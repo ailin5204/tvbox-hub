@@ -32,6 +32,39 @@
         }
       },
       "fallbacks": []
+    },
+    {
+      "id": "library-lib_bantang19",
+      "name": "半糖直播",
+      "type": 3,
+      "enabled": true,
+      "priority": 170,
+      "standalone": true,
+      "python": true,
+      "primary": {
+        "feed_id": "manual",
+        "feed_name": "library",
+        "feed_priority": 170,
+        "feed_role": "primary",
+        "spider_key": "",
+        "spider_url": "",
+        "spider_md5": null,
+        "tvbox": {
+          "key": "lib_bantang19",
+          "name": "半糖直播",
+          "type": 3,
+          "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/bantang19.py",
+          "searchable": 1,
+          "quickSearch": 0,
+          "filterable": 0
+        },
+        "probe": {
+          "type": "local",
+          "path": "library/py/bantang19.py",
+          "optional": false
+        }
+      },
+      "fallbacks": []
     }
   ]
 }

@@ -28,9 +28,13 @@ def spider_name(tree: ast.AST, fallback: str) -> str:
     for node in ast.walk(tree):
         if isinstance(node, ast.FunctionDef) and node.name == "getName":
             for sub in ast.walk(node):
-                if isinstance(sub, ast.Return) and isinstance(sub.value, ast.Constant) \
-                        and isinstance(sub.value.value, str) and sub.value.value.strip():
-                    return sub.value.value.strip()
+                if isinstance(sub, ast.Return):
+                    if isinstance(sub.value, ast.Constant) and isinstance(sub.value.value, str) and sub.value.value.strip():
+                        return sub.value.value.strip()
+                    if isinstance(sub.value, ast.Name):
+                        for n in tree.body:
+                            if isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id == sub.value.id for t in n.targets) and isinstance(n.value, ast.Constant) and isinstance(n.value.value, str):
+                                return n.value.value.strip()
     return fallback
 
 
