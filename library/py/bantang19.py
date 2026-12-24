@@ -2018,7 +2018,9 @@ class Spider(Spider):
 
     def _local_get(self, key):
         try:
-            v = self.local.get(key, None)
+            if not hasattr(self, "_mem"):
+                self._mem = {}
+            v = self.local.get(key, None) if hasattr(self, "local") else self._mem.get(key)
             if v is None:
                 return ""
             if isinstance(v, str):
@@ -2029,7 +2031,11 @@ class Spider(Spider):
 
     def _local_set(self, key, val):
         try:
-            self.local.set(key, str(val))
+            if not hasattr(self, "_mem"):
+                self._mem = {}
+            self._mem[key] = str(val)
+            if hasattr(self, "local"):
+                self.local.set(key, str(val))
         except Exception:
             pass
 
@@ -2068,9 +2074,7 @@ class Spider(Spider):
         last_err = ""
         for attempt in range(retries + 1):
             try:
-                resp = self.net.req(target_url, options)
-                if not resp or resp.get("error") or not resp.get("code"):
-                    raise RuntimeError(str((resp or {}).get("error") or "net empty"))
+                raise RuntimeError("use urllib primary")
             except Exception:
                 try:
                     import ssl as _ssl
