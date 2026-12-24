@@ -87,6 +87,22 @@
       "priority": 60,
       "role": "fallback",
       "enabled": true
+    },
+    {
+      "id": "xycvip_agg",
+      "name": "9源聚合-备用",
+      "url": "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
+      "priority": 62,
+      "role": "fallback",
+      "enabled": true
+    },
+    {
+      "id": "junhong_agg",
+      "name": "10源聚合-备用",
+      "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
+      "priority": 61,
+      "role": "fallback",
+      "enabled": true
     }
   ]
 }
