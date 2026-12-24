@@ -16,3 +16,8 @@
 [[edge_functions]]
   path = "/api"
   function = "gateway"
+
+[[redirects]]
+  from = "/private.json"
+  to = "/dist/private.json"
+  status = 200
