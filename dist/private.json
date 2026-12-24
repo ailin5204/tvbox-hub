@@ -405,15 +405,6 @@
       "changeable": 0
     },
     {
-      "key": "WexAiGuaZi",
-      "name": "琳琳私有·💥瓜子┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAiGuaZiGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
       "key": "WexAiGuLu",
       "name": "琳琳私有·💥咕噜┃秒播💥",
       "type": 3,
