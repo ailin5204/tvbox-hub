@@ -292,6 +292,15 @@
       "changeable": 0
     },
     {
+      "key": "WexAiGuaZi",
+      "name": "琳琳私有·💥瓜子┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuaZiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
       "key": "AiNewDuoDuo",
       "name": "琳琳私有·💓多多┃4K💓",
       "type": 3,
