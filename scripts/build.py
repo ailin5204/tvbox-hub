@@ -557,6 +557,28 @@ def main() -> int:
     save_json(DIST_DIR / "tvbox-fast.json", fast_cfg)
     save_json(DIST_DIR / "tvbox-speed.json", speed_cfg)
     save_json(DIST_DIR / "tvbox-multi.json", multi_cfg)
+    # 琳琳私有源: auto-derived from main config, tidy order, no adult sites.
+    import copy as _copy
+    _priv = _copy.deepcopy(cfg)
+    _priv["sites"] = [x for x in _priv["sites"]
+                      if "51吃瓜" not in x.get("name", "")
+                      and "半糖" not in x.get("name", "")
+                      and "黄人" not in x.get("name", "")
+                      and "追剧┃秒播" not in x.get("name", "")]
+    for x in _priv["sites"]:
+        if not x["name"].startswith("琳琳"):
+            x["name"] = "琳琳私有·" + x["name"]
+    def _rank(x):
+        n = x.get("name", "")
+        if "体育" in n:
+            return 3
+        if "网盘" in n or "云盘" in n:
+            return 2
+        if "秒播" in n:
+            return 1
+        return 0
+    _priv["sites"] = sorted(_priv["sites"], key=_rank)
+    save_json(DIST_DIR / "private.json", _priv)
     save_json(UPSTREAMS_FILE, {"generated_at": now_iso(), "upstreams": upstreams})
 
     # Health summary for the public dist folder.
