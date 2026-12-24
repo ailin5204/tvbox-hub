@@ -1,32 +1,33 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-24T14:00:33+00:00
+- generated_at: 2026-12-24T14:04:38+00:00
 - active_feed: 王二小-主源 (`wangerxiao`)
 - spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d9a7b9f8074eb7fac55ac64a5f045227.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227`
 - published sites: **40** (lite: 12, speed: 10)
-- healthy API upstreams: **14**
+- healthy API upstreams: **15**
 - healed modules: **0**
 - total known modules: 649
-- skipped/unhealthy: 533
+- skipped/unhealthy: 532
 
 ## Fastest API sources
 
 | site | latency | speed | score |
 |---|---:|---:|---:|
-| ❤光速资源 | 273 ms | 0.0 MB/s | 1145.4 |
-| 🐯虎牙采集 | 302 ms | 0.0 MB/s | 1139.6 |
-| ♾️┃无尽┃采集 | 305 ms | 0.0 MB/s | 1139.0 |
-| ❤ikun资源 | 311 ms | 0.0 MB/s | 1137.8 |
-| 大众影视 | 331 ms | 0.0 MB/s | 1133.8 |
-| 影视 • 最大 | 341 ms | 0.0 MB/s | 1131.8 |
-| 影视 • 魔都 | 447 ms | 0.0 MB/s | 1110.6 |
-| ️天堂┃采集 | 567 ms | 0.0 MB/s | 1086.6 |
-| 🕹️淘片┃采集 | 617 ms | 0.0 MB/s | 1076.6 |
-| 🌪️暴风影音 | 774 ms | 0.0 MB/s | 1045.2 |
-| 影视 | 暴風[直连] | 810 ms | 0.0 MB/s | 1038.0 |
-| ❤优质资源 | 917 ms | 0.0 MB/s | 1016.6 |
-| 360zy | 1033 ms | 0.0 MB/s | 993.4 |
-| 如意资源 | 2185 ms | 0.0 MB/s | 763.0 |
+| 🐯虎牙采集 | 270 ms | 0.0 MB/s | 1146.0 |
+| ❤ikun资源 | 321 ms | 0.0 MB/s | 1135.8 |
+| ❤光速资源 | 331 ms | 0.0 MB/s | 1133.8 |
+| 影视 • 最大 | 336 ms | 0.0 MB/s | 1132.8 |
+| ♾️┃无尽┃采集 | 338 ms | 0.0 MB/s | 1132.4 |
+| 大众影视 | 349 ms | 0.0 MB/s | 1130.2 |
+| ️天堂┃采集 | 587 ms | 0.0 MB/s | 1082.6 |
+| 🕹️淘片┃采集 | 782 ms | 0.0 MB/s | 1043.6 |
+| 🌪️暴风影音 | 824 ms | 0.0 MB/s | 1035.2 |
+| ❤优质资源 | 852 ms | 0.0 MB/s | 1029.6 |
+| 影视 | 暴風[直连] | 868 ms | 0.0 MB/s | 1026.4 |
+| 360zy | 1103 ms | 0.0 MB/s | 979.4 |
+| 如意资源 | 2524 ms | 0.0 MB/s | 695.2 |
+| 影视 • 魔都 | 3316 ms | 0.0 MB/s | 536.8 |
+| 🎏百度┃采集 | 8015 ms | 0.0 MB/s | 200.0 |
 
 ## Failed / skipped (first 30)
 
@@ -34,7 +35,7 @@
 - `t1-MV_vod-037a4dedaa`: health=failed
 - `t1-U-92f5268f3b`: non-direct play url (needs parser)
 - `t1-cms_subo-6ebfd1d444`: non-direct play url (needs parser)
-- `t1-csp-8590610f82`: health=failed
+- `t1-csp-8590610f82`: non-direct play url (needs parser)
 - `t1-csp-deb18178a2`: health=failed
 - `t1-csp_SNzy-1a1f8c9bca`: health=failed
 - `t1-csp_xml-62f014374b`: non-direct play url (needs parser)
@@ -47,7 +48,6 @@
 - `t1-site-1b53f66cd4`: non-direct play url (needs parser)
 - `t1-site-1c05a3e9ea`: non-direct play url (needs parser)
 - `t1-site-3be3de70b5`: non-direct play url (needs parser)
-- `t1-site-5a2af4e12f`: health=failed
 - `t1-site-5ac1dfe736`: health=failed
 - `t1-site-5ac6138eea`: health=failed
 - `t1-site-5f53192284`: health=failed
@@ -58,5 +58,6 @@
 - `t1-site-a4f30cd2b6`: non-direct play url (needs parser)
 - `t1-site-a939cb5450`: non-direct play url (needs parser)
 - `t1-site-b1479e02ed`: health=failed
-- `t1-site-c25272cdbc`: health=failed
+- `t1-site-c25272cdbc`: non-direct play url (needs parser)
 - `t1-site-c53aca10e9`: non-direct play url (needs parser)
+- `t1-site-c85cdf7e44`: non-direct play url (needs parser)
