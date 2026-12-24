@@ -12,6 +12,7 @@ It writes:
 from __future__ import annotations
 
 import ast
+import hashlib
 import json
 import re
 import sys
@@ -19,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LIB_PY = ROOT / "library" / "py"
-CDN_BASE = "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main"
+CDN_BASE = "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main"
 REQUIRED = ["init", "homeContent", "categoryContent", "detailContent",
             "playerContent", "searchContent"]
 
@@ -69,7 +70,7 @@ def main() -> int:
             bad.append(f"{py.name}: {why}")
         site = {
             "key": key, "name": name, "type": 3,
-            "api": f"{CDN_BASE}/library/py/{py.name}",
+            "api": f"{CDN_BASE}/library/py/{py.name}?v=" + hashlib.md5(py.read_bytes()).hexdigest()[:8],
             "searchable": int(meta.get("searchable", 1)),
             "quickSearch": int(meta.get("quickSearch", 0)),
             "filterable": int(meta.get("filterable", 0)),

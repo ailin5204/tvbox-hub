@@ -20,7 +20,7 @@
           "key": "lib_51chigua",
           "name": "51吃瓜",
           "type": 3,
-          "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/51chigua.py",
+          "api": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/51chigua.py?v=f582541b",
           "searchable": 1,
           "quickSearch": 0,
           "filterable": 0
@@ -53,7 +53,7 @@
           "key": "lib_bantang19",
           "name": "半糖直播",
           "type": 3,
-          "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/bantang19.py",
+          "api": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/bantang19.py?v=ede83b31",
           "searchable": 1,
           "quickSearch": 0,
           "filterable": 0
