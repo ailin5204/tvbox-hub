@@ -20,76 +20,85 @@
       "filterable": 0
     },
     {
-      "key": "花卷",
-      "name": "💓花卷┃4K💓‍",
+      "key": "原盘",
+      "name": "💓‍原盘┃4K💓‍",
       "type": 3,
-      "api": "csp_AiNewHuaJuanGuard",
+      "api": "csp_AiNewZhiNan4KGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
     },
     {
-      "key": "玩偶",
-      "name": "💓‍玩偶┃4K💓‍",
+      "key": "Emby",
+      "name": "💓Emby┃4K💓",
       "type": 3,
-      "api": "csp_AiNewWoggGuard",
+      "api": "csp_EmbyGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
     },
     {
-      "key": "AiNewGuanYing",
-      "name": "💓‍观影┃4K💓‍",
+      "key": "SportAiFeiQiu",
+      "name": "🌐飞球┃体育🌐",
       "type": 3,
-      "api": "csp_AiNewGuanYingGuard",
+      "api": "csp_SportAiFeiQiuGuard",
       "searchable": 1,
-      "quickSearch": 1,
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      }
+    },
+    {
+      "key": "SportAiGuaZi",
+      "name": "🌐瓜子┃体育🌐",
+      "type": 3,
+      "api": "csp_SportAiGuaZiGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      }
+    },
+    {
+      "key": "SportAiKanQiuTong",
+      "name": "🌐球通┃体育🌐",
+      "type": 3,
+      "api": "csp_SportAiKanQiuTongGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      }
+    },
+    {
+      "key": "SportAiKanqiu",
+      "name": "🌐八八┃体育🌐",
+      "type": 3,
+      "api": "csp_SportAiKanqiuGuard",
+      "searchable": 1,
       "changeable": 0
     },
     {
-      "key": "AiQwMkv",
-      "name": "💓‍七味┃4K💓‍",
+      "key": "SportAiKaFei",
+      "name": "🌐咖啡┃体育🌐",
       "type": 3,
-      "api": "csp_AiQwMkvGuard",
+      "api": "csp_SportAiKaFeiGuard",
       "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      }
     },
     {
-      "key": "AiNewPianKu",
-      "name": "💓盘库┃4K💓",
+      "key": "SportAiWwe",
+      "name": "🌐WWE┃体育🌐",
       "type": 3,
-      "api": "csp_AiNewPianKuGuard",
+      "api": "csp_SportAiWweGuard",
       "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "AiNewHuBan",
-      "name": "💓虎斑┃4K💓",
-      "type": 3,
-      "api": "csp_AiNewHuBanGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "AiNewMuOu",
-      "name": "💓木偶┃4K💓",
-      "type": 3,
-      "api": "csp_AiNewMuOuGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "AiNewDuoDuo",
-      "name": "💓多多┃4K💓",
-      "type": 3,
-      "api": "csp_AiNewDuoDuoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      }
     }
   ],
   "warningText": "琳琳自用 自动更新"
