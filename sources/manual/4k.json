@@ -1,0 +1,327 @@
+{
+  "modules": [
+    {
+      "id": "t3-4K-eedc77d618",
+      "name": "满满 | 4K",
+      "identity": "spider:多多4k",
+      "site_key": "多多4K",
+      "type": 3,
+      "order": 113,
+      "first_seen": "2026-12-23T17:46:50+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 176,
+      "role": "fallback",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "niubihu"
+      ],
+      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "primary": {
+        "feed_id": "niubihu",
+        "feed_name": "牛虎-备用",
+        "feed_priority": 44,
+        "feed_role": "fallback",
+        "spider_key": "4180420526d70160333d3badbbaf05fe",
+        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
+        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "tvbox": {
+          "key": "多多4K",
+          "name": "满满 | 4K",
+          "type": 3,
+          "api": "csp_PanWebShare",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1,
+          "changeable": 1,
+          "ext": {
+            "site": [
+              "https://tv.yydsys.cc",
+              "https://tv.214521.xyz"
+            ]
+          },
+          "timeout": 60
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 113
+      },
+      "fallbacks": [],
+      "manual": true
+    },
+    {
+      "id": "t3-Emby-c4a28ad15a",
+      "name": "💓Emby┃4K💓",
+      "identity": "spider:emby",
+      "site_key": "Emby",
+      "type": 3,
+      "order": 80,
+      "first_seen": "2026-12-20T16:21:31+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 176,
+      "role": "primary",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "wangerxiao"
+      ],
+      "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+      "primary": {
+        "feed_id": "wangerxiao",
+        "feed_name": "王二小-主源",
+        "feed_priority": 110,
+        "feed_role": "primary",
+        "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "spider_url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+        "spider_md5": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "tvbox": {
+          "key": "Emby",
+          "name": "💓Emby┃4K💓",
+          "type": 3,
+          "api": "csp_EmbyGuard",
+          "searchable": 1,
+          "quickSearch": 1,
+          "changeable": 0
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 80
+      },
+      "fallbacks": [],
+      "manual": true
+    },
+    {
+      "id": "t3-aipan-ab5c441b90",
+      "name": "爱盼 ┃ 4K大片",
+      "identity": "spider:aipan",
+      "site_key": "aipan",
+      "type": 3,
+      "order": 111,
+      "first_seen": "2026-12-23T00:25:57+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 176,
+      "role": "fallback",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "niubihu"
+      ],
+      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "primary": {
+        "feed_id": "niubihu",
+        "feed_name": "牛虎-备用",
+        "feed_priority": 44,
+        "feed_role": "fallback",
+        "spider_key": "4180420526d70160333d3badbbaf05fe",
+        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
+        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "tvbox": {
+          "key": "aipan",
+          "name": "爱盼 ┃ 4K大片",
+          "type": 3,
+          "api": "csp_AiPan",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1,
+          "changeable": 1
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 111
+      },
+      "fallbacks": [],
+      "manual": true
+    },
+    {
+      "id": "t3-csp-6a58368a1a",
+      "name": "👑菲克蓝光👑",
+      "identity": "spider:csp_菲克",
+      "site_key": "csp_菲克",
+      "type": 3,
+      "order": 78,
+      "first_seen": "2026-12-23T00:25:57+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 176,
+      "role": "fallback",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "niubihu"
+      ],
+      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "primary": {
+        "feed_id": "niubihu",
+        "feed_name": "牛虎-备用",
+        "feed_priority": 44,
+        "feed_role": "fallback",
+        "spider_key": "4180420526d70160333d3badbbaf05fe",
+        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
+        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "tvbox": {
+          "key": "csp_菲克",
+          "name": "👑菲克蓝光👑",
+          "type": 3,
+          "api": "csp_XBPQ",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1,
+          "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E8%8F%B2%E5%85%8B.json",
+          "changeable": 1
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": "https://jihulab.com/ymz1231/json/-/raw/main/%E8%8F%B2%E5%85%8B.json",
+          "optional": true
+        },
+        "order": 78
+      },
+      "fallbacks": [],
+      "manual": true
+    },
+    {
+      "id": "t3-csp_slgq-5d916679ba",
+      "name": "👑石榴蓝光👑",
+      "identity": "spider:csp_slgq",
+      "site_key": "csp_slgq",
+      "type": 3,
+      "order": 77,
+      "first_seen": "2026-12-23T00:25:57+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 176,
+      "role": "fallback",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "niubihu"
+      ],
+      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "primary": {
+        "feed_id": "niubihu",
+        "feed_name": "牛虎-备用",
+        "feed_priority": 44,
+        "feed_role": "fallback",
+        "spider_key": "4180420526d70160333d3badbbaf05fe",
+        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
+        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "tvbox": {
+          "key": "csp_slgq",
+          "name": "👑石榴蓝光👑",
+          "type": 3,
+          "api": "csp_XBPQ",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1,
+          "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E7%9F%B3%E6%A6%B4%E9%AB%98%E6%B8%85.json",
+          "changeable": 1
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": "https://jihulab.com/ymz1231/json/-/raw/main/%E7%9F%B3%E6%A6%B4%E9%AB%98%E6%B8%85.json",
+          "optional": true
+        },
+        "order": 77
+      },
+      "fallbacks": [],
+      "manual": true
+    },
+    {
+      "id": "t3-qiyue-ce51ef9ad7",
+      "name": "👑七月蓝光👑",
+      "identity": "spider:qiyue",
+      "site_key": "qiyue",
+      "type": 3,
+      "order": 76,
+      "first_seen": "2026-12-23T00:25:57+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 176,
+      "role": "fallback",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "niubihu"
+      ],
+      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "primary": {
+        "feed_id": "niubihu",
+        "feed_name": "牛虎-备用",
+        "feed_priority": 44,
+        "feed_role": "fallback",
+        "spider_key": "4180420526d70160333d3badbbaf05fe",
+        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
+        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "tvbox": {
+          "key": "qiyue",
+          "name": "👑七月蓝光👑",
+          "type": 3,
+          "api": "csp_XBPQ",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1,
+          "ext": "https://jihulab.com/ymz1231/json/-/raw/main/%E4%B8%83%E6%9C%88%E5%BD%B1%E8%A7%86.json",
+          "changeable": 1
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": "https://jihulab.com/ymz1231/json/-/raw/main/%E4%B8%83%E6%9C%88%E5%BD%B1%E8%A7%86.json",
+          "optional": true
+        },
+        "order": 76
+      },
+      "fallbacks": [],
+      "manual": true
+    },
+    {
+      "id": "t3-site-31c35358c5",
+      "name": "💓‍原盘┃4K💓‍",
+      "identity": "spider:原盘",
+      "site_key": "原盘",
+      "type": 3,
+      "order": 16,
+      "first_seen": "2026-12-20T16:21:31+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 176,
+      "role": "primary",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "wangerxiao"
+      ],
+      "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+      "primary": {
+        "feed_id": "wangerxiao",
+        "feed_name": "王二小-主源",
+        "feed_priority": 110,
+        "feed_role": "primary",
+        "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "spider_url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+        "spider_md5": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "tvbox": {
+          "key": "原盘",
+          "name": "💓‍原盘┃4K💓‍",
+          "type": 3,
+          "api": "csp_AiNewZhiNan4KGuard",
+          "searchable": 1,
+          "quickSearch": 1,
+          "changeable": 0
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 16
+      },
+      "fallbacks": [],
+      "manual": true
+    }
+  ]
+}

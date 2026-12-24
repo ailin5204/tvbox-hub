@@ -1,37 +1,37 @@
 {
   "modules": [
     {
-      "id": "t3-88-5520507dd5",
-      "name": "88观赛 | 体育",
-      "identity": "spider:88看球",
-      "site_key": "88看球",
+      "id": "t3-SportAiFeiQiu-15d54b79f4",
+      "name": "🌐飞球┃体育🌐",
+      "identity": "spider:sportaifeiqiu",
+      "site_key": "SportAiFeiQiu",
       "type": 3,
-      "order": 162,
-      "first_seen": "2026-12-23T00:25:57+00:00",
+      "order": 73,
+      "first_seen": "2026-12-20T16:21:31+00:00",
       "last_seen": "2026-12-24T11:19:43+00:00",
       "priority": 175,
-      "role": "fallback",
+      "role": "primary",
       "enabled": true,
       "tags": [],
       "feeds_seen": [
-        "niubihu"
+        "niubihu",
+        "wangerxiao"
       ],
-      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
       "primary": {
-        "feed_id": "niubihu",
-        "feed_name": "牛虎-备用",
-        "feed_priority": 44,
-        "feed_role": "fallback",
-        "spider_key": "4180420526d70160333d3badbbaf05fe",
-        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
-        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "feed_id": "wangerxiao",
+        "feed_name": "王二小-主源",
+        "feed_priority": 110,
+        "feed_role": "primary",
+        "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "spider_url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+        "spider_md5": "d9a7b9f8074eb7fac55ac64a5f045227",
         "tvbox": {
-          "key": "88看球",
-          "name": "88观赛 | 体育",
+          "key": "SportAiFeiQiu",
+          "name": "🌐飞球┃体育🌐",
           "type": 3,
-          "api": "csp_Sports88",
+          "api": "csp_SportAiFeiQiuGuard",
           "searchable": 1,
-          "quickSearch": 0,
           "changeable": 0,
           "style": {
             "type": "list"
@@ -42,43 +42,115 @@
           "ext_url": null,
           "optional": true
         },
-        "order": 162
+        "order": 73
+      },
+      "fallbacks": [
+        {
+          "feed_id": "niubihu",
+          "feed_name": "牛虎-备用",
+          "feed_priority": 44,
+          "feed_role": "fallback",
+          "spider_key": "4180420526d70160333d3badbbaf05fe",
+          "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
+          "spider_md5": "4180420526d70160333d3badbbaf05fe",
+          "tvbox": {
+            "key": "SportAiFeiQiu",
+            "name": "🌐飞球┃体育🌐",
+            "type": 3,
+            "api": "csp_SportsFeiqiu",
+            "searchable": 1,
+            "changeable": 0,
+            "style": {
+              "type": "list"
+            }
+          },
+          "probe": {
+            "type": "spider",
+            "ext_url": null,
+            "optional": true
+          },
+          "order": 187
+        }
+      ],
+      "manual": true
+    },
+    {
+      "id": "t3-SportAiGuaZi-276b396c0b",
+      "name": "🌐瓜子┃体育🌐",
+      "identity": "spider:sportaiguazi",
+      "site_key": "SportAiGuaZi",
+      "type": 3,
+      "order": 74,
+      "first_seen": "2026-12-20T16:21:31+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 175,
+      "role": "primary",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "wangerxiao"
+      ],
+      "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+      "primary": {
+        "feed_id": "wangerxiao",
+        "feed_name": "王二小-主源",
+        "feed_priority": 110,
+        "feed_role": "primary",
+        "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "spider_url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+        "spider_md5": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "tvbox": {
+          "key": "SportAiGuaZi",
+          "name": "🌐瓜子┃体育🌐",
+          "type": 3,
+          "api": "csp_SportAiGuaZiGuard",
+          "searchable": 1,
+          "changeable": 0,
+          "style": {
+            "type": "list"
+          }
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 74
       },
       "fallbacks": [],
       "manual": true
     },
     {
-      "id": "t3-site-107811e4f5",
-      "name": "球达 | 体育",
-      "identity": "spider:球通体育",
-      "site_key": "球通体育",
+      "id": "t3-SportAiKaFei-4e3ce13bb4",
+      "name": "🌐咖啡┃体育🌐",
+      "identity": "spider:sportaikafei",
+      "site_key": "SportAiKaFei",
       "type": 3,
-      "order": 165,
-      "first_seen": "2026-12-23T00:25:57+00:00",
+      "order": 77,
+      "first_seen": "2026-12-20T16:21:31+00:00",
       "last_seen": "2026-12-24T11:19:43+00:00",
       "priority": 175,
-      "role": "fallback",
+      "role": "primary",
       "enabled": true,
       "tags": [],
       "feeds_seen": [
-        "niubihu"
+        "wangerxiao"
       ],
-      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
       "primary": {
-        "feed_id": "niubihu",
-        "feed_name": "牛虎-备用",
-        "feed_priority": 44,
-        "feed_role": "fallback",
-        "spider_key": "4180420526d70160333d3badbbaf05fe",
-        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
-        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "feed_id": "wangerxiao",
+        "feed_name": "王二小-主源",
+        "feed_priority": 110,
+        "feed_role": "primary",
+        "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "spider_url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+        "spider_md5": "d9a7b9f8074eb7fac55ac64a5f045227",
         "tvbox": {
-          "key": "球通体育",
-          "name": "球达 | 体育",
+          "key": "SportAiKaFei",
+          "name": "🌐咖啡┃体育🌐",
           "type": 3,
-          "api": "csp_SportQiutong",
+          "api": "csp_SportAiKaFeiGuard",
           "searchable": 1,
-          "quickSearch": 0,
           "changeable": 0,
           "style": {
             "type": "list"
@@ -89,43 +161,42 @@
           "ext_url": null,
           "optional": true
         },
-        "order": 165
+        "order": 77
       },
       "fallbacks": [],
       "manual": true
     },
     {
-      "id": "t3-site-79d1d1ce4b",
-      "name": "翔球 | 体育",
-      "identity": "spider:飞球体育",
-      "site_key": "飞球体育",
+      "id": "t3-SportAiKanQiuTong-37e98f4106",
+      "name": "🌐球通┃体育🌐",
+      "identity": "spider:sportaikanqiutong",
+      "site_key": "SportAiKanQiuTong",
       "type": 3,
-      "order": 163,
-      "first_seen": "2026-12-23T00:25:57+00:00",
+      "order": 75,
+      "first_seen": "2026-12-20T16:21:31+00:00",
       "last_seen": "2026-12-24T11:19:43+00:00",
       "priority": 175,
-      "role": "fallback",
+      "role": "primary",
       "enabled": true,
       "tags": [],
       "feeds_seen": [
-        "niubihu"
+        "wangerxiao"
       ],
-      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
       "primary": {
-        "feed_id": "niubihu",
-        "feed_name": "牛虎-备用",
-        "feed_priority": 44,
-        "feed_role": "fallback",
-        "spider_key": "4180420526d70160333d3badbbaf05fe",
-        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
-        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "feed_id": "wangerxiao",
+        "feed_name": "王二小-主源",
+        "feed_priority": 110,
+        "feed_role": "primary",
+        "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "spider_url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+        "spider_md5": "d9a7b9f8074eb7fac55ac64a5f045227",
         "tvbox": {
-          "key": "飞球体育",
-          "name": "翔球 | 体育",
+          "key": "SportAiKanQiuTong",
+          "name": "🌐球通┃体育🌐",
           "type": 3,
-          "api": "csp_SportsFeiqiu",
-          "searchable": 0,
-          "quickSearch": 0,
+          "api": "csp_SportAiKanQiuTongGuard",
+          "searchable": 1,
           "changeable": 0,
           "style": {
             "type": "list"
@@ -136,43 +207,85 @@
           "ext_url": null,
           "optional": true
         },
-        "order": 163
+        "order": 75
       },
       "fallbacks": [],
       "manual": true
     },
     {
-      "id": "t3-site-b698e3034c",
-      "name": "浓咖 | 体育",
-      "identity": "spider:咖啡体育",
-      "site_key": "咖啡体育",
+      "id": "t3-SportAiKanqiu-56ecb8b82f",
+      "name": "🌐八八┃体育🌐",
+      "identity": "spider:sportaikanqiu",
+      "site_key": "SportAiKanqiu",
       "type": 3,
-      "order": 164,
-      "first_seen": "2026-12-23T00:25:57+00:00",
+      "order": 76,
+      "first_seen": "2026-12-20T16:21:31+00:00",
       "last_seen": "2026-12-24T11:19:43+00:00",
       "priority": 175,
-      "role": "fallback",
+      "role": "primary",
       "enabled": true,
       "tags": [],
       "feeds_seen": [
-        "niubihu"
+        "wangerxiao"
       ],
-      "spider_key": "4180420526d70160333d3badbbaf05fe",
+      "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
       "primary": {
-        "feed_id": "niubihu",
-        "feed_name": "牛虎-备用",
-        "feed_priority": 44,
-        "feed_role": "fallback",
-        "spider_key": "4180420526d70160333d3badbbaf05fe",
-        "spider_url": "https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261223/KWW2/0X0/easy12.23-1.png",
-        "spider_md5": "4180420526d70160333d3badbbaf05fe",
+        "feed_id": "wangerxiao",
+        "feed_name": "王二小-主源",
+        "feed_priority": 110,
+        "feed_role": "primary",
+        "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "spider_url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+        "spider_md5": "d9a7b9f8074eb7fac55ac64a5f045227",
         "tvbox": {
-          "key": "咖啡体育",
-          "name": "浓咖 | 体育",
+          "key": "SportAiKanqiu",
+          "name": "🌐八八┃体育🌐",
           "type": 3,
-          "api": "csp_SportsKafei",
+          "api": "csp_SportAiKanqiuGuard",
           "searchable": 1,
-          "quickSearch": 0,
+          "changeable": 0
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 76
+      },
+      "fallbacks": [],
+      "manual": true
+    },
+    {
+      "id": "t3-SportAiWwe-42011d2a25",
+      "name": "🌐WWE┃体育🌐",
+      "identity": "spider:sportaiwwe",
+      "site_key": "SportAiWwe",
+      "type": 3,
+      "order": 78,
+      "first_seen": "2026-12-20T16:21:31+00:00",
+      "last_seen": "2026-12-24T11:19:43+00:00",
+      "priority": 175,
+      "role": "primary",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "wangerxiao"
+      ],
+      "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+      "primary": {
+        "feed_id": "wangerxiao",
+        "feed_name": "王二小-主源",
+        "feed_priority": 110,
+        "feed_role": "primary",
+        "spider_key": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "spider_url": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+        "spider_md5": "d9a7b9f8074eb7fac55ac64a5f045227",
+        "tvbox": {
+          "key": "SportAiWwe",
+          "name": "🌐WWE┃体育🌐",
+          "type": 3,
+          "api": "csp_SportAiWweGuard",
+          "searchable": 1,
           "changeable": 0,
           "style": {
             "type": "list"
@@ -183,7 +296,7 @@
           "ext_url": null,
           "optional": true
         },
-        "order": 164
+        "order": 78
       },
       "fallbacks": [],
       "manual": true
