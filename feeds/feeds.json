@@ -79,6 +79,14 @@
       "priority": 46,
       "role": "fallback",
       "enabled": true
+    },
+    {
+      "id": "souljian_all",
+      "name": "20源聚合-备用",
+      "url": "https://tvbox.souljian.cn/output/all.json",
+      "priority": 60,
+      "role": "fallback",
+      "enabled": true
     }
   ]
 }
