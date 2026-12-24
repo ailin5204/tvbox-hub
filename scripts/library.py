@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LIB_PY = ROOT / "library" / "py"
-CDN_BASE = "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main"
+CDN_BASE = "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main"
 REQUIRED = ["init", "homeContent", "categoryContent", "detailContent",
             "playerContent", "searchContent"]
 
@@ -111,7 +111,7 @@ def main() -> int:
         "# 影视库\n\n把 TVBox Python 源 (.py) 丢进 `library/py/`，运行 "
         "`python3 scripts/library.py`，提交推送即可。\n"
         "可选同名 `.json` 旁车配置 name/key/ext/enabled/priority。\n\n"
-        "订阅地址: https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/library.json\n\n"
+        "订阅地址: https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/library.json\n\n"
         "| 名称 | 文件 | 状态 | 校验 |\n|---|---|---|---|\n"
         + "\n".join(rows) + "\n", encoding="utf-8")
     print(f"library: {len(modules)} sources, {len(sites)} enabled")

@@ -3,7 +3,7 @@
 把 TVBox Python 源 (.py) 丢进 `library/py/`，运行 `python3 scripts/library.py`，提交推送即可。
 可选同名 `.json` 旁车配置 name/key/ext/enabled/priority。
 
-订阅地址: https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/library.json
+订阅地址: https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/dist/library.json
 
 | 名称 | 文件 | 状态 | 校验 |
 |---|---|---|---|
