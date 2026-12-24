@@ -2,6 +2,24 @@
   "spider": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d9a7b9f8074eb7fac55ac64a5f045227.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
   "sites": [
     {
+      "key": "lib_51chigua",
+      "name": "51吃瓜",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/51chigua.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "lib_bantang19",
+      "name": "半糖直播",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/bantang19.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "key": "花卷",
       "name": "💓花卷┃4K💓‍",
       "type": 3,
@@ -69,24 +87,6 @@
       "name": "💓多多┃4K💓",
       "type": 3,
       "api": "csp_AiNewDuoDuoGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "AiNewKuaiYing",
-      "name": "💓快影┃4K💓",
-      "type": 3,
-      "api": "csp_AiNewKuaiYingGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "AiNewLaBi",
-      "name": "💓蜡笔┃4K💓",
-      "type": 3,
-      "api": "csp_AiNewLaBiGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
