@@ -292,24 +292,6 @@
       }
     },
     {
-      "key": "lib_51chigua",
-      "name": "51吃瓜",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/51chigua.py?v=f582541b",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "lib_bantang19",
-      "name": "半糖直播",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/bantang19.py?v=ede83b31",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "花卷",
       "name": "💓花卷┃4K💓‍",
       "type": 3,
@@ -595,6 +577,31 @@
       "name": "💥小枫┃秒播💥",
       "type": 3,
       "api": "csp_WexFengYe4KGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "高中教育",
+      "name": "📚高中┃课堂📚",
+      "type": 3,
+      "api": "csp_BiliGuard",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": {
+        "json": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/345A587_773_gaozhong_20250828171449997newMediaImage.txt"
+      }
+    },
+    {
+      "key": "賤賤",
+      "name": "💥贱片┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiJianPianGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
