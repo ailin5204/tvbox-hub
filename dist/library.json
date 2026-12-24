@@ -64,6 +64,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
+    },
+    {
+      "key": "py_2026AI_568b7ce1",
+      "name": "[18+]🔞2026短剧AI",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/18%2B/%F0%9F%94%9E2026%E7%9F%AD%E5%89%A7AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     }
   ],
   "lives": [],
