@@ -107,14 +107,6 @@
       ]
     },
     {
-      "key": "暴風",
-      "name": "影视 | 暴風[直连]",
-      "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "changeable": 1
-    },
-    {
       "key": "电影天堂",
       "name": "️天堂┃采集",
       "type": 1,
@@ -126,13 +118,12 @@
       "timeout": 10
     },
     {
-      "key": "itv_03",
-      "name": "宝盒|U酷┃资源",
+      "key": "暴風",
+      "name": "影视 | 暴風[直连]",
       "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "changeable": 1
     },
     {
       "key": "cms_bfzy2",
@@ -141,6 +132,15 @@
       "api": "https://bfzy2.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "itv_03",
+      "name": "宝盒|U酷┃资源",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/",
+      "searchable": 0,
+      "quickSearch": 0,
       "filterable": 1
     },
     {
@@ -162,13 +162,14 @@
       "filterable": 1
     },
     {
-      "key": "魔都资源",
-      "name": "魔都动漫┃刺桐",
+      "key": "jszy",
+      "name": "🅱️极速资源",
       "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
+      "api": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8",
       "searchable": 1,
-      "quickSearch": 1
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "无尽资源",
@@ -180,14 +181,13 @@
       "quickSearch": 1
     },
     {
-      "key": "jszy",
-      "name": "🅱️极速资源",
+      "key": "魔都资源",
+      "name": "魔都动漫┃刺桐",
       "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
       "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "quickSearch": 1
     },
     {
       "key": "最大资源",
@@ -197,79 +197,6 @@
       "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
       "searchable": 1,
       "quickSearch": 1
-    },
-    {
-      "key": "非凡资源2",
-      "name": "🅱️非凡影集",
-      "type": 1,
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
-      "searchable": 1,
-      "changeable": 1,
-      "categories": [
-        "国产剧",
-        "香港剧",
-        "大陆综艺",
-        "动作片",
-        "喜剧片",
-        "科幻片",
-        "恐怖片",
-        "爱情片",
-        "剧情片",
-        "战争片",
-        "记录片",
-        "欧美剧",
-        "韩国剧",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺"
-      ]
-    },
-    {
-      "key": "爱坤",
-      "name": "🅱️爱坤影视",
-      "type": 1,
-      "api": "https://ikunzy.net/api.php/provide/vod?",
-      "searchable": 1,
-      "changeable": 1,
-      "categories": [
-        "国产剧",
-        "香港剧",
-        "大陆综艺",
-        "爽文短剧",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "古装片",
-        "悬疑片",
-        "犯罪片",
-        "灾难片",
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "欧美动漫",
-        "日韩动漫"
-      ]
     },
     {
       "key": "zy_iKun资源",
@@ -312,6 +239,79 @@
         "国产动漫",
         "欧美动漫",
         "日本动漫"
+      ]
+    },
+    {
+      "key": "爱坤",
+      "name": "🅱️爱坤影视",
+      "type": 1,
+      "api": "https://ikunzy.net/api.php/provide/vod?",
+      "searchable": 1,
+      "changeable": 1,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "大陆综艺",
+        "爽文短剧",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "古装片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日韩动漫"
+      ]
+    },
+    {
+      "key": "非凡资源2",
+      "name": "🅱️非凡影集",
+      "type": 1,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
+      "searchable": 1,
+      "changeable": 1,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "大陆综艺",
+        "动作片",
+        "喜剧片",
+        "科幻片",
+        "恐怖片",
+        "爱情片",
+        "剧情片",
+        "战争片",
+        "记录片",
+        "欧美剧",
+        "韩国剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺"
       ]
     },
     {
@@ -395,6 +395,16 @@
       ]
     },
     {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
       "key": "csp_xml_ikun",
       "name": "❤ikun资源",
       "type": 1,
@@ -436,16 +446,6 @@
         "日韩综艺",
         "欧美综艺"
       ],
-      "changeable": 1
-    },
-    {
-      "key": "zuidazy",
-      "name": "影视 • 最大",
-      "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "changeable": 1
     },
     {
