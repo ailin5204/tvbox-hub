@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "built_at": "2026-12-24T23:07:30+00:00",
+  "built_at": "2026-12-25T02:58:25+00:00",
   "active_feed": "wangerxiao",
   "sites": 45,
   "lite_sites": 12,
@@ -11,7 +11,7 @@
   "fast_sites": 11,
   "speed_sites": 10,
   "upstreams": 25,
-  "known_modules": 2031,
+  "known_modules": 2030,
   "selected_modules": 99,
   "healed": 0,
   "spider": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d9a7b9f8074eb7fac55ac64a5f045227.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
