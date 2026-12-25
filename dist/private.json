@@ -229,15 +229,6 @@
       "filterable": 0
     },
     {
-      "key": "lib_panjuhe",
-      "name": "琳琳私有·网盘聚合4K",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/panjuhe.py?v=5b9609a6",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "原盘",
       "name": "琳琳私有·💓‍原盘┃4K💓‍",
       "type": 3,
@@ -414,6 +405,15 @@
       "changeable": 0
     },
     {
+      "key": "WexAiGuLu",
+      "name": "琳琳私有·💥咕噜┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuLuGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
       "key": "少儿教育",
       "name": "琳琳私有·📚少儿┃教育📚",
       "type": 3,
@@ -496,15 +496,6 @@
       "changeable": 0
     },
     {
-      "key": "WexAiGuLu",
-      "name": "琳琳私有·💥咕噜┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAiGuLuGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
       "key": "WexAiDuBoKu",
       "name": "琳琳私有·💥独播┃秒播💥",
       "type": 3,
@@ -557,6 +548,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
+    },
+    {
+      "key": "lib_panjuhe",
+      "name": "琳琳私有·网盘聚合4K",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/panjuhe.py?v=5b9609a6",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
     },
     {
       "key": "MyPan",

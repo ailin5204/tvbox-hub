@@ -189,19 +189,19 @@
       "quickSearch": 1
     },
     {
-      "key": "最大资源",
-      "name": "最大资源┃刺桐",
+      "key": "魔都资源",
+      "name": "魔都动漫┃刺桐",
       "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
       "searchable": 1,
       "quickSearch": 1
     },
     {
-      "key": "魔都资源",
-      "name": "魔都动漫┃刺桐",
+      "key": "最大资源",
+      "name": "最大资源┃刺桐",
       "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
       "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
       "searchable": 1,
       "quickSearch": 1
@@ -332,6 +332,15 @@
       "quickSearch": 1
     },
     {
+      "key": "如意资源",
+      "name": "如意资源┃刺桐",
+      "type": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
+      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
       "key": "巨量资源",
       "name": "巨量资源2┃刺桐",
       "type": 1,
@@ -394,13 +403,13 @@
       ]
     },
     {
-      "key": "如意资源",
-      "name": "如意资源┃刺桐",
+      "key": "大众影视",
+      "name": "大众影视",
       "type": 1,
-      "api": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
-      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
       "searchable": 1,
-      "quickSearch": 1
+      "quickSearch": 1,
+      "changeable": 1
     },
     {
       "key": "zuidazy",
@@ -410,15 +419,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 1
-    },
-    {
-      "key": "大众影视",
-      "name": "大众影视",
-      "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
       "changeable": 1
     },
     {
