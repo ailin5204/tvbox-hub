@@ -405,6 +405,15 @@
       "changeable": 0
     },
     {
+      "key": "WexAiGuLu",
+      "name": "琳琳私有·💥咕噜┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuLuGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
       "key": "少儿教育",
       "name": "琳琳私有·📚少儿┃教育📚",
       "type": 3,
@@ -487,15 +496,6 @@
       "changeable": 0
     },
     {
-      "key": "WexAiGuLu",
-      "name": "琳琳私有·💥咕噜┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAiGuLuGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
       "key": "WexAiDuBoKu",
       "name": "琳琳私有·💥独播┃秒播💥",
       "type": 3,
@@ -518,15 +518,6 @@
       "name": "琳琳私有·💥文才┃秒播💥",
       "type": 3,
       "api": "csp_WexAiWenCaiGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "WexFengYe4K",
-      "name": "琳琳私有·💥小枫┃秒播💥",
-      "type": 3,
-      "api": "csp_WexFengYe4KGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
