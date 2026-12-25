@@ -211,19 +211,10 @@
       "filterable": 1
     },
     {
-      "key": "lib_woniu4k",
-      "name": "琳琳私有·蜗牛I4K",
+      "key": "lib_panjuhe",
+      "name": "琳琳私有·网盘聚合4K",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/woniu4k.py?v=1409a94a",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "lib_kanjuai",
-      "name": "琳琳私有·看剧AI",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/kanjuai.py?v=3f06a3f8",
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/panjuhe.py?v=5b9609a6",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
@@ -328,6 +319,15 @@
       "changeable": 0
     },
     {
+      "key": "AiNewLaBi",
+      "name": "琳琳私有·💓蜡笔┃4K💓",
+      "type": 3,
+      "api": "csp_AiNewLaBiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
       "key": "AiNewJuTou",
       "name": "琳琳私有·💓剧透┃4K💓",
       "type": 3,
@@ -402,15 +402,6 @@
       "type": 3,
       "api": "csp_PushGuard",
       "searchable": 1,
-      "changeable": 0
-    },
-    {
-      "key": "WexAiGuLu",
-      "name": "琳琳私有·💥咕噜┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAiGuLuGuard",
-      "searchable": 1,
-      "quickSearch": 1,
       "changeable": 0
     },
     {
@@ -496,6 +487,15 @@
       "changeable": 0
     },
     {
+      "key": "WexAiGuLu",
+      "name": "琳琳私有·💥咕噜┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuLuGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
       "key": "WexAiDuBoKu",
       "name": "琳琳私有·💥独播┃秒播💥",
       "type": 3,
@@ -518,6 +518,15 @@
       "name": "琳琳私有·💥文才┃秒播💥",
       "type": 3,
       "api": "csp_WexAiWenCaiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexFengYe4K",
+      "name": "琳琳私有·💥小枫┃秒播💥",
+      "type": 3,
+      "api": "csp_WexFengYe4KGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
@@ -550,13 +559,39 @@
       "changeable": 0
     },
     {
-      "key": "lib_panjuhe",
-      "name": "琳琳私有·网盘聚合4K",
+      "key": "下饭",
+      "name": "琳琳私有·💥下饭┃秒播💥",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/panjuhe.py?v=5b9609a6",
+      "api": "csp_WexAiJuXiaFanGuard",
       "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "AppV7 | 大师兄",
+      "name": "琳琳私有·💥师兄┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Dsx",
+        "proxyImg": false
+      },
+      "timeout": 120
+    },
+    {
+      "key": "AppV7 | 粉猪追剧",
+      "name": "琳琳私有·💥粉猪┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "AppV7Fz",
+        "proxyImg": false
+      },
+      "timeout": 120
     },
     {
       "key": "MyPan",
