@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LIB_PY = ROOT / "library" / "py"
-CDN_BASE = "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main"
+CDN_BASE = "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main"
 REQUIRED = ["init", "homeContent", "categoryContent", "detailContent",
             "playerContent", "searchContent"]
 

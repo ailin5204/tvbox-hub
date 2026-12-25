@@ -6,7 +6,7 @@
       "key": "lib_51chigua",
       "name": "51吃瓜",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/51chigua.py?v=f582541b",
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/51chigua.py?v=f582541b",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
@@ -15,7 +15,7 @@
       "key": "lib_eporner",
       "name": "Eporner",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/eporner.py?v=12bc779b",
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/eporner.py?v=12bc779b",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
@@ -24,7 +24,7 @@
       "key": "lib_hscangku",
       "name": "黄色仓库",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/hscangku.py?v=ffd7dc3e",
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/hscangku.py?v=ffd7dc3e",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
@@ -33,7 +33,7 @@
       "key": "lib_woniu4k",
       "name": "蜗牛I4K",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/woniu4k.py?v=1409a94a",
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/woniu4k.py?v=1409a94a",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
@@ -42,7 +42,7 @@
       "key": "lib_xiaohuangya",
       "name": "小黄鸭",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/xiaohuangya.py?v=aedde178",
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/xiaohuangya.py?v=aedde178",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
