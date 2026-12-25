@@ -202,6 +202,15 @@
   "warningText": "琳琳自用 自动更新",
   "sites": [
     {
+      "key": "lib_woniu4k",
+      "name": "蜗牛I4K",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/woniu4k.py?v=1409a94a",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "key": "dsh_gateway",
       "name": "琳琳自用·聚合",
       "type": 1,

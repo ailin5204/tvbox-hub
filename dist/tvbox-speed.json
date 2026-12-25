@@ -2,6 +2,15 @@
   "spider": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d9a7b9f8074eb7fac55ac64a5f045227.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
   "sites": [
     {
+      "key": "lib_woniu4k",
+      "name": "蜗牛I4K",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/woniu4k.py?v=1409a94a",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "key": "原盘",
       "name": "💓‍原盘┃4K💓‍",
       "type": 3,
@@ -87,15 +96,6 @@
       "name": "💓花卷┃4K💓‍",
       "type": 3,
       "api": "csp_AiNewHuaJuanGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "玩偶",
-      "name": "💓‍玩偶┃4K💓‍",
-      "type": 3,
-      "api": "csp_AiNewWoggGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0

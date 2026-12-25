@@ -211,6 +211,15 @@
       "filterable": 1
     },
     {
+      "key": "lib_woniu4k",
+      "name": "蜗牛I4K",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/woniu4k.py?v=1409a94a",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "key": "原盘",
       "name": "💓‍原盘┃4K💓‍",
       "type": 3,
@@ -642,19 +651,6 @@
       "changeable": 0,
       "ext": {
         "config": "AppV7Dsx",
-        "proxyImg": false
-      },
-      "timeout": 120
-    },
-    {
-      "key": "AppV7 | 粉猪追剧",
-      "name": "💥粉猪┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAppV7Guard",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "config": "AppV7Fz",
         "proxyImg": false
       },
       "timeout": 120
