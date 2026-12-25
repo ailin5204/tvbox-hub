@@ -564,7 +564,8 @@ def main() -> int:
                       if "51吃瓜" not in x.get("name", "")
                       and "半糖" not in x.get("name", "")
                       and "黄人" not in x.get("name", "")
-                      and "追剧┃秒播" not in x.get("name", "")]
+                      and "追剧┃秒播" not in x.get("name", "")
+                      and "蜡笔" not in x.get("name", "")]
     for x in _priv["sites"]:
         if not x["name"].startswith("琳琳"):
             x["name"] = "琳琳私有·" + x["name"]
