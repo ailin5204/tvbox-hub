@@ -1,0 +1,75 @@
+{
+  "modules": [
+    {
+      "id": "t3-JinPai-9910f12db5",
+      "name": "嗷呜|🚀┃金牌┃秒播",
+      "identity": "spider:jinpai",
+      "site_key": "JinPai",
+      "type": 3,
+      "order": 327,
+      "first_seen": "2026-12-24T22:38:46+00:00",
+      "last_seen": "2026-12-25T10:09:49+00:00",
+      "priority": 178,
+      "role": "primary",
+      "enabled": true,
+      "tags": [],
+      "feeds_seen": [
+        "souljian_all",
+        "xycvip_agg"
+      ],
+      "spider_key": "39734fc30dc00a73358cb35cbc9fa7ff",
+      "primary": {
+        "feed_id": "xycvip_agg",
+        "feed_name": "9源聚合-备用",
+        "feed_priority": 62,
+        "feed_role": "fallback",
+        "spider_key": "39734fc30dc00a73358cb35cbc9fa7ff",
+        "spider_url": "https://img2.gelonghui.com/library/39734-6aae12c8-0cd4-4119-941b-0c0db3c355be.png",
+        "spider_md5": "39734fc30dc00a73358cb35cbc9fa7ff",
+        "tvbox": {
+          "name": "嗷呜|🚀┃金牌┃秒播",
+          "key": "JinPai",
+          "type": 3,
+          "api": "csp_JinPaiAmns",
+          "searchable": 1,
+          "quickSearch": 1,
+          "changeable": 1,
+          "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3"
+        },
+        "probe": {
+          "type": "spider",
+          "ext_url": null,
+          "optional": true
+        },
+        "order": 327
+      },
+      "fallbacks": [
+        {
+          "feed_id": "souljian_all",
+          "feed_name": "20源聚合-备用",
+          "feed_priority": 60,
+          "feed_role": "fallback",
+          "spider_key": "2e31d0d5a96f6af940d1e9f6d926b169",
+          "spider_url": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png",
+          "spider_md5": "2e31d0d5a96f6af940d1e9f6d926b169",
+          "tvbox": {
+            "name": "金牌影视",
+            "key": "JinPai",
+            "type": 3,
+            "api": "csp_JinPaiAmns",
+            "searchable": 1,
+            "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+            "quickSearch": 1,
+            "changeable": 1
+          },
+          "probe": {
+            "type": "spider",
+            "ext_url": null,
+            "optional": true
+          },
+          "order": 549
+        }
+      ]
+    }
+  ]
+}
