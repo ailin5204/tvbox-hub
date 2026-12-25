@@ -214,7 +214,16 @@
       "key": "lib_woniu4k",
       "name": "蜗牛I4K",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/woniu4k.py?v=1409a94a",
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/woniu4k.py?v=1409a94a",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "lib_kanjuai",
+      "name": "看剧AI",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/kanjuai.py?v=3f06a3f8",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
@@ -641,19 +650,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
-    },
-    {
-      "key": "AppV7 | 大师兄",
-      "name": "💥师兄┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAppV7Guard",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "config": "AppV7Dsx",
-        "proxyImg": false
-      },
-      "timeout": 120
     }
   ]
 }
