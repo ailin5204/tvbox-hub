@@ -2,6 +2,15 @@
   "spider": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d9a7b9f8074eb7fac55ac64a5f045227.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
   "sites": [
     {
+      "key": "lib_panjuhe",
+      "name": "网盘聚合4K",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/panjuhe.py?v=5b9609a6",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "key": "lib_woniu4k",
       "name": "蜗牛I4K",
       "type": 3,
@@ -83,17 +92,6 @@
       "name": "🌐咖啡┃体育🌐",
       "type": 3,
       "api": "csp_SportAiKaFeiGuard",
-      "searchable": 1,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      }
-    },
-    {
-      "key": "SportAiWwe",
-      "name": "🌐WWE┃体育🌐",
-      "type": 3,
-      "api": "csp_SportAiWweGuard",
       "searchable": 1,
       "changeable": 0,
       "style": {

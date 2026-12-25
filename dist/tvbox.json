@@ -211,6 +211,15 @@
       "filterable": 1
     },
     {
+      "key": "lib_panjuhe",
+      "name": "网盘聚合4K",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/panjuhe.py?v=5b9609a6",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
       "key": "lib_woniu4k",
       "name": "蜗牛I4K",
       "type": 3,
@@ -638,15 +647,6 @@
       "name": "💥橘汁┃秒播💥",
       "type": 3,
       "api": "csp_WexAiJuZhiGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
-    },
-    {
-      "key": "下饭",
-      "name": "💥下饭┃秒播💥",
-      "type": 3,
-      "api": "csp_WexAiJuXiaFanGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0

@@ -550,13 +550,13 @@
       "changeable": 0
     },
     {
-      "key": "下饭",
-      "name": "琳琳私有·💥下饭┃秒播💥",
+      "key": "lib_panjuhe",
+      "name": "琳琳私有·网盘聚合4K",
       "type": 3,
-      "api": "csp_WexAiJuXiaFanGuard",
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/panjuhe.py?v=5b9609a6",
       "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0
+      "quickSearch": 0,
+      "filterable": 0
     },
     {
       "key": "MyPan",
