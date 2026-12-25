@@ -12,5 +12,6 @@
 | Eporner | `eporner.py` | 启用 | ok |
 | 黄色仓库 | `hscangku.py` | 启用 | ok |
 | 看剧AI | `kanjuai.py` | 启用 | ok |
+| 网盘聚合4K | `panjuhe.py` | 启用 | ok |
 | 蜗牛I4K | `woniu4k.py` | 启用 | ok |
 | 小黄鸭 | `xiaohuangya.py` | 启用 | ok |

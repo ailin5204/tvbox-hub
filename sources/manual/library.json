@@ -34,6 +34,39 @@
       "fallbacks": []
     },
     {
+      "id": "library-lib_panjuhe",
+      "name": "网盘聚合4K",
+      "type": 3,
+      "enabled": true,
+      "priority": 181,
+      "standalone": true,
+      "python": true,
+      "primary": {
+        "feed_id": "manual",
+        "feed_name": "library",
+        "feed_priority": 181,
+        "feed_role": "primary",
+        "spider_key": "",
+        "spider_url": "",
+        "spider_md5": null,
+        "tvbox": {
+          "key": "lib_panjuhe",
+          "name": "网盘聚合4K",
+          "type": 3,
+          "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/panjuhe.py?v=5b9609a6",
+          "searchable": 1,
+          "quickSearch": 0,
+          "filterable": 0
+        },
+        "probe": {
+          "type": "local",
+          "path": "library/py/panjuhe.py",
+          "optional": false
+        }
+      },
+      "fallbacks": []
+    },
+    {
       "id": "library-lib_woniu4k",
       "name": "蜗牛I4K",
       "type": 3,
