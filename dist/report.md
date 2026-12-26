@@ -1,33 +1,33 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-26T02:38:52+00:00
+- generated_at: 2026-12-26T09:37:51+00:00
 - active_feed: 王二小-主源 (`wangerxiao`)
 - spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d9a7b9f8074eb7fac55ac64a5f045227.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227`
 - published sites: **45** (lite: 12, speed: 10)
-- healthy API upstreams: **22**
+- healthy API upstreams: **25**
 - healed modules: **0**
-- total known modules: 2159
-- skipped/unhealthy: 2032
+- total known modules: 2156
+- skipped/unhealthy: 2026
 
 ## Fastest API sources
 
 | site | latency | speed | score |
 |---|---:|---:|---:|
-| 影视 • 最大 | 142 ms | 0.0 MB/s | 1171.6 |
-| 宝盒|U酷┃资源 | 148 ms | 0.0 MB/s | 1170.4 |
-| 🐯虎牙采集 | 221 ms | 0.0 MB/s | 1155.8 |
-| 魔都动漫┃刺桐 | 241 ms | 0.0 MB/s | 1151.8 |
-| 宝盒|暴风┃镜像 | 292 ms | 0.0 MB/s | 1141.6 |
-| 🅱️极速资源 | 294 ms | 0.0 MB/s | 1141.2 |
-| 无尽资源┃刺桐 | 297 ms | 0.0 MB/s | 1140.6 |
-| ️天堂┃采集 | 329 ms | 0.0 MB/s | 1134.2 |
-| ❤优质资源 | 338 ms | 0.0 MB/s | 1132.4 |
-| ❤光速资源 | 342 ms | 0.0 MB/s | 1131.6 |
-| 最大资源┃刺桐 | 506 ms | 0.0 MB/s | 1098.8 |
-| 🌪️暴风影音 | 578 ms | 0.0 MB/s | 1084.4 |
-| 🕹️淘片┃采集 | 618 ms | 0.0 MB/s | 1076.4 |
-| 影视 | 暴風[直连] | 621 ms | 0.0 MB/s | 1075.8 |
-| ❤ikun资源 | 626 ms | 0.0 MB/s | 1074.8 |
+| 影视 • 最大 | 211 ms | 0.0 MB/s | 1157.8 |
+| 🅱️极速资源 | 240 ms | 0.0 MB/s | 1152.0 |
+| 宝盒|U酷┃资源 | 319 ms | 0.0 MB/s | 1136.2 |
+| 🐯虎牙采集 | 345 ms | 0.0 MB/s | 1131.0 |
+| ❤光速资源 | 420 ms | 0.0 MB/s | 1116.0 |
+| ️天堂┃采集 | 437 ms | 0.0 MB/s | 1112.6 |
+| 魔都动漫┃刺桐 | 455 ms | 0.0 MB/s | 1109.0 |
+| ❤优质资源 | 469 ms | 0.0 MB/s | 1106.2 |
+| 最大资源┃刺桐 | 472 ms | 0.0 MB/s | 1105.6 |
+| 宝盒|暴风┃镜像 | 507 ms | 0.0 MB/s | 1098.6 |
+| 🕹️淘片┃采集 | 710 ms | 0.0 MB/s | 1058.0 |
+| 影视 | 暴風[直连] | 728 ms | 0.0 MB/s | 1054.4 |
+| ❤ikun资源 | 758 ms | 0.0 MB/s | 1048.4 |
+| 🌪️暴风影音 | 821 ms | 0.0 MB/s | 1035.8 |
+| 大众影视 | 872 ms | 0.0 MB/s | 1025.6 |
 
 ## Failed / skipped (first 30)
 
@@ -45,7 +45,6 @@
 - `t1-cms_qlys-afe9da9ef6`: health=failed
 - `t1-cms_subo-6ebfd1d444`: non-direct play url (needs parser)
 - `t1-cms_tianya-253d621e78`: health=failed
-- `t1-cms_zy360-06ed1cd63e`: health=failed
 - `t1-csp-8590610f82`: non-direct play url (needs parser)
 - `t1-csp-deb18178a2`: health=failed
 - `t1-csp_SNzy-1a1f8c9bca`: health=failed
@@ -61,3 +60,4 @@
 - `t1-itv_09-b5f2c0e8d0`: health=failed
 - `t1-itv_10-595b7e50d6`: health=failed
 - `t1-itv_11-87b6830a9d`: health=failed
+- `t1-itv_12-54cb0ab5db`: health=failed
