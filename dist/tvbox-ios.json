@@ -143,6 +143,15 @@
       "filterable": 1
     },
     {
+      "key": "itv_01",
+      "name": "宝盒|优质┃采集",
+      "type": 1,
+      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_bfzy2",
       "name": "宝盒|暴风┃镜像",
       "type": 1,
@@ -156,15 +165,6 @@
       "name": "宝盒|360┃资源",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "itv_01",
-      "name": "宝盒|优质┃采集",
-      "type": 1,
-      "api": "https://api.yyzy-tv.vip/inc/apijson.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -252,6 +252,49 @@
       "quickSearch": 1
     },
     {
+      "key": "zy_iKun资源",
+      "name": "🅱️iKun资源",
+      "type": 1,
+      "api": "https://ikzy1.com/api.php/provide/vod/",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "记录片",
+        "大陆综艺",
+        "港台综艺",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "惊悚片",
+        "家庭片",
+        "古装片",
+        "历史片",
+        "悬疑片",
+        "犯罪片",
+        "灾难片",
+        "短片",
+        "动画片",
+        "韩国剧",
+        "欧美剧",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "欧美动漫",
+        "日本动漫"
+      ]
+    },
+    {
       "key": "巨量资源",
       "name": "巨量资源2┃刺桐",
       "type": 1,
@@ -314,47 +357,13 @@
       ]
     },
     {
-      "key": "zy_iKun资源",
-      "name": "🅱️iKun资源",
+      "key": "爱奇艺资源",
+      "name": "爱奇艺资源┃刺桐",
       "type": 1,
-      "api": "https://ikzy1.com/api.php/provide/vod/",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/tmoom/xh/main/lib/custom_spider.jar",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
       "searchable": 1,
-      "quickSearch": 1,
-      "categories": [
-        "国产剧",
-        "香港剧",
-        "记录片",
-        "大陆综艺",
-        "港台综艺",
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "惊悚片",
-        "家庭片",
-        "古装片",
-        "历史片",
-        "悬疑片",
-        "犯罪片",
-        "灾难片",
-        "短片",
-        "动画片",
-        "韩国剧",
-        "欧美剧",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "欧美动漫",
-        "日本动漫"
-      ]
+      "quickSearch": 1
     },
     {
       "key": "爱坤",
@@ -394,13 +403,23 @@
       ]
     },
     {
-      "key": "爱奇艺资源",
-      "name": "爱奇艺资源┃刺桐",
+      "key": "大众影视",
+      "name": "大众影视",
       "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
       "searchable": 1,
-      "quickSearch": 1
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
     },
     {
       "key": "csp_xml_光速",
@@ -442,16 +461,6 @@
       "changeable": 1
     },
     {
-      "key": "zuidazy",
-      "name": "影视 • 最大",
-      "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-    {
       "key": "csp_xml_优质",
       "name": "❤优质资源",
       "type": 1,
@@ -487,15 +496,6 @@
         "日韩综艺",
         "欧美综艺"
       ],
-      "changeable": 1
-    },
-    {
-      "key": "大众影视",
-      "name": "大众影视",
-      "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
       "changeable": 1
     },
     {
