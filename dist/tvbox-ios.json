@@ -107,14 +107,6 @@
       ]
     },
     {
-      "key": "百度",
-      "name": "🎏百度┃采集",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 0
-    },
-    {
       "key": "电影天堂",
       "name": "️天堂┃采集",
       "type": 1,
@@ -180,15 +172,6 @@
       "filterable": 1
     },
     {
-      "key": "魔都资源",
-      "name": "魔都动漫┃刺桐",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
-      "searchable": 1,
-      "quickSearch": 1
-    },
-    {
       "key": "无尽资源",
       "name": "无尽资源┃刺桐",
       "type": 1,
@@ -202,6 +185,15 @@
       "name": "最大资源┃刺桐",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
+      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "魔都资源",
+      "name": "魔都动漫┃刺桐",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
       "searchable": 1,
       "quickSearch": 1
@@ -357,6 +349,15 @@
       ]
     },
     {
+      "key": "爱奇艺资源",
+      "name": "爱奇艺资源┃刺桐",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
       "key": "爱坤",
       "name": "🅱️爱坤影视",
       "type": 1,
@@ -394,15 +395,6 @@
       ]
     },
     {
-      "key": "爱奇艺资源",
-      "name": "爱奇艺资源┃刺桐",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
-      "searchable": 1,
-      "quickSearch": 1
-    },
-    {
       "key": "zuidazy",
       "name": "影视 • 最大",
       "type": 1,
@@ -410,6 +402,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "大众影视",
+      "name": "大众影视",
+      "type": 1,
+      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
       "changeable": 1
     },
     {
@@ -493,15 +494,6 @@
         "日韩综艺",
         "欧美综艺"
       ],
-      "changeable": 1
-    },
-    {
-      "key": "大众影视",
-      "name": "大众影视",
-      "type": 1,
-      "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
       "changeable": 1
     },
     {
