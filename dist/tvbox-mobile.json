@@ -167,15 +167,6 @@
       "filterable": 1
     },
     {
-      "key": "无尽资源",
-      "name": "无尽资源┃刺桐",
-      "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
-      "searchable": 1,
-      "quickSearch": 1
-    },
-    {
       "key": "jszy",
       "name": "🅱️极速资源",
       "type": 1,
@@ -186,10 +177,10 @@
       "filterable": 1
     },
     {
-      "key": "魔都资源",
-      "name": "魔都动漫┃刺桐",
+      "key": "无尽资源",
+      "name": "无尽资源┃刺桐",
       "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
       "searchable": 1,
       "quickSearch": 1
@@ -199,6 +190,15 @@
       "name": "最大资源┃刺桐",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
+      "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "魔都资源",
+      "name": "魔都动漫┃刺桐",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
       "url": "https://jkk.zyzqcb.cc/jkk.php?url=",
       "searchable": 1,
       "quickSearch": 1
