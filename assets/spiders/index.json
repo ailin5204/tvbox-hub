@@ -52,7 +52,7 @@
       "feed_id": null,
       "size": 1466660,
       "updated_at": "2026-12-20T16:33:52+00:00",
-      "checked_at": "2026-12-27T22:01:23+00:00"
+      "checked_at": "2026-12-28T02:03:37+00:00"
     },
     "48c01f41f2295c2fae7ce86df4d5bd68": {
       "file": "48c01f41f2295c2fae7ce86df4d5bd68.jpg",
@@ -70,7 +70,7 @@
       "feed_id": null,
       "size": 632453,
       "updated_at": "2026-12-22T03:09:39+00:00",
-      "checked_at": "2026-12-27T22:01:16+00:00"
+      "checked_at": "2026-12-28T02:03:25+00:00"
     },
     "9f06d14f985ad1cd1c8853aa29e283cd": {
       "file": "9f06d14f985ad1cd1c8853aa29e283cd.jpg",
@@ -106,7 +106,7 @@
       "feed_id": null,
       "size": 1117932,
       "updated_at": "2026-12-23T22:43:09+00:00",
-      "checked_at": "2026-12-27T22:01:16+00:00"
+      "checked_at": "2026-12-28T02:03:25+00:00"
     },
     "94bba166d29354153151b3eabc16e3ea": {
       "file": "94bba166d29354153151b3eabc16e3ea.jpg",
@@ -150,9 +150,18 @@
       "source_url": "http://150.158.52.248/tgyg/spider.jar",
       "feed_id": null,
       "size": 2011412,
-      "updated_at": "2026-12-27T22:01:21+00:00",
-      "checked_at": "2026-12-27T22:01:21+00:00"
+      "updated_at": "2026-12-28T02:03:37+00:00",
+      "checked_at": "2026-12-28T02:03:37+00:00"
+    },
+    "190c5df743ed82ee27f5ed420a07baf9": {
+      "file": "190c5df743ed82ee27f5ed420a07baf9.jpg",
+      "md5": "190c5df743ed82ee27f5ed420a07baf9",
+      "source_url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/jar/easy12.27-3.png",
+      "feed_id": null,
+      "size": 1821420,
+      "updated_at": "2026-12-28T02:03:37+00:00",
+      "checked_at": "2026-12-28T02:03:37+00:00"
     }
   },
-  "updated_at": "2026-12-27T22:01:23+00:00"
+  "updated_at": "2026-12-28T02:03:37+00:00"
 }
