@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:55:16+00:00",
+  "generated_at": "2026-12-29T12:09:45+00:00",
   "feeds": [
     {
       "id": "wangerxiao",
@@ -7,10 +7,10 @@
       "url": "https://9280.kstore.space/wex.json",
       "priority": 110,
       "role": "primary",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 751,
+      "elapsed_ms": 402,
       "error": null,
       "cache_fallback": false,
       "sha256": "75f6dffa3893093da88134f148e7b4fc1684a70917bed4fa498ba2cc995cae29",
@@ -225,10 +225,10 @@
       "url": "https://9280.kstore.vip/wex.json",
       "priority": 96,
       "role": "primary",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:45+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 622,
+      "elapsed_ms": 513,
       "error": null,
       "cache_fallback": false,
       "sha256": "75f6dffa3893093da88134f148e7b4fc1684a70917bed4fa498ba2cc995cae29",
@@ -443,10 +443,10 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json",
       "priority": 88,
       "role": "primary",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 58,
+      "elapsed_ms": 143,
       "error": null,
       "cache_fallback": false,
       "sha256": "9a48be7377a6f24582574ab020ad72780f9942687ed3a3137bca051f69f8efed",
@@ -661,10 +661,10 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/laoliubei.json",
       "priority": 70,
       "role": "fallback",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 82,
+      "elapsed_ms": 172,
       "error": null,
       "cache_fallback": false,
       "sha256": "7b26d7925c1cd9f0c3778e9353f49692c6fede7311ae60b455104a3a11f6ba99",
@@ -1489,10 +1489,10 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaoma.json",
       "priority": 64,
       "role": "fallback",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 138,
+      "elapsed_ms": 146,
       "error": null,
       "cache_fallback": false,
       "sha256": "23588087368f92fdddb39701f906e5555a7279d17c056e8a9e6c54b0ebc3357c",
@@ -2387,10 +2387,10 @@
       "url": "https://raw.githubusercontent.com/xycvip/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
       "priority": 62,
       "role": "fallback",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 313,
+      "elapsed_ms": 236,
       "error": null,
       "cache_fallback": false,
       "sha256": "3e53d065afe38ddb93de8372c2ced55b1cbbdcb8dbd1d7af007b3c3ad0ab2789",
@@ -3913,10 +3913,10 @@
       "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
       "priority": 61,
       "role": "fallback",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 185,
+      "elapsed_ms": 158,
       "error": null,
       "cache_fallback": false,
       "sha256": "53bc42d9504dfc0e2b42a147dac2578dbeb49b3ef8163199bba4c5eea7568a7a",
@@ -6083,10 +6083,10 @@
       "url": "https://tvbox.souljian.cn/output/all.json",
       "priority": 60,
       "role": "fallback",
-      "fetched_at": "2026-12-29T03:55:16+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 1162,
+      "elapsed_ms": 274,
       "error": null,
       "cache_fallback": false,
       "sha256": "2b3f0bd5714459e46aa5a55a4a05441957505638f3ad4d87cd175e265f350c22",
@@ -10145,10 +10145,10 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
       "priority": 58,
       "role": "fallback",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 49,
+      "elapsed_ms": 123,
       "error": null,
       "cache_fallback": false,
       "sha256": "245d97c7293c2a62f33585a46c98c007880611e419b4d32cd5896f0240db2af6",
@@ -10442,10 +10442,10 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json",
       "priority": 54,
       "role": "fallback",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 89,
+      "elapsed_ms": 114,
       "error": null,
       "cache_fallback": false,
       "sha256": "a392902af8fe7800ff48e3edaf00e600a8ef5834aa32d69693efbb1c16b16445",
@@ -10633,10 +10633,10 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
       "priority": 50,
       "role": "fallback",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 57,
+      "elapsed_ms": 89,
       "error": null,
       "cache_fallback": false,
       "sha256": "0e4d7f8eb799a509b2c6f955be5756f7fd641dc1d80f2498959ddd4f1d65dfe5",
@@ -11513,10 +11513,10 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
       "priority": 46,
       "role": "fallback",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:44+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 52,
+      "elapsed_ms": 96,
       "error": null,
       "cache_fallback": false,
       "sha256": "f6710da9864e5401b5176b3ecfe5814a32c39f0e510f027befeb5a4e8b238641",
@@ -11863,18 +11863,18 @@
       "url": "https://cdn.jsdelivr.net/gh/niubihu1/tvbox@main/1.json",
       "priority": 44,
       "role": "fallback",
-      "fetched_at": "2026-12-29T03:55:15+00:00",
+      "fetched_at": "2026-12-29T12:09:45+00:00",
       "ok": true,
       "http_status": 200,
-      "elapsed_ms": 105,
+      "elapsed_ms": 446,
       "error": null,
       "cache_fallback": false,
-      "sha256": "e1db7866b1dcb01ba64c65ef1f5a4e8b5d25b07c512d471f0d0c8e0e1ecdad44",
+      "sha256": "594259555c682e092c731fabfd6a32d7e20a8e1a91cf7ea802971c9d33838a41",
       "sites_count": 197,
-      "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/jar/easy12.27-3.png;md5;190c5df743ed82ee27f5ed420a07baf9",
-      "spider_url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/jar/easy12.27-3.png",
-      "spider_md5": "190c5df743ed82ee27f5ed420a07baf9",
-      "spider_key": "190c5df743ed82ee27f5ed420a07baf9",
+      "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/jar/easy12.28.png;md5;590b2444b4054d9341847dcc5647b8fd",
+      "spider_url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/jar/easy12.28.png",
+      "spider_md5": "590b2444b4054d9341847dcc5647b8fd",
+      "spider_key": "590b2444b4054d9341847dcc5647b8fd",
       "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
       "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/logo.png",
       "parses": [
@@ -11884,9 +11884,9 @@
           "url": "Web"
         },
         {
-          "name": "okjx",
+          "name": "虾米",
           "type": 0,
-          "url": "https://okjx.cc/?url=",
+          "url": "https://jx.xmflv.com/?url=",
           "ext": {
             "header": {
               "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -11904,29 +11904,9 @@
           }
         },
         {
-          "name": "冰豆",
+          "name": "红茶",
           "type": 0,
-          "url": "https://bd.jx.cn/?url=",
-          "ext": {
-            "header": {
-              "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        },
-        {
-          "name": "8090",
-          "type": 0,
-          "url": "https://www.8090g.cn/?url=",
-          "ext": {
-            "header": {
-              "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-            }
-          }
-        },
-        {
-          "name": "虾米",
-          "type": 0,
-          "url": "https://jx.xmflv.com/?url=",
+          "url": "https://jx.4kdv.com/?url=",
           "ext": {
             "header": {
               "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -11964,9 +11944,9 @@
           }
         },
         {
-          "name": "盘古",
+          "name": "冰豆",
           "type": 0,
-          "url": "https://www.playm3u8.cn/jiexi.php?url=",
+          "url": "https://bd.jx.cn/?url=",
           "ext": {
             "header": {
               "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -11974,9 +11954,19 @@
           }
         },
         {
-          "name": "淘片",
+          "name": "8090",
           "type": 0,
-          "url": "https://jx.yparse.com/index.php?url=",
+          "url": "https://www.8090g.cn/?url=",
+          "ext": {
+            "header": {
+              "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        },
+        {
+          "name": "盘古",
+          "type": 0,
+          "url": "https://www.playm3u8.cn/jiexi.php?url=",
           "ext": {
             "header": {
               "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -11994,6 +11984,16 @@
           }
         },
         {
+          "name": "淘片",
+          "type": 0,
+          "url": "https://jx.yparse.com/index.php?url=",
+          "ext": {
+            "header": {
+              "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+            }
+          }
+        },
+        {
           "name": "ikun",
           "type": 0,
           "url": "https://jx.hls.one/?url=",
@@ -12004,9 +12004,9 @@
           }
         },
         {
-          "name": "咸鱼",
+          "name": "XY",
           "type": 0,
-          "url": "https://jx.xymp4.cc/?url=",
+          "url": "https://jx.xyflv.cc/?url=",
           "ext": {
             "header": {
               "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -12014,9 +12014,9 @@
           }
         },
         {
-          "name": "XY",
+          "name": "七七",
           "type": 0,
-          "url": "https://jx.xyflv.cc/?url=",
+          "url": "https://jx.77flv.cc/?url=",
           "ext": {
             "header": {
               "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -12064,16 +12064,16 @@
           "ua": "okhttp/3.15"
         },
         {
-          "name": "🐟斗鱼 ┃ 一起看公网",
+          "name": "🍚饭太硬 ┃ 精选频道",
           "type": 0,
-          "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+          "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
           "playerType": 1,
           "ua": "okhttp/3.15"
         },
         {
-          "name": "🍚饭太硬 ┃ 精选频道",
+          "name": "🐟斗鱼 ┃ 一起看公网",
           "type": 0,
-          "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
+          "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
           "playerType": 1,
           "ua": "okhttp/3.15"
         },
