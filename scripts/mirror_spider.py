@@ -123,6 +123,23 @@ def main() -> int:
     index["updated_at"] = now_iso()
     save_json(index_path, index)
     print(f"[mirror] total={len(index['spiders'])} added={added}")
+    # 星幕影院预置片库：超过 6 小时才刷新，失败不影响主流水线
+    try:
+        import json as _json
+        import subprocess
+        import sys
+        import time as _time
+        from pathlib import Path as _Path
+
+        _cat = _Path(__file__).resolve().parent.parent / "dist" / "watch-catalog-0.json"
+        _age = _time.time() - _json.loads(_cat.read_text(encoding="utf-8"))["generated_at"]
+        if _age > 6 * 3600:
+            subprocess.run(
+                [sys.executable, str(_Path(__file__).parent / "watch_catalog.py")],
+                timeout=900, check=False,
+            )
+    except Exception as e:
+        print(f"[watch-catalog] skip: {e}")
     return 0
 
 
