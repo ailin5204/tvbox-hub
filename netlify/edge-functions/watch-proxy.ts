@@ -91,5 +91,3 @@ export default async (req: Request): Promise<Response> => {
     clearTimeout(timer);
   }
 };
-
-export const config = { path: "/watch-api" };
