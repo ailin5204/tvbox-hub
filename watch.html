@@ -8,7 +8,7 @@
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f7f7f8;color:#1a1a1a;padding-bottom:64px}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f7f7f8;color:#1a1a1a;padding-bottom:126px}
 a{color:inherit;text-decoration:none}
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #eee}
 .top{display:flex;align-items:center;gap:10px;padding:10px 14px 6px}
@@ -34,17 +34,16 @@ section{margin:14px 0}
 .sec-h{display:flex;align-items:center;justify-content:space-between;padding:0 12px;margin-bottom:8px}
 .sec-h h2{font-size:16px;font-weight:800}
 .sec-h a{font-size:13px;color:#999}
-.row{display:flex;gap:8px;overflow-x:auto;padding:0 12px 4px;scrollbar-width:none}
+.row{display:flex;gap:7px;overflow-x:auto;padding:0 10px 4px;scrollbar-width:none}
 .row::-webkit-scrollbar{display:none}
-.card{flex:0 0 82px;cursor:pointer}
-.card .poster{position:relative;border-radius:8px;overflow:hidden;background:#e8e8ea;aspect-ratio:3/4.2}
+.card{flex:0 0 76px;cursor:pointer}
+.card .poster{position:relative;border-radius:7px;overflow:hidden;background:#e8e8ea;aspect-ratio:3/3.9}
 .card img{width:100%;height:100%;object-fit:cover;display:block}
-.badge{position:absolute;left:0;top:0;background:rgba(0,181,120,.92);color:#fff;font-size:10px;padding:1px 5px;border-radius:0 0 6px 0}
 .score{position:absolute;right:4px;bottom:4px;color:#ffb400;font-size:11.5px;font-weight:800;text-shadow:0 1px 3px rgba(0,0,0,.7)}
 .remarks{position:absolute;left:4px;bottom:4px;color:#fff;font-size:10px;text-shadow:0 1px 3px rgba(0,0,0,.8);max-width:70%;white-space:nowrap;overflow:hidden}
-.card .name{font-size:12.5px;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.card .sub{font-size:11px;color:#999;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;padding:0 12px}
+.card .name{font-size:12px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .sub{font-size:10.5px;color:#999;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 7px;padding:0 10px}
 @media(min-width:640px){.grid{grid-template-columns:repeat(6,1fr)}.card{flex-basis:96px}}
 .grid .card{flex:none}
 .rank{padding:0 12px}
@@ -56,14 +55,14 @@ section{margin:14px 0}
 .rank .info b{font-size:14px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rank .info p{font-size:12px;color:#999;margin-top:4px}
 .rank .hot{color:#ff5a3c;font-size:12px;font-weight:700}
-.filters{display:flex;gap:8px;overflow-x:auto;padding:10px 14px 2px;scrollbar-width:none}
+.filters{display:flex;gap:7px;overflow-x:auto;padding:8px 10px 1px;scrollbar-width:none}
 .filters::-webkit-scrollbar{display:none}
-.filters button{border:1px solid #e5e5e5;background:#fff;border-radius:999px;padding:6px 14px;font-size:13px;white-space:nowrap;cursor:pointer}
+.filters button{border:1px solid #e5e5e5;background:#fff;border-radius:999px;padding:5px 12px;font-size:12.5px;white-space:nowrap;cursor:pointer}
 .filters button.on{background:#e6f7f1;color:#00b578;border-color:#00b578;font-weight:700}
 .more{display:block;margin:18px auto;background:#fff;border:1px solid #e5e5e5;border-radius:999px;padding:10px 34px;font-size:14px;cursor:pointer}
 .loading,.empty{text-align:center;color:#999;padding:46px 20px;font-size:14px;line-height:1.7}
-nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #eee;display:flex;z-index:50;padding-bottom:env(safe-area-inset-bottom)}
-nav button{flex:1;border:0;background:none;padding:8px 0 6px;font-size:12px;color:#666;cursor:pointer}
+nav{position:fixed;left:10px;right:10px;bottom:calc(54px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border:1px solid #eee;border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.10);display:flex;z-index:50}
+nav button{flex:1;border:0;background:none;padding:7px 0 5px;font-size:12px;color:#666;cursor:pointer}
 nav button .ic{display:block;font-size:20px;line-height:1.2}
 nav button.on{color:#00b578;font-weight:700}
 /* 搜索页 */
@@ -122,7 +121,23 @@ function chanOf(it){var t=it.t||"";
   if(/片|电影/.test(t)&&!/电视剧/.test(t))return"电影";
   if(/剧|连续/.test(t))return"电视剧";
   return"其他"}
-function uniqTitles(list){var seen={},out=[];list.forEach(function(it){var k=it.n+"|"+it.y;if(!seen[k]){seen[k]=1;out.push(it)}});return out}
+function baseName(n){return String(n||"").replace(/[\s·・-]*(国语版|粤语版|普通话版|中文版|原声版|国语|粤语|普通话)$/,"").trim()}
+function yearNum(it){var y=parseInt(String(it.y||"").slice(0,4),10)||0;return y}
+function cleanYear(it){var y=yearNum(it);return (y>=1900&&y<=new Date().getFullYear()+1)?String(y):""}
+function cleanArea(it){var a=String(it.a||"").split(/[,/、]/)[0].trim();
+  if(a==="大陆"||a==="内地")a="中国大陆"; if(a==="香港")a="中国香港"; if(a==="台湾")a="中国台湾";
+  if(a==="其它"||a==="其他")a=""; return a}
+var TYPE_OK=/^(动作|喜剧|爱情|悬疑|科幻|剧情|战争|恐怖|犯罪|古装|家庭|动画|武侠|奇幻|冒险|历史|传记|音乐|歌舞|西部|惊悚|灾难|国产|欧美|日韩|港台|现代都市|都市|农村|军旅|谍战|警匪|青春|偶像|综艺|真人秀|脱口秀|纪录|国产动漫|日本动漫|欧美动漫|日韩动漫|中国动漫)$/;
+function cleanType(it){var t=String(it.t||"").trim();
+  t=t.replace(/^(电影|电视剧|动漫|综艺)\//,"");
+  if(/短剧|漫剧|电影解说|预告|短片|资讯|里番|篮球|足球|女频|爽文/.test(t))return"";
+  t=t.replace(/片$/,""); if(t==="记录")t="纪录"; if(t==="动漫电影")t="动画";
+  if(t==="大陆综艺"||t==="港台综艺"||t==="日韩综艺")t="综艺";
+  if(t==="国产剧")t="国产"; if(t==="欧美剧")t="欧美"; if(t==="日韩剧")t="日韩"; if(t==="现代都市")t="都市";
+  return TYPE_OK.test(t)?t:""}
+function uniqTitles(list){var seen={},out=[];list.forEach(function(it){var k=baseName(it.n)+"|"+cleanYear(it);
+  if(!(k in seen)){seen[k]=out.length;out.push(it)}
+  else{var old=out[seen[k]];if((playable(it)&&!playable(old))||(!old.p&&it.p))out[seen[k]]=it}});return out}
 function byScore(a,b){return b.s-a.s}
 var THISYEAR=new Date().getFullYear();
 function yearOf(it){var y=parseInt(it.y,10)||0;return Math.min(y,THISYEAR)}
@@ -134,7 +149,7 @@ function byFresh(a,b){return yearOf(b)-yearOf(a)
   ||(playable(b)?1:0)-(playable(a)?1:0)
   ||b.s-a.s}
 function fresh(list){return list.slice().sort(byFresh)}
-function noShort(it){return !/短剧|AI漫剧|漫剧/.test(it.t||"")}
+function noShort(it){return !/短剧|AI漫剧|漫剧|电影解说|预告|资讯|里番|篮球|足球/.test(it.t||"")}
 /* 首页混排：各频道最新大陆片轮着上，避免每日更新的综艺霸屏 */
 function mixFresh(pool){
   var chans=["电视剧","电影","综艺","动漫","纪录片","其他"];
@@ -145,19 +160,18 @@ function mixFresh(pool){
       if(ptr[li]<l.length){seen[l[ptr[li]].n+"|"+l[ptr[li]].y]=1;out.push(l[ptr[li]++]);added=true}})}
   return out}
 function card(it){return '<div class="card" onclick="openDetail('+LIST.indexOf(it)+')"><div class="poster">'
-  +(playable(it)?'<span class="badge">能播</span>':"")
   +'<img loading="lazy" src="'+esc(it.p)+'" onerror="this.style.opacity=0">'
   +(it.r?'<span class="remarks">'+esc(it.r)+'</span>':"")
   +(it.s>0?'<span class="score">'+it.s.toFixed(1)+'</span>':"")
-  +'</div><div class="name">'+esc(it.n)+'</div><div class="sub">'+esc([it.y,it.a,it.t].filter(Boolean).join(" · "))+'</div></div>'}
+  +'</div><div class="name">'+esc(baseName(it.n))+'</div><div class="sub">'+esc([cleanYear(it),cleanType(it)].filter(Boolean).join(" · "))+'</div></div>'}
 function rowSec(title,items,moreChan){if(!items.length)return"";
   return '<section><div class="sec-h"><h2>'+title+'</h2>'+(moreChan?'<a onclick="goChannel(\''+moreChan+'\')">更多 ›</a>':"")+'</div><div class="row">'
   +uniqTitles(items).slice(0,18).map(card).join("")+'</div></section>'}
 function rankSec(title,items){items=uniqTitles(items).slice(0,10);if(!items.length)return"";
   return '<section><div class="sec-h"><h2>'+title+'</h2></div><div class="rank">'
   +items.map(function(it,i){return '<div class="item" onclick="openDetail('+LIST.indexOf(it)+')"><div class="no">'+(i+1)+'</div>'
-    +'<img loading="lazy" src="'+esc(it.p)+'" onerror="this.style.opacity=0"><div class="info"><b>'+esc(it.n)+'</b><p>'
-    +esc([it.y,it.a,it.t,it.r].filter(Boolean).join(" · "))+'</p></div><div class="hot">'
+    +'<img loading="lazy" src="'+esc(it.p)+'" onerror="this.style.opacity=0"><div class="info"><b>'+esc(baseName(it.n))+'</b><p>'
+    +esc([cleanYear(it),cleanArea(it),cleanType(it)].filter(Boolean).join(" · "))+'</p></div><div class="hot">'
     +(it.s>0?it.s.toFixed(1)+"分":"热播")+'</div></div>'}).join("")+'</div></section>'}
 function header(){return '<header><div class="top"><div class="logo">星幕<span>影院</span></div>'
   +'<div class="searchbox" onclick="goTab(\'search\')">⌕ 搜片名、演员</div></div>'
@@ -166,7 +180,7 @@ function heroHtml(items){items=uniqTitles(items.filter(function(it){return it.p}
   var it=items[state.hero%items.length];
   return '<div class="hero" onclick="openDetail('+LIST.indexOf(it)+')"><img src="'+esc(it.p)+'">'
   +'<div class="dots">'+items.map(function(_,i){return '<i class="'+(i===state.hero%items.length?"on":"")+'"></i>'}).join("")+'</div>'
-  +'<div class="cap"><b>'+esc(it.n)+'</b><p>'+esc([it.y,it.a,it.t,it.r].filter(Boolean).join(" · "))+(it.s>0?" · "+it.s.toFixed(1)+"分":"")+'</p></div>'
+  +'<div class="cap"><b>'+esc(baseName(it.n))+'</b><p>'+esc([cleanYear(it),cleanArea(it),cleanType(it)].filter(Boolean).join(" · "))+(it.s>0?" · "+it.s.toFixed(1)+"分":"")+'</p></div>'
   +'<button class="play">▶ 立即观看</button></div>'}
 function homeHtml(){
   var pool=LIST.filter(noShort);
@@ -190,17 +204,26 @@ function homeHtml(){
     +'<div class="loading">片库共 '+uniqTitles(LIST).length+' 部 · 每天自动更新</div></div>'}
 function channelHtml(){
   var ch=state.channel;
-  var items=fresh(ch==="精选"?LIST:LIST.filter(function(it){return chanOf(it)===ch}));
+  var items=fresh((ch==="精选"?LIST:LIST.filter(function(it){return chanOf(it)===ch})).filter(noShort));
   var types={},years={},areas={};
-  items.forEach(function(it){if(it.t)types[it.t]=1;if(it.y)years[it.y]=1;if(it.a)areas[it.a]=1});
-  function fbar(key,vals){vals=Object.keys(vals).sort().reverse().slice(0,14);if(vals.length<2)return"";
+  items.forEach(function(it){var t=cleanType(it),y=cleanYear(it),a=cleanArea(it);
+    if(t)types[t]=(types[t]||0)+1; if(y)years[y]=(years[y]||0)+1; if(a)areas[a]=(areas[a]||0)+1});
+  var TYPE_ORDER=["动作","喜剧","爱情","悬疑","科幻","剧情","战争","恐怖","犯罪","古装","国产","都市","欧美","日韩","综艺","国产动漫","日本动漫","动画","纪录"];
+  var AREA_ORDER=["中国大陆","中国香港","中国台湾","美国","韩国","日本","英国","泰国","印度","法国","德国","加拿大","澳大利亚","俄罗斯","西班牙","意大利"];
+  function ordered(map,order,limit){return Object.keys(map).sort(function(a,b){
+    var ia=order.indexOf(a),ib=order.indexOf(b);
+    if(ia>=0||ib>=0)return (ia<0?99:ia)-(ib<0?99:ib);
+    return map[b]-map[a]}).slice(0,limit)}
+  function fbar(key,vals){if(vals.length<2)return"";
     return '<div class="filters"><button class="'+(!state.filter[key]?"on":"")+'" onclick="setFilter(\''+key+'\',\'\')">全部</button>'
     +vals.map(function(v){return '<button class="'+(state.filter[key]===v?"on":"")+'" onclick="setFilter(\''+key+'\',\''+esc(v)+'\')">'+esc(v)+'</button>'}).join("")+'</div>'}
   var f=state.filter;
-  var filtered=items.filter(function(it){return(!f.t||it.t===f.t)&&(!f.y||it.y===f.y)&&(!f.a||it.a===f.a)});
+  var filtered=items.filter(function(it){return(!f.t||cleanType(it)===f.t)&&(!f.y||cleanYear(it)===f.y)&&(!f.a||cleanArea(it)===f.a)});
   filtered=uniqTitles(filtered);
   return header()+'<div class="wrap">'+(ch==="精选"?heroHtml(mixFresh(LIST.filter(noShort))):"")
-    +fbar("t",types)+fbar("y",years)+fbar("a",areas)
+    +fbar("t",ordered(types,TYPE_ORDER,14))
+    +fbar("y",Object.keys(years).sort().reverse().slice(0,12))
+    +fbar("a",ordered(areas,AREA_ORDER,12))
     +'<section><div class="sec-h"><h2>'+ch+'</h2><a>共 '+filtered.length+' 部</a></div>'
     +(filtered.length?'<div class="grid">'+filtered.slice(0,state.shown).map(card).join("")+'</div>'
       +(filtered.length>state.shown?'<button class="more" onclick="state.shown+=60;render()">加载更多</button>':"")
@@ -313,14 +336,14 @@ function openDetail(i){view={name:"detail",idx:i};window.scrollTo(0,0);render();
 function renderDetail(){
   var it=LIST[view.idx],d=it._detail,eps=episodes(d);
   var favs=JSON.parse(localStorage.getItem("xm_fav")||"[]"),isFav=favs.indexOf(it.n)>=0;
-  var same=LIST.filter(function(x){return x.n===it.n&&x!==it});
+  var same=LIST.filter(function(x){return baseName(x.n)===baseName(it.n)&&x!==it});
   var rel=uniqTitles(fresh(LIST.filter(function(x){return x!==it&&chanOf(x)===chanOf(it)}))).slice(0,12);
   document.getElementById("app").innerHTML='<div class="wrap"><div class="detail-hero">'
     +'<button class="back" onclick="view={name:\'main\'};render()">‹ 返回</button>'
     +'<img class="bg" src="'+esc(it.p)+'"></div>'
     +'<div class="dhead"><img src="'+esc(it.p)+'" onerror="this.style.opacity=0"><div class="meta"><h1>'+esc(it.n)+'</h1>'
-    +'<p>'+esc([it.y,it.a,it.t].filter(Boolean).join(" · "))+(it.s>0?" · "+it.s.toFixed(1)+"分":"")+(it.r?" · "+esc(it.r):"")+'</p>'
-    +'<p>'+(playable(it)?"✓ 能播":"")+(same.length?" · 另有 "+same.length+" 条线路":"")+'</p></div></div>'
+    +'<p>'+esc([cleanYear(it),cleanArea(it),cleanType(it)].filter(Boolean).join(" · "))+(it.s>0?" · "+it.s.toFixed(1)+"分":"")+(it.r?" · "+esc(it.r):"")+'</p>'
+    +(same.length?'<p>另有 '+same.length+' 条线路，播不了会自动换</p>':"")+'</div></div>'
     +(eps.length?'<button class="bigplay" onclick="playEp('+view.idx+',0)">▶ 立即播放</button>'
       :'<div class="loading">正在加载播放线路…</div>')
     +'<button class="fav" onclick="toggleFav(\''+esc(it.n)+'\')">'+(isFav?"♥ 已收藏":"♡ 收藏")+'</button>'
@@ -329,7 +352,7 @@ function renderDetail(){
     +(eps.length>1?'<section><div class="sec-h"><h2>选集</h2><a>共 '+eps.length+' 集</a></div><div class="eps">'
       +eps.map(function(e,i){return '<button onclick="playEp('+view.idx+','+i+')">'+esc(e.name)+'</button>'}).join("")+'</div></section>':"")
     +(same.length?'<section><div class="sec-h"><h2>其他线路</h2></div><div class="pbar">'
-      +same.map(function(x){return '<button onclick="openDetail('+LIST.indexOf(x)+')">'+esc(SITES[x.site].name)+(playable(x)?" · 能播":"")+'</button>'}).join("")+'</div></section>':"")
+      +same.map(function(x){return '<button onclick="openDetail('+LIST.indexOf(x)+')">'+esc(SITES[x.site].name)+'</button>'}).join("")+'</div></section>':"")
     +rowSec("相关推荐",rel)+'</div>';
 }
 function toggleFav(n){var f=JSON.parse(localStorage.getItem("xm_fav")||"[]");
@@ -377,7 +400,7 @@ function startPlay(url){
 function switchSite(auto){
   var it=LIST[view.idx];
   view.tried[view.idx]=1;
-  var cands=LIST.filter(function(x,i){return x.n===it.n&&!view.tried[i]});
+  var cands=LIST.filter(function(x,i){return baseName(x.n)===baseName(it.n)&&!view.tried[i]});
   cands.sort(function(a,b){return (playable(b)?1:0)-(playable(a)?1:0)});
   var tip=document.getElementById("ptip");
   if(!cands.length){if(tip)tip.textContent="这部片暂时都播不了，换一部试试。";return}
