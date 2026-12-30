@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>星幕影院</title>
+<title>马林林影院</title>
 <meta name="theme-color" content="#ffffff">
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
 <style>
@@ -101,7 +101,7 @@ video{width:100%;height:auto;background:#000;display:block}
 </style>
 </head>
 <body>
-<div id="app"><div class="loading">正在打开星幕影院…</div></div>
+<div id="app"><div class="loading">正在打开马林林影院…</div></div>
 <nav id="nav">
   <button data-tab="home" class="on"><span class="ic">⌂</span>首页</button>
   <button data-tab="channel"><span class="ic">▦</span>分类</button>
@@ -173,7 +173,7 @@ function rankSec(title,items){items=uniqTitles(items).slice(0,10);if(!items.leng
     +'<img loading="lazy" src="'+esc(it.p)+'" onerror="this.style.opacity=0"><div class="info"><b>'+esc(baseName(it.n))+'</b><p>'
     +esc([cleanYear(it),cleanArea(it),cleanType(it)].filter(Boolean).join(" · "))+'</p></div><div class="hot">'
     +(it.s>0?it.s.toFixed(1)+"分":"热播")+'</div></div>'}).join("")+'</div></section>'}
-function header(){return '<header><div class="top"><div class="logo">星幕<span>影院</span></div>'
+function header(){return '<header><div class="top"><div class="logo">马林林<span>影院</span></div>'
   +'<div class="searchbox" onclick="goTab(\'search\')">⌕ 搜片名、演员</div></div>'
   +'<div class="channels">'+CHANNELS.map(function(c){return '<button class="'+(state.channel===c?"on":"")+'" onclick="goChannel(\''+c+'\')">'+c+'</button>'}).join("")+'</div></header>'}
 function heroHtml(items){items=uniqTitles(items.filter(function(it){return it.p})).slice(0,5);if(!items.length)return"";
