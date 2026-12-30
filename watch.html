@@ -21,38 +21,39 @@ header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid 
 .channels button.on{color:#00b578;font-weight:700}
 .channels button.on:after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:22px;height:3px;border-radius:2px;background:#00b578}
 .wrap{max-width:760px;margin:0 auto}
-.hero{margin:12px;border-radius:12px;overflow:hidden;position:relative;background:#ddd;aspect-ratio:16/8}
+.hero{margin:10px 12px 4px;border-radius:10px;overflow:hidden;position:relative;background:#ddd;aspect-ratio:16/6.2}
 .hero img{width:100%;height:100%;object-fit:cover;display:block}
 .hero .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff}
-.hero .cap b{font-size:19px}
+.hero .cap b{font-size:16px}
 .hero .cap p{font-size:13px;opacity:.9;margin-top:3px}
 .hero .play{position:absolute;right:14px;bottom:14px;background:#00b578;color:#fff;border:0;border-radius:999px;padding:8px 18px;font-size:14px;font-weight:700}
 .dots{position:absolute;right:14px;top:12px;display:flex;gap:5px}
 .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55)}
 .dots i.on{background:#fff;width:16px;border-radius:3px}
-section{margin:18px 0}
-.sec-h{display:flex;align-items:center;justify-content:space-between;padding:0 14px;margin-bottom:10px}
-.sec-h h2{font-size:18px;font-weight:800}
+section{margin:14px 0}
+.sec-h{display:flex;align-items:center;justify-content:space-between;padding:0 12px;margin-bottom:8px}
+.sec-h h2{font-size:16px;font-weight:800}
 .sec-h a{font-size:13px;color:#999}
-.row{display:flex;gap:10px;overflow-x:auto;padding:0 14px 4px;scrollbar-width:none}
+.row{display:flex;gap:8px;overflow-x:auto;padding:0 12px 4px;scrollbar-width:none}
 .row::-webkit-scrollbar{display:none}
-.card{flex:0 0 104px;cursor:pointer}
+.card{flex:0 0 82px;cursor:pointer}
 .card .poster{position:relative;border-radius:8px;overflow:hidden;background:#e8e8ea;aspect-ratio:3/4.2}
 .card img{width:100%;height:100%;object-fit:cover;display:block}
-.badge{position:absolute;left:0;top:0;background:rgba(0,181,120,.92);color:#fff;font-size:11px;padding:2px 6px;border-radius:0 0 6px 0}
-.score{position:absolute;right:5px;bottom:5px;color:#ffb400;font-size:13px;font-weight:800;text-shadow:0 1px 3px rgba(0,0,0,.7)}
-.remarks{position:absolute;left:5px;bottom:5px;color:#fff;font-size:11px;text-shadow:0 1px 3px rgba(0,0,0,.8);max-width:70%;white-space:nowrap;overflow:hidden}
-.card .name{font-size:14px;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.card .sub{font-size:12px;color:#999;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 10px;padding:0 14px}
+.badge{position:absolute;left:0;top:0;background:rgba(0,181,120,.92);color:#fff;font-size:10px;padding:1px 5px;border-radius:0 0 6px 0}
+.score{position:absolute;right:4px;bottom:4px;color:#ffb400;font-size:11.5px;font-weight:800;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.remarks{position:absolute;left:4px;bottom:4px;color:#fff;font-size:10px;text-shadow:0 1px 3px rgba(0,0,0,.8);max-width:70%;white-space:nowrap;overflow:hidden}
+.card .name{font-size:12.5px;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .sub{font-size:11px;color:#999;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;padding:0 12px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(6,1fr)}.card{flex-basis:96px}}
 .grid .card{flex:none}
-.rank{padding:0 14px}
-.rank .item{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid #f0f0f0;cursor:pointer;align-items:center}
-.rank .no{font-size:20px;font-weight:800;color:#ccc;width:26px;text-align:center;font-style:italic}
+.rank{padding:0 12px}
+.rank .item{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid #f0f0f0;cursor:pointer;align-items:center}
+.rank .no{font-size:17px;font-weight:800;color:#ccc;width:26px;text-align:center;font-style:italic}
 .rank .item:nth-child(1) .no{color:#ff5a3c}.rank .item:nth-child(2) .no{color:#ff8a00}.rank .item:nth-child(3) .no{color:#ffb400}
-.rank img{width:52px;height:70px;object-fit:cover;border-radius:6px;background:#e8e8ea}
+.rank img{width:44px;height:59px;object-fit:cover;border-radius:6px;background:#e8e8ea}
 .rank .info{flex:1;min-width:0}
-.rank .info b{font-size:15px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank .info b{font-size:14px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rank .info p{font-size:12px;color:#999;margin-top:4px}
 .rank .hot{color:#ff5a3c;font-size:12px;font-weight:700}
 .filters{display:flex;gap:8px;overflow-x:auto;padding:10px 14px 2px;scrollbar-width:none}
@@ -116,12 +117,33 @@ var HOTWORDS=["庆余年第二季","繁花","狂飙","哪吒","流浪地球","�
 function esc(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function playable(it){return SITES[it.site]&&SITES[it.site].playable}
 function chanOf(it){var t=it.t||"";
+  if(/纪录|记录/.test(t))return"纪录片";
   if(/综艺/.test(t))return"综艺"; if(/动漫|动画/.test(t))return"动漫";
-  if(/纪录/.test(t))return"纪录片";
+  if(/片|电影/.test(t)&&!/电视剧/.test(t))return"电影";
   if(/剧|连续/.test(t))return"电视剧";
-  if(/片|电影/.test(t))return"电影"; return"其他"}
+  return"其他"}
 function uniqTitles(list){var seen={},out=[];list.forEach(function(it){var k=it.n+"|"+it.y;if(!seen[k]){seen[k]=1;out.push(it)}});return out}
 function byScore(a,b){return b.s-a.s}
+var THISYEAR=new Date().getFullYear();
+function yearOf(it){var y=parseInt(it.y,10)||0;return Math.min(y,THISYEAR)}
+function isMainland(it){return /中国大陆|大陆|内地/.test(it.a||"")||/国产|大陆/.test(it.t||"")}
+function updOf(it){if(it.u)return it.u;var m=/20\d{6}/.exec(it.r||"");return m?parseInt(m[0],10):0}
+function byFresh(a,b){return yearOf(b)-yearOf(a)
+  ||(isMainland(b)?1:0)-(isMainland(a)?1:0)
+  ||updOf(b)-updOf(a)
+  ||(playable(b)?1:0)-(playable(a)?1:0)
+  ||b.s-a.s}
+function fresh(list){return list.slice().sort(byFresh)}
+function noShort(it){return !/短剧|AI漫剧|漫剧/.test(it.t||"")}
+/* 首页混排：各频道最新大陆片轮着上，避免每日更新的综艺霸屏 */
+function mixFresh(pool){
+  var chans=["电视剧","电影","综艺","动漫","纪录片","其他"];
+  var lists=chans.map(function(c){return uniqTitles(fresh(pool.filter(function(it){return chanOf(it)===c})))});
+  var out=[],seen={},ptr=lists.map(function(){return 0}),added=true;
+  while(added&&out.length<120){added=false;
+    lists.forEach(function(l,li){while(ptr[li]<l.length&&seen[l[ptr[li]].n+"|"+l[ptr[li]].y])ptr[li]++;
+      if(ptr[li]<l.length){seen[l[ptr[li]].n+"|"+l[ptr[li]].y]=1;out.push(l[ptr[li]++]);added=true}})}
+  return out}
 function card(it){return '<div class="card" onclick="openDetail('+LIST.indexOf(it)+')"><div class="poster">'
   +(playable(it)?'<span class="badge">能播</span>':"")
   +'<img loading="lazy" src="'+esc(it.p)+'" onerror="this.style.opacity=0">'
@@ -130,7 +152,7 @@ function card(it){return '<div class="card" onclick="openDetail('+LIST.indexOf(i
   +'</div><div class="name">'+esc(it.n)+'</div><div class="sub">'+esc([it.y,it.a,it.t].filter(Boolean).join(" · "))+'</div></div>'}
 function rowSec(title,items,moreChan){if(!items.length)return"";
   return '<section><div class="sec-h"><h2>'+title+'</h2>'+(moreChan?'<a onclick="goChannel(\''+moreChan+'\')">更多 ›</a>':"")+'</div><div class="row">'
-  +uniqTitles(items).slice(0,15).map(card).join("")+'</div></section>'}
+  +uniqTitles(items).slice(0,18).map(card).join("")+'</div></section>'}
 function rankSec(title,items){items=uniqTitles(items).slice(0,10);if(!items.length)return"";
   return '<section><div class="sec-h"><h2>'+title+'</h2></div><div class="rank">'
   +items.map(function(it,i){return '<div class="item" onclick="openDetail('+LIST.indexOf(it)+')"><div class="no">'+(i+1)+'</div>'
@@ -147,27 +169,28 @@ function heroHtml(items){items=uniqTitles(items.filter(function(it){return it.p}
   +'<div class="cap"><b>'+esc(it.n)+'</b><p>'+esc([it.y,it.a,it.t,it.r].filter(Boolean).join(" · "))+(it.s>0?" · "+it.s.toFixed(1)+"分":"")+'</p></div>'
   +'<button class="play">▶ 立即观看</button></div>'}
 function homeHtml(){
-  var hot=LIST.filter(function(it){return it.s>=7}).sort(byScore);
-  var latest=LIST.filter(function(it){return it.y>="2025"});
-  var movies=LIST.filter(function(it){return chanOf(it)==="电影"});
-  var dramas=LIST.filter(function(it){return chanOf(it)==="电视剧"});
-  var shows=LIST.filter(function(it){return chanOf(it)==="综艺"});
-  var anime=LIST.filter(function(it){return chanOf(it)==="动漫"});
-  var guess=uniqTitles(hot.slice(30)).sort(function(){return Math.random()-.5});
+  var pool=LIST.filter(noShort);
+  var hot=mixFresh(pool);
+  var latest=mixFresh(pool.filter(function(it){return yearOf(it)>=THISYEAR-1}));
+  var movies=fresh(pool.filter(function(it){return chanOf(it)==="电影"}));
+  var dramas=fresh(pool.filter(function(it){return chanOf(it)==="电视剧"}));
+  var shows=fresh(pool.filter(function(it){return chanOf(it)==="综艺"}));
+  var anime=fresh(pool.filter(function(it){return chanOf(it)==="动漫"}));
+  var guess=uniqTitles(LIST.filter(function(it){return it.s>=7.5}).sort(byScore).slice(20)).sort(function(){return Math.random()-.5});
   return header()+'<div class="wrap">'+heroHtml(hot)
     +rowSec("热门推荐",hot,"电影")
     +rowSec("最新上线",latest)
-    +rowSec("热播电视剧",dramas.filter(function(it){return it.s>=6}).sort(byScore),"电视剧")
+    +rowSec("热播电视剧",dramas,"电视剧")
     +rankSec("热播榜",hot)
-    +rowSec("热门电影",movies.filter(function(it){return it.s>=6}).sort(byScore),"电影")
+    +rowSec("热门电影",movies,"电影")
     +rowSec("综艺精选",shows,"综艺")
     +rowSec("动漫精选",anime,"动漫")
-    +rankSec("飙升榜",latest.filter(function(it){return it.s>0}).sort(byScore))
+    +rankSec("飙升榜",latest)
     +rowSec("猜你喜欢",guess)
     +'<div class="loading">片库共 '+uniqTitles(LIST).length+' 部 · 每天自动更新</div></div>'}
 function channelHtml(){
   var ch=state.channel;
-  var items=ch==="精选"?LIST.slice():LIST.filter(function(it){return chanOf(it)===ch});
+  var items=fresh(ch==="精选"?LIST:LIST.filter(function(it){return chanOf(it)===ch}));
   var types={},years={},areas={};
   items.forEach(function(it){if(it.t)types[it.t]=1;if(it.y)years[it.y]=1;if(it.a)areas[it.a]=1});
   function fbar(key,vals){vals=Object.keys(vals).sort().reverse().slice(0,14);if(vals.length<2)return"";
@@ -176,7 +199,7 @@ function channelHtml(){
   var f=state.filter;
   var filtered=items.filter(function(it){return(!f.t||it.t===f.t)&&(!f.y||it.y===f.y)&&(!f.a||it.a===f.a)});
   filtered=uniqTitles(filtered);
-  return header()+'<div class="wrap">'+(ch==="精选"?heroHtml(LIST.filter(function(it){return it.s>=7}).sort(byScore)):"")
+  return header()+'<div class="wrap">'+(ch==="精选"?heroHtml(mixFresh(LIST.filter(noShort))):"")
     +fbar("t",types)+fbar("y",years)+fbar("a",areas)
     +'<section><div class="sec-h"><h2>'+ch+'</h2><a>共 '+filtered.length+' 部</a></div>'
     +(filtered.length?'<div class="grid">'+filtered.slice(0,state.shown).map(card).join("")+'</div>'
@@ -192,11 +215,11 @@ function searchHtml(results,kw){
     h+='<h3>热门搜索</h3><div class="hotlist">'+HOTWORDS.map(function(w,i){return '<div onclick="quickSearch(\''+w+'\')"><i>'+(i+1)+'</i>'+w+'</div>'}).join("")+'</div>';
     if(hist.length)h+='<h3>搜索历史</h3><div class="tags">'+hist.map(function(w){return '<button onclick="quickSearch(\''+esc(w)+'\')">'+esc(w)+'</button>'}).join("")
       +'<button onclick="localStorage.removeItem(\'xm_hist\');render()">清空</button></div>';
-    h+=rowSec("大家都在看",LIST.filter(function(it){return it.s>=7.5}).sort(byScore));
+    h+=rowSec("大家都在看",mixFresh(LIST.filter(noShort)));
   }else{
     h+='<section><div class="sec-h"><h2>「'+esc(kw)+'」</h2><a id="scount">共 '+results.length+' 条</a></div>';
     if(results.length)h+='<div class="grid" id="sgrid">'+uniqTitles(results).slice(0,90).map(card).join("")+'</div>';
-    else h+='<div class="empty">没找到「'+esc(kw)+'」<br>看看下面这些热门的</div>'+rowSec("热门推荐",LIST.filter(function(it){return it.s>=7}).sort(byScore));
+    else h+='<div class="empty">没找到「'+esc(kw)+'」<br>看看下面这些热门的</div>'+rowSec("热门推荐",mixFresh(LIST.filter(noShort)));
     h+='</section>';
   }
   return '<div class="wrap">'+h+'</div>'}
@@ -233,7 +256,7 @@ function doSearch(w){
   var hist=JSON.parse(localStorage.getItem("xm_hist")||"[]").filter(function(x){return x!==kw});
   hist.unshift(kw);localStorage.setItem("xm_hist",JSON.stringify(hist.slice(0,12)));
   var local=LIST.filter(function(it){return it.n.indexOf(kw)>=0});
-  local.sort(function(a,b){return (playable(b)?1:0)-(playable(a)?1:0)||b.s-a.s});
+  local.sort(byFresh);
   view={name:"main",results:local};render();
   remoteSearch(kw,local);
 }
@@ -260,13 +283,13 @@ function remoteSearch(kw,local){
           if(!pu)return;
           have[v.vod_name+"|"+si]=1;
           var it={n:v.vod_name,p:v.vod_pic||"",r:v.vod_remarks||"",y:String(v.vod_year||""),
-            a:v.vod_area||"",t:v.type_name||"",s:parseFloat(v.vod_douban_score)||0,site:si,sh:-1,
+            a:v.vod_area||"",t:v.type_name||"",s:parseFloat(v.vod_douban_score)||0,site:si,sh:-1,u:parseInt(String(v.vod_time||"").replace(/\D/g,"").slice(0,8),10)||0,
             _detail:{c:(v.vod_content||"").replace(/<[^>]+>/g,"").slice(0,240),actor:v.vod_actor||"",director:v.vod_director||"",pf:pf,pu:pu}};
           LIST.push(it);extra.push(it);
         });
         if(extra.length&&state.tab==="search"&&view.name==="main"){
           var all=local.concat(extra);
-          all.sort(function(a,b){return (playable(b)?1:0)-(playable(a)?1:0)||b.s-a.s});
+          all.sort(byFresh);
           view.results=all;render();
         }
       }).catch(function(){tryCh(ch+1)});
@@ -291,7 +314,7 @@ function renderDetail(){
   var it=LIST[view.idx],d=it._detail,eps=episodes(d);
   var favs=JSON.parse(localStorage.getItem("xm_fav")||"[]"),isFav=favs.indexOf(it.n)>=0;
   var same=LIST.filter(function(x){return x.n===it.n&&x!==it});
-  var rel=uniqTitles(LIST.filter(function(x){return x!==it&&chanOf(x)===chanOf(it)&&x.s>=6.5}).sort(byScore)).slice(0,12);
+  var rel=uniqTitles(fresh(LIST.filter(function(x){return x!==it&&chanOf(x)===chanOf(it)}))).slice(0,12);
   document.getElementById("app").innerHTML='<div class="wrap"><div class="detail-hero">'
     +'<button class="back" onclick="view={name:\'main\'};render()">‹ 返回</button>'
     +'<img class="bg" src="'+esc(it.p)+'"></div>'
@@ -331,7 +354,7 @@ function renderPlay(){
     +'<div class="tip" id="ptip">正在播放：'+esc(SITES[it.site].name)+'。播不了会自动换一家，也可以点「换个站看」。</div></section>'
     +(eps.length>1?'<section><div class="sec-h"><h2>选集</h2></div><div class="eps">'
       +eps.map(function(e,i){return '<button class="'+(i===view.ep?"on":"")+'" onclick="playEp('+view.idx+','+i+')">'+esc(e.name)+'</button>'}).join("")+'</div></section>':"")
-    +rowSec("相关推荐",uniqTitles(LIST.filter(function(x){return x!==it&&chanOf(x)===chanOf(it)&&x.s>=6.5}).sort(byScore)).slice(0,12))
+    +rowSec("相关推荐",uniqTitles(fresh(LIST.filter(function(x){return x!==it&&chanOf(x)===chanOf(it)}))).slice(0,12))
     +'</div>';
   if(ep)startPlay(ep.url);
 }

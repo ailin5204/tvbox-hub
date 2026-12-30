@@ -85,8 +85,9 @@ def clean(v, si):
         score = float(v.get("vod_douban_score") or 0)
     except Exception:
         score = 0
+    upd = int(re.sub(r"\D", "", str(v.get("vod_time") or ""))[:8] or 0)
     return {
-        "n": name, "p": v.get("vod_pic") or "", "r": v.get("vod_remarks") or "",
+        "n": name, "p": v.get("vod_pic") or "", "r": v.get("vod_remarks") or "", "u": upd,
         "y": str(v.get("vod_year") or ""), "a": v.get("vod_area") or "",
         "t": v.get("type_name") or "", "s": score, "site": si,
         "c": re.sub(r"<[^>]+>", "", v.get("vod_content") or "")[:240],
@@ -145,9 +146,12 @@ def main():
     for lst in groups.values():
         lst.sort(key=lambda x: (0 if SITES[x["site"]].get("playable") else 1, -x["s"], -len(x["pu"])))
         kept.extend(lst[:2])
-    # 排序：能播优先，其次年份新、评分高
-    kept.sort(key=lambda x: (0 if SITES[x["site"]].get("playable") else 1,
-                             -(int(x["y"]) if x["y"].isdigit() else 0), -x["s"]))
+    # 排序：中国大陆最新排前面（年份新→大陆→更新时间→能播→评分），与 watch.html byFresh 一致
+    def mainland(x):
+        return any(k in x["a"] for k in ("中国大陆", "大陆", "内地")) or "国产" in x["t"] or "大陆" in x["t"]
+    kept.sort(key=lambda x: (-(int(x["y"]) if x["y"].isdigit() else 0),
+                             0 if mainland(x) else 1, -x.get("u", 0),
+                             0 if SITES[x["site"]].get("playable") else 1, -x["s"]))
     print("kept", len(kept), "unique titles", len(groups))
     dist = Path(__file__).resolve().parent.parent / "dist"
     shards = 24
@@ -160,7 +164,7 @@ def main():
         (dist / f"watch-detail-{i}.json").write_text(
             json.dumps({"list": detail}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         for j, x in enumerate(chunk):
-            index.append({"n": x["n"], "p": x["p"], "r": x["r"], "y": x["y"], "a": x["a"],
+            index.append({"n": x["n"], "p": x["p"], "r": x["r"], "u": x.get("u", 0), "y": x["y"], "a": x["a"],
                           "t": x["t"], "s": x["s"], "site": x["site"], "sh": i, "ix": j})
     (dist / "watch-index.json").write_text(json.dumps(
         {"generated_at": int(time.time()),
