@@ -159,18 +159,71 @@ var ADULT=/伦理|擦边|福利|成人|三级|情色|激情|美女|写真|主播
 function $(s){return document.querySelector(s)}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function toast(t){var el=$("#toast");el.textContent=t;el.style.display="block";clearTimeout(el._t);el._t=setTimeout(function(){el.style.display="none"},2400)}
-function apiUrl(site,params){
-  var q=new URLSearchParams();q.set("api",site.api);
+/* 数据通道：采集站无 CORS，依次试同源代理/公共代理，全不通走预置片库 */
+var CATALOG_BASE="https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/dist/watch-catalog-";
+var CHANNEL=null,catalogPromise=null;
+function targetUrl(site,params){
+  var sep=site.api.indexOf("?")>=0?"&":"?";
+  var q=new URLSearchParams();
   for(var k in params)q.set(k,params[k]);
-  return "/watch-api?"+q.toString();
+  return site.api+sep+q.toString();
 }
-function fetchSite(site,params,timeout){
+function channelUrl(ch,site,params){
+  var t=targetUrl(site,params);
+  if(ch===0){var q=new URLSearchParams();q.set("api",site.api);for(var k in params)q.set(k,params[k]);
+    return "https://tvbox-hub.netlify.app/watch-api?"+q.toString()}
+  if(ch===1)return "https://corsproxy.io/?url="+encodeURIComponent(t);
+  if(ch===2)return "https://api.allorigins.win/raw?url="+encodeURIComponent(t);
+  if(ch===3)return "https://api.codetabs.com/v1/proxy?quest="+encodeURIComponent(t);
+  if(ch===4)return "https://cors.eu.org/"+t;
+  return null;
+}
+function fetchJson(url,timeout){
   return new Promise(function(resolve){
-    var ctrl=new AbortController();var t=setTimeout(function(){ctrl.abort()},timeout||12000);
-    fetch(apiUrl(site,params),{signal:ctrl.signal}).then(function(r){return r.json()}).then(function(d){
-      clearTimeout(t);resolve(d&&d.list?d:null);
+    var ctrl=new AbortController();var t=setTimeout(function(){ctrl.abort()},timeout);
+    fetch(url,{signal:ctrl.signal}).then(function(r){return r.json()}).then(function(d){
+      clearTimeout(t);resolve(d||null);
     }).catch(function(){clearTimeout(t);resolve(null)});
   });
+}
+function loadCatalog(){
+  if(!catalogPromise)catalogPromise=Promise.all([0,1,2,3].map(function(i){
+    return fetchJson(CATALOG_BASE+i+".json",30000);
+  })).then(function(parts){
+    var all=[];parts.forEach(function(d){if(d&&d.list)all=all.concat(d.list)});
+    return all;
+  });
+  return catalogPromise;
+}
+async function catalogFetch(site,params){
+  var idx=SITES.indexOf(site);if(idx>6)idx=0;
+  var all=await loadCatalog();
+  if(!all.length)return null;
+  var mine=all.filter(function(v){return v.site===idx});
+  if(params.ac==="list"){
+    var seen={},cls=[];
+    mine.forEach(function(v){if(v.type_id&&!seen[v.type_id]){seen[v.type_id]=1;
+      cls.push({type_id:v.type_id,type_name:v.type_name})}});
+    return {code:1,list:[],class:cls};
+  }
+  var list=mine;
+  if(params.ids)list=all.filter(function(v){return String(v.vod_id)===String(params.ids)});
+  else if(params.wd)list=mine.filter(function(v){return v.vod_name.indexOf(params.wd)>=0});
+  else if(params.t)list=mine.filter(function(v){return String(v.type_id)===String(params.t)});
+  var pg=params.pg||1;
+  if(!params.ids)list=list.slice((pg-1)*20,pg*20);
+  return {code:1,list:list};
+}
+async function fetchSite(site,params,timeout){
+  /* 先走预置片库（快且稳），片库没有再试代理链找全网 */
+  var c=await catalogFetch(site,params);
+  if(c&&((c.list&&c.list.length)||(c.class&&c.class.length>3)))return c;
+  var order=CHANNEL!=null?[CHANNEL]:[0,1,2,3,4];
+  for(var i=0;i<order.length;i++){
+    var d=await fetchJson(channelUrl(order[i],site,params),CHANNEL!=null?(timeout||12000):6000);
+    if(d&&d.list&&d.list.length){CHANNEL=order[i];return d}
+  }
+  return c;
 }
 function cleanList(list){
   return (list||[]).filter(function(v){return v&&v.vod_name&&!ADULT.test(v.type_name||"")&&!ADULT.test(v.vod_class||"")});
