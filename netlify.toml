@@ -33,3 +33,7 @@
 [[edge_functions]]
   path = "/tvbox.json"
   function = "gateway"
+
+[[edge_functions]]
+  path = "/watch-api"
+  function = "watch-proxy"
