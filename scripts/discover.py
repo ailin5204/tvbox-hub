@@ -330,5 +330,24 @@ def main() -> int:
     return 0 if ok_feeds else 1
 
 
+def _refresh_watch_catalog() -> None:
+    """星幕影院片库每 6 小时刷新一次；失败不影响主流水线。"""
+    try:
+        import time as _time
+        idx = ROOT / "dist" / "watch-index.json"
+        if idx.exists():
+            generated = json.loads(idx.read_text(encoding="utf-8")).get("generated_at", 0)
+            if _time.time() - float(generated) < 6 * 3600:
+                print("[watch] catalog fresh, skip")
+                return
+        print("[watch] refreshing catalog")
+        import watch_catalog
+        watch_catalog.main()
+    except Exception as exc:  # noqa: BLE001
+        print(f"[watch] catalog refresh failed: {exc}")
+
+
 if __name__ == "__main__":
-    raise SystemExit(main())
+    _code = main()
+    _refresh_watch_catalog()
+    raise SystemExit(_code)
