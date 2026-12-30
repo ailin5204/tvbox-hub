@@ -1,0 +1,10 @@
+assets/
+sources/
+state/
+scripts/
+library/
+server/
+deploy/
+config/
+feeds/
+.github/
