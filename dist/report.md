@@ -1,6 +1,6 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-30T01:30:59+00:00
+- generated_at: 2026-12-30T08:32:59+00:00
 - active_feed: 王二小-主源 (`wangerxiao`)
 - spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d9a7b9f8074eb7fac55ac64a5f045227.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227`
 - published sites: **45** (lite: 12, speed: 10)
@@ -13,21 +13,21 @@
 
 | site | latency | speed | score |
 |---|---:|---:|---:|
-| 🅱️极速资源 | 229 ms | 0.0 MB/s | 1154.2 |
-| 🐯虎牙采集 | 317 ms | 0.0 MB/s | 1136.6 |
-| 无尽资源┃刺桐 | 337 ms | 0.0 MB/s | 1132.6 |
-| 魔都动漫┃刺桐 | 350 ms | 0.0 MB/s | 1130.0 |
-| 影视 • 最大 | 356 ms | 0.0 MB/s | 1128.8 |
-| ❤光速资源 | 362 ms | 0.0 MB/s | 1127.6 |
-| ️天堂┃采集 | 511 ms | 0.0 MB/s | 1097.8 |
-| ❤优质资源 | 594 ms | 0.0 MB/s | 1081.2 |
-| 最大资源┃刺桐 | 609 ms | 0.0 MB/s | 1078.2 |
-| 宝盒|U酷┃资源 | 614 ms | 0.0 MB/s | 1077.2 |
-| 大众影视 | 617 ms | 0.0 MB/s | 1076.6 |
-| ❤ikun资源 | 791 ms | 0.0 MB/s | 1041.8 |
-| 🌪️暴风影音 | 797 ms | 0.0 MB/s | 1040.6 |
-| 🕹️淘片┃采集 | 803 ms | 0.0 MB/s | 1039.4 |
-| 宝盒|暴风┃镜像 | 836 ms | 0.0 MB/s | 1032.8 |
+| 宝盒|U酷┃资源 | 187 ms | 0.0 MB/s | 1162.6 |
+| 🅱️极速资源 | 216 ms | 0.0 MB/s | 1156.8 |
+| 影视 • 最大 | 280 ms | 0.0 MB/s | 1144.0 |
+| 大众影视 | 297 ms | 0.0 MB/s | 1140.6 |
+| 魔都动漫┃刺桐 | 311 ms | 0.0 MB/s | 1137.8 |
+| 🐯虎牙采集 | 326 ms | 0.0 MB/s | 1134.8 |
+| ️天堂┃采集 | 330 ms | 0.0 MB/s | 1134.0 |
+| ❤光速资源 | 376 ms | 0.0 MB/s | 1124.8 |
+| 宝盒|暴风┃镜像 | 425 ms | 0.0 MB/s | 1115.0 |
+| 无尽资源┃刺桐 | 426 ms | 0.0 MB/s | 1114.8 |
+| 最大资源┃刺桐 | 594 ms | 0.0 MB/s | 1081.2 |
+| ❤优质资源 | 659 ms | 0.0 MB/s | 1068.2 |
+| 🕹️淘片┃采集 | 697 ms | 0.0 MB/s | 1060.6 |
+| 🌪️暴风影音 | 771 ms | 0.0 MB/s | 1045.8 |
+| 影视 | 暴風[直连] | 781 ms | 0.0 MB/s | 1043.8 |
 
 ## Failed / skipped (first 30)
 
@@ -45,7 +45,7 @@
 - `t1-cms_qlys-afe9da9ef6`: health=failed
 - `t1-cms_subo-6ebfd1d444`: non-direct play url (needs parser)
 - `t1-cms_tianya-253d621e78`: health=failed
-- `t1-csp-8590610f82`: non-direct play url (needs parser)
+- `t1-csp-8590610f82`: health=failed
 - `t1-csp-deb18178a2`: health=failed
 - `t1-csp_SNzy-1a1f8c9bca`: health=failed
 - `t1-csp_xml-62f014374b`: non-direct play url (needs parser)
