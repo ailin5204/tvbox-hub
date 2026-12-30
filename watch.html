@@ -8,7 +8,7 @@
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f7f7f8;color:#1a1a1a;padding-bottom:126px}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f7f7f8;color:#1a1a1a;padding-bottom:142px}
 a{color:inherit;text-decoration:none}
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #eee}
 .top{display:flex;align-items:center;gap:10px;padding:10px 14px 6px}
@@ -21,8 +21,8 @@ header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid 
 .channels button.on{color:#00b578;font-weight:700}
 .channels button.on:after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:22px;height:3px;border-radius:2px;background:#00b578}
 .wrap{max-width:760px;margin:0 auto}
-.hero{margin:10px 12px 4px;border-radius:10px;overflow:hidden;position:relative;background:#ddd;aspect-ratio:16/6.2}
-.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero{margin:12px 12px 6px;border-radius:10px;overflow:hidden;position:relative;background:#ddd;height:0;padding-top:38.75%}
+.hero img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;display:block}
 .hero .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff}
 .hero .cap b{font-size:16px}
 .hero .cap p{font-size:13px;opacity:.9;margin-top:3px}
@@ -34,18 +34,18 @@ section{margin:14px 0}
 .sec-h{display:flex;align-items:center;justify-content:space-between;padding:0 12px;margin-bottom:8px}
 .sec-h h2{font-size:16px;font-weight:800}
 .sec-h a{font-size:13px;color:#999}
-.row{display:flex;gap:7px;overflow-x:auto;padding:0 10px 4px;scrollbar-width:none}
+.row{display:flex;gap:7px;overflow-x:auto;padding:0 10px 4px;scrollbar-width:none;align-items:flex-start}
 .row::-webkit-scrollbar{display:none}
-.card{flex:0 0 76px;cursor:pointer}
-.card .poster{position:relative;border-radius:7px;overflow:hidden;background:#e8e8ea;aspect-ratio:3/3.9}
-.card img{width:100%;height:100%;object-fit:cover;display:block}
+.card{flex:0 0 76px;width:76px;min-width:76px;max-width:76px;cursor:pointer}
+.card .poster{position:relative;border-radius:7px;overflow:hidden;background:#e8e8ea;width:100%;height:0;padding-top:130%}
+.card img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;display:block}
 .score{position:absolute;right:4px;bottom:4px;color:#ffb400;font-size:11.5px;font-weight:800;text-shadow:0 1px 3px rgba(0,0,0,.7)}
 .remarks{position:absolute;left:4px;bottom:4px;color:#fff;font-size:10px;text-shadow:0 1px 3px rgba(0,0,0,.8);max-width:70%;white-space:nowrap;overflow:hidden}
 .card .name{font-size:12px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card .sub{font-size:10.5px;color:#999;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 7px;padding:0 10px}
 @media(min-width:640px){.grid{grid-template-columns:repeat(6,1fr)}.card{flex-basis:96px}}
-.grid .card{flex:none}
+.grid .card{flex:none;width:auto;min-width:0;max-width:none}
 .rank{padding:0 12px}
 .rank .item{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid #f0f0f0;cursor:pointer;align-items:center}
 .rank .no{font-size:17px;font-weight:800;color:#ccc;width:26px;text-align:center;font-style:italic}
@@ -61,7 +61,7 @@ section{margin:14px 0}
 .filters button.on{background:#e6f7f1;color:#00b578;border-color:#00b578;font-weight:700}
 .more{display:block;margin:18px auto;background:#fff;border:1px solid #e5e5e5;border-radius:999px;padding:10px 34px;font-size:14px;cursor:pointer}
 .loading,.empty{text-align:center;color:#999;padding:46px 20px;font-size:14px;line-height:1.7}
-nav{position:fixed;left:10px;right:10px;bottom:calc(54px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border:1px solid #eee;border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.10);display:flex;z-index:50}
+nav{position:fixed;left:0;right:0;bottom:54px;background:#fff;border-top:1px solid #eee;display:flex;z-index:50}
 nav button{flex:1;border:0;background:none;padding:7px 0 5px;font-size:12px;color:#666;cursor:pointer}
 nav button .ic{display:block;font-size:20px;line-height:1.2}
 nav button.on{color:#00b578;font-weight:700}
@@ -80,9 +80,9 @@ nav button.on{color:#00b578;font-weight:700}
 .hotlist div:nth-child(-n+3) i{color:#ff5a3c}
 /* 详情/播放 */
 .detail-hero{position:relative;background:#111}
-.detail-hero img.bg{width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.55;display:block}
+.detail-hero{height:0;padding-top:56.25%}.detail-hero img.bg{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;opacity:.55;display:block}
 .dhead{display:flex;gap:14px;padding:0 14px;margin-top:-52px;position:relative}
-.dhead img{width:104px;aspect-ratio:3/4.2;object-fit:cover;border-radius:8px;background:#ddd;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.dhead img{width:104px;height:146px;object-fit:cover;border-radius:8px;background:#ddd;box-shadow:0 4px 16px rgba(0,0,0,.25)}
 .dhead .meta{padding-top:58px;flex:1;min-width:0}
 .dhead h1{font-size:20px}
 .dhead p{font-size:13px;color:#888;margin-top:6px;line-height:1.6}
@@ -91,7 +91,7 @@ nav button.on{color:#00b578;font-weight:700}
 .eps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:4px 14px 14px}
 .eps button{border:1px solid #e5e5e5;background:#fff;border-radius:8px;padding:11px 4px;font-size:14px;cursor:pointer;white-space:nowrap;overflow:hidden}
 .eps button.on{background:#e6f7f1;color:#00b578;border-color:#00b578;font-weight:700}
-video{width:100%;aspect-ratio:16/9;background:#000;display:block}
+video{width:100%;height:auto;background:#000;display:block}
 .pbar{display:flex;gap:10px;padding:12px 14px;flex-wrap:wrap}
 .pbar button{border:1px solid #e5e5e5;background:#fff;border-radius:999px;padding:9px 18px;font-size:14px;cursor:pointer}
 .pbar button.pri{background:#00b578;color:#fff;border-color:#00b578;font-weight:700}
@@ -183,23 +183,39 @@ function heroHtml(items){items=uniqTitles(items.filter(function(it){return it.p}
   +'<div class="cap"><b>'+esc(baseName(it.n))+'</b><p>'+esc([cleanYear(it),cleanArea(it),cleanType(it)].filter(Boolean).join(" · "))+(it.s>0?" · "+it.s.toFixed(1)+"分":"")+'</p></div>'
   +'<button class="play">▶ 立即观看</button></div>'}
 function homeHtml(){
-  var pool=LIST.filter(noShort);
-  var hot=mixFresh(pool);
-  var latest=mixFresh(pool.filter(function(it){return yearOf(it)>=THISYEAR-1}));
-  var movies=fresh(pool.filter(function(it){return chanOf(it)==="电影"}));
-  var dramas=fresh(pool.filter(function(it){return chanOf(it)==="电视剧"}));
-  var shows=fresh(pool.filter(function(it){return chanOf(it)==="综艺"}));
-  var anime=fresh(pool.filter(function(it){return chanOf(it)==="动漫"}));
-  var guess=uniqTitles(LIST.filter(function(it){return it.s>=7.5}).sort(byScore).slice(20)).sort(function(){return Math.random()-.5});
-  return header()+'<div class="wrap">'+heroHtml(hot)
+  var pool=uniqTitles(LIST.filter(noShort));
+  var used={};
+  function pick(list,n){var out=[];list.forEach(function(it){var k=baseName(it.n)+"|"+cleanYear(it);
+    if(out.length<n&&!used[k]){used[k]=1;out.push(it)}});return out}
+  var heroItems=pick(fresh(pool.filter(function(it){return it.p&&yearOf(it)>=THISYEAR-1})),5);
+  var hotPool=pool.filter(function(it){return it.s>0&&yearOf(it)>=THISYEAR-2&&isMainland(it)}).slice().sort(function(a,b){
+    return (b.s+Math.max(0,yearOf(b)-(THISYEAR-3))*0.35+(isMainland(b)?0.3:0))
+          -(a.s+Math.max(0,yearOf(a)-(THISYEAR-3))*0.35+(isMainland(a)?0.3:0))});
+  var hot=pick(hotPool,18);
+  var latestPool=[];(function(){var chans=["电视剧","电影","综艺","动漫","纪录片","其他"];
+    var lists=chans.map(function(c){return pool.filter(function(it){return chanOf(it)===c})
+      .slice().sort(function(a,b){return updOf(b)-updOf(a)||byFresh(a,b)})});
+    var ptr=lists.map(function(){return 0}),added=true;
+    while(added&&latestPool.length<300){added=false;lists.forEach(function(l,li){
+      if(ptr[li]<l.length){latestPool.push(l[ptr[li]++]);added=true}})}})();
+  var latest=pick(latestPool,18);
+  var dramas=pick(fresh(pool.filter(function(it){return chanOf(it)==="电视剧"})),18);
+  var rankHot=pick(hotPool,10);
+  var movies=pick(fresh(pool.filter(function(it){return chanOf(it)==="电影"})),18);
+  var shows=pick(fresh(pool.filter(function(it){return chanOf(it)==="综艺"})),18);
+  var anime=pick(fresh(pool.filter(function(it){return chanOf(it)==="动漫"})),18);
+  var surge=pick(latestPool,10);
+  var guessPool=pool.filter(function(it){return it.s>=7}).slice().sort(byScore);
+  var guess=pick(guessPool,18);
+  return header()+'<div class="wrap">'+heroHtml(heroItems)
     +rowSec("热门推荐",hot,"电影")
     +rowSec("最新上线",latest)
     +rowSec("热播电视剧",dramas,"电视剧")
-    +rankSec("热播榜",hot)
+    +rankSec("热播榜",rankHot)
     +rowSec("热门电影",movies,"电影")
     +rowSec("综艺精选",shows,"综艺")
     +rowSec("动漫精选",anime,"动漫")
-    +rankSec("飙升榜",latest)
+    +rankSec("飙升榜",surge)
     +rowSec("猜你喜欢",guess)
     +'<div class="loading">片库共 '+uniqTitles(LIST).length+' 部 · 每天自动更新</div></div>'}
 function channelHtml(){
