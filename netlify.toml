@@ -36,4 +36,12 @@
 
 [[edge_functions]]
   path = "/watch-api"
-  function = "watch-proxy"
+  function = "gateway"
+
+[[edge_functions]]
+  path = "/spider-api"
+  function = "gateway"
+
+[[edge_functions]]
+  path = "/spider-play"
+  function = "gateway"

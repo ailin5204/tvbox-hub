@@ -51,6 +51,13 @@ SITES = [
     {"name": "天涯资源", "api": "https://tyyszy.com/api.php/provide/vod/", "playable": True},
     {"name": "无尽CC", "api": "https://api.wujinapi.cc/api.php/provide/vod/", "playable": True},
 ]
+
+CUSTOM_SITES = [
+    {"name": "瓜子影视", "api": "https://tvbox-hub.netlify.app/spider-api?site=guazi", "playable": True},
+    {"name": "文才影视", "api": "https://tvbox-hub.netlify.app/spider-api?site=wencai", "playable": True},
+    {"name": "厂长影视", "api": "https://tvbox-hub.netlify.app/spider-api?site=changzhang", "playable": True},
+]
+
 ADULT = re.compile(r"伦理|擦边|福利|成人|三级|情色|激情|美女|写真|主播|秀场|直播|黄色|午夜")
 UA = {"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15"}
 HOT = ["庆余年", "繁花", "狂飙", "三体", "漫长的季节", "甄嬛传", "琅琊榜", "知否",
@@ -182,7 +189,7 @@ def main():
                           "t": x["t"], "s": x["s"], "site": x["site"], "sh": i, "ix": j})
     (dist / "watch-index.json").write_text(json.dumps(
         {"generated_at": int(time.time()),
-         "sites": [{"name": s["name"], "playable": bool(s.get("playable")), "api": s["api"]} for s in SITES],
+         "sites": [{"name": s["name"], "playable": bool(s.get("playable")), "api": s["api"]} for s in SITES + CUSTOM_SITES],
          "list": index}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("index bytes", (dist / "watch-index.json").stat().st_size)
 

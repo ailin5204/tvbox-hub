@@ -309,6 +309,292 @@ function macResponse(items: any[], page: number, cacheable: boolean): Response {
   });
 }
 
+// Shared helpers for named PY source adapters
+const enc = new TextEncoder();
+function md5Hex(str) {
+  const S = [7,12,17,22,7,12,17,22,7,12,17,22,7,12,17,22,
+             5,9,14,20,5,9,14,20,5,9,14,20,5,9,14,20,
+             4,11,16,23,4,11,16,23,4,11,16,23,4,11,16,23,
+             6,10,15,21,6,10,15,21,6,10,15,21,6,10,15,21];
+  const K = new Uint32Array(64);
+  for (let i=0;i<64;i++) K[i] = Math.floor(Math.abs(Math.sin(i+1)) * 0x100000000) >>> 0;
+  const bytes = enc.encode(str);
+  const bitLen = bytes.length * 8;
+  const padLen = ((56 - (bytes.length + 1) % 64) + 64) % 64;
+  const buf = new Uint8Array(bytes.length + 1 + padLen + 8);
+  buf.set(bytes); buf[bytes.length] = 0x80;
+  const dv = new DataView(buf.buffer);
+  dv.setUint32(buf.length - 8, bitLen >>> 0, true);
+  dv.setUint32(buf.length - 4, Math.floor(bitLen / 0x100000000) >>> 0, true);
+  let a0 = 0x67452301, b0 = 0xefcdab89, c0 = 0x98badcfe, d0 = 0x10325476;
+  const rol = (x, c) => ((x << c) | (x >>> (32 - c))) >>> 0;
+  for (let off = 0; off < buf.length; off += 64) {
+    const M = new Uint32Array(16);
+    for (let i=0;i<16;i++) M[i] = dv.getUint32(off + i*4, true);
+    let A=a0, B=b0, C=c0, D=d0;
+    for (let i=0;i<64;i++) {
+      let F, g;
+      if (i < 16) { F = (B & C) | (~B & D); g = i; }
+      else if (i < 32) { F = (D & B) | (~D & C); g = (5*i + 1) % 16; }
+      else if (i < 48) { F = B ^ C ^ D; g = (3*i + 5) % 16; }
+      else { F = C ^ (B | ~D); g = (7*i) % 16; }
+      F = (F + A + K[i] + M[g]) >>> 0;
+      A = D; D = C; C = B;
+      B = (B + rol(F, S[i])) >>> 0;
+    }
+    a0 = (a0 + A) >>> 0; b0 = (b0 + B) >>> 0; c0 = (c0 + C) >>> 0; d0 = (d0 + D) >>> 0;
+  }
+  const out = new Uint8Array(16); const odv = new DataView(out.buffer);
+  odv.setUint32(0, a0, true); odv.setUint32(4, b0, true); odv.setUint32(8, c0, true); odv.setUint32(12, d0, true);
+  return [...out].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+async function sha1Hex(str) {
+  const h = await crypto.subtle.digest('SHA-1', enc.encode(str));
+  return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; ) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.6478.61 Chrome/126.0.6478.61 Not/A)Brand/8  Safari/537.36';
+const PUBLIC = 'https://tvbox-hub.netlify.app';
+
+function decodeEntities(s) {
+  return String(s || '').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;|&#x27;/g,"'");
+}
+
+// ---------- 文才 ----------
+const WC_HOST = 'https://www.jiabaide.cn';
+const WC_KEY = 'cb808529bae6b6be45ecfab29a4889bc';
+async function wcCall(path, params) {
+  const t = String(Date.now());
+  const signed = { ...params, key: WC_KEY, t };
+  const signStr = Object.entries(signed).map(([k,v]) => `${k}=${v}`).join('&');
+  const sign = await sha1Hex(md5Hex(signStr));
+  const qs = Object.entries(params).map(([k,v]) => `${encodeURIComponent(k)}=${encodeURIComponent(String(v))}`).join('&');
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const r = await fetch(WC_HOST + path + '?' + qs, { headers: {
+      'User-Agent': BROWSER_UA, 'Accept': 'application/json, text/plain, */*',
+      'sign': sign, 't': t, 'deviceid': crypto.randomUUID(),
+    }});
+    const text = await r.text();
+    try { return JSON.parse(text); } catch { if (attempt === 1) return {}; }
+    await new Promise(r => setTimeout(r, 250));
+  }
+  return {};
+}
+async function wcSearch(kw) {
+  const j = await wcCall('/api/mw-movie/anonymous/video/searchByWord', { keyword: kw, pageNum: 1, pageSize: 8, sourceCode: 1 });
+  const list = ((j.data || {}).result || {}).list || [];
+  const top = list.slice(0, 4);
+  const out = await Promise.all(top.map(async (it) => {
+    try {
+      const d = await wcCall('/api/mw-movie/anonymous/video/detail', { id: it.vodId });
+      const dd = d.data || {};
+      const eps = dd.episodeList || [];
+      const epUrls = eps.map((e, idx) => {
+        const name = String(e.name || `第${idx+1}集`).replace(/[$#]/g, ' ');
+        return `${name}$${PUBLIC}/spider-play?site=wencai&id=${encodeURIComponent(it.vodId)}&nid=${encodeURIComponent(e.nid)}&ext=.m3u8`;
+      });
+      return {
+        vod_id: String(it.vodId), vod_name: it.vodName || '', vod_pic: it.vodPic || '',
+        vod_remarks: it.vodRemarks || '', vod_year: String(it.vodYear || ''), vod_area: it.vodArea || '',
+        vod_actor: it.vodActor || '', vod_director: it.vodDirector || '',
+        type_name: dd.typeName || '', vod_content: dd.vodContent || '',
+        vod_play_from: '文才影视', vod_play_url: epUrls.join('#') || `正片$${PUBLIC}/spider-play?site=wencai&id=${it.vodId}&nid=0&ext=.m3u8`,
+      };
+    } catch { return null; }
+  }));
+  return out.filter(Boolean);
+}
+async function wcPlay(id, nid) {
+  const j = await wcCall('/api/mw-movie/anonymous/v2/video/episode/url', { clientType: 1, id, nid });
+  const arr = (j.data || {}).list || [];
+  let best = '';
+  let score = -1;
+  for (const x of arr) {
+    const u = String(x.url || '');
+    if (!u) continue;
+    const n = parseInt(String(x.resolution || '0').replace(/\D/g,'') || '0', 10);
+    if (n >= score) { score = n; best = u; }
+  }
+  return best;
+}
+
+// ---------- 厂长 ----------
+const CZ_HOST = 'https://www.hebeigoogle.com';
+const CZ_HEADERS = { 'User-Agent': BROWSER_UA, 'Referer': CZ_HOST + '/' };
+function czTitle(html) {
+  let m = /property=["']og:title["'][^>]*content=["']([^"']+)["']/i.exec(html) || /content=["']([^"']+)["'][^>]*property=["']og:title["']/i.exec(html);
+  let t = m ? decodeEntities(m[1]) : '';
+  const mm = /《(.+?)》/.exec(t);
+  return mm ? mm[1] : t.replace(/[-—].*$/, '').trim();
+}
+async function czSearch(kw) {
+  const url = CZ_HOST + '/igoso/-------------.html?wd=' + encodeURIComponent(kw);
+  const r = await fetch(url, { headers: CZ_HEADERS });
+  const html = await r.text();
+  const items = [];
+  const re = /data-json='([^']+)'/g; let m;
+  while ((m = re.exec(html)) && items.length < 8) {
+    try {
+      const o = JSON.parse(decodeEntities(m[1]));
+      const id = String(o.id || (o.link || '').match(/(\d+)/)?.[1] || '');
+      if (!id) continue;
+      items.push({ id, name: o.name || '', pic: o.pic ? (o.pic.startsWith('http') ? o.pic : CZ_HOST + o.pic) : '', score: o.score || '' });
+    } catch {}
+  }
+  const top = items.slice(0, 4);
+  const out = await Promise.all(top.map(async (it) => {
+    try {
+      const dr = await fetch(`${CZ_HOST}/igojs/${it.id}.html`, { headers: CZ_HEADERS });
+      const dh = await dr.text();
+      const title = czTitle(dh) || it.name;
+      const picM = /property=["']og:image["'][^>]*content=["']([^"']+)["']/i.exec(dh);
+      const pic = picM ? picM[1] : it.pic;
+      const descM = /name=["']description["'][^>]*content=["']([^"']+)["']/i.exec(dh);
+      const desc = descM ? decodeEntities(descM[1]) : '';
+      const eps = []; const seen = new Set();
+      const are = /<a[^>]+href=["'](\/igokj\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/g; let am;
+      while ((am = are.exec(dh))) {
+        const href = am[1];
+        let text = am[2].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+        if (!text || seen.has(href)) continue;
+        seen.add(href);
+        eps.push({ href, text });
+        if (eps.length >= 200) break;
+      }
+      const playUrl = eps.map(e => `${e.text.replace(/[$#]/g,' ')}$https://tvbox-hub.netlify.app/spider-play?site=changzhang&p=${encodeURIComponent(e.href)}&ext=.m3u8`).join('#');
+      return {
+        vod_id: it.id, vod_name: title, vod_pic: pic, vod_remarks: '', vod_year: '',
+        vod_area: '', vod_actor: '', vod_director: '', type_name: '', vod_content: desc,
+        vod_play_from: '厂长影视', vod_play_url: playUrl || `正片$https://tvbox-hub.netlify.app/spider-play?site=changzhang&p=${encodeURIComponent('/igojs/'+it.id+'.html')}&ext=.m3u8`,
+      };
+    } catch { return null; }
+  }));
+  return out.filter(Boolean);
+}
+async function czPlay(p) {
+  const url = p.startsWith('http') ? p : CZ_HOST + p;
+  const r = await fetch(url, { headers: CZ_HEADERS });
+  const text = await r.text();
+  let m = /var\s+player_aaaa\s*=\s*(\{[\s\S]*?\})\s*<\/script>/.exec(text);
+  if (m) {
+    try {
+      const o = JSON.parse(m[1]);
+      let u = String(o.url || '').replace(/\\\//g, '/');
+      try { u = decodeURIComponent(u); } catch {}
+      if (u) return u;
+    } catch {}
+  }
+  m = /https?:\/\/[^"']+?\.(?:m3u8|mp4)[^"']*/.exec(text);
+  return m ? m[0].replace(/\\\//g, '/') : '';
+}
+
+// ---------- 瓜子 ----------
+const GZ_HOSTS = ['https://sdapi.cfxyr5z.com/Pc', 'https://api.bp7kprw.com/Pc', 'https://api.yamkxn4.com/Pc'];
+const GZ_UA = 'Dart/3.11 (dart:io)';
+let gzAuth = null;
+function gzHeaders(withToken = true) {
+  const h = { 'content-type': 'application/json', 'app-ver': '1.0.5.0', 'api-ver': '1.0.5.0', 'code': 'QZ001', 'User-Agent': GZ_UA };
+  if (withToken && gzAuth && gzAuth.token) h['token'] = gzAuth.token;
+  return h;
+}
+async function gzPost(host, path, body, withToken = true) {
+  const r = await fetch(host + path, { method: 'POST', headers: gzHeaders(withToken), body: JSON.stringify(body) });
+  return await r.json();
+}
+async function gzLogin() {
+  if (gzAuth && gzAuth.token) return gzAuth;
+  const uid = crypto.randomUUID().replace(/-/g, '').slice(0, 16);
+  for (const host of GZ_HOSTS) {
+    try {
+      let j = await gzPost(host, '/Authentication/Device/signIn', { phone_type: 12, uid }, false);
+      if (!(j.code === 200 && j.data && j.data.token)) {
+        j = await gzPost(host, '/Authentication/Device/signUp', { phone_type: 12, uid }, false);
+      }
+      if (j.code === 200 && j.data && j.data.token) {
+        gzAuth = { host, token: j.data.token, uid };
+        return gzAuth;
+      }
+    } catch {}
+  }
+  throw new Error('guazi login failed');
+}
+async function gzCall(path, body) {
+  const a = await gzLogin();
+  let j = await gzPost(a.host, path, body, true);
+  if (j.code === 401 || String(j.msg || '').includes('请先登录')) {
+    gzAuth = null; const b = await gzLogin(); j = await gzPost(b.host, path, body, true);
+  }
+  return j;
+}
+function gzFixPic(u) {
+  u = String(u || '').trim();
+  if (u.startsWith('//')) u = 'https:' + u;
+  u = u.replace(/^http:/, 'https:');
+  if (u.includes('images.jjawa.com/')) {
+    const rest = u.split('images.jjawa.com/')[1];
+    return rest.startsWith('admin/') ? 'https://img.ms39pn.com/cdn-cgi/image/quality=80,height=261/' + rest : 'https://img2.ms39pn.com/' + rest;
+  }
+  if (u.includes('images.67c6c7a.com/')) return 'https://img2.ms39pn.com/' + u.split('images.67c6c7a.com/')[1];
+  return u;
+}
+async function gzSearch(kw) {
+  const j = await gzCall('/Search/GetConditionList', { keywords: kw, area: '', year: '', column: '', sort: '', lang: '', class: '', page: 1, pageSize: 20 });
+  const list = ((j.data || {}).list || []).slice(0, 6);
+  const out = await Promise.all(list.map(async (it) => {
+    try {
+      if (!it.vod_id) return null;
+      const pl = await gzCall('/Resource/GetOnePlayList', { vod_id: String(it.vod_id), pageSize: 4000, page: 1 });
+      const urls = ((pl.data || {}).urls || []).slice(0, 200);
+      const eps = [];
+      for (let i=0; i<urls.length; i++) {
+        const u = urls[i];
+        if (!u || !u.url) continue;
+        const name = String(u.name || `第${i+1}集`).replace(/[$#]/g, ' ');
+        eps.push(`${name}$${u.url}`);
+      }
+      return {
+        vod_id: String(it.vod_id), vod_name: String(it.vod_name || '').replace(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF]+.*$/u, '').trim() || it.vod_name || '',
+        vod_pic: gzFixPic(it.vod_pic || ''), vod_remarks: String(it.vod_continu || it.new_continue || it.vod_remarks || ''),
+        vod_year: String(it.vod_year || ''), vod_area: String(it.vod_area || ''),
+        vod_actor: String(it.vod_actor || ''), vod_director: String(it.vod_directed || it.vod_director || ''),
+        type_name: '', vod_content: String(it.vod_use_content || it.vod_content || ''),
+        vod_play_from: '瓜子影视', vod_play_url: eps.join('#') || `正片$${PUBLIC}/spider-play?site=guazi&vod_id=${it.vod_id}&ext=.m3u8`,
+      };
+    } catch { return null; }
+  }));
+  return out.filter(Boolean);
+}
+async function gzPlay(vurlId) {
+  const j = await gzCall('/Resource/vurlDetail', { vurl_id: parseInt(vurlId, 10) || 0 });
+  const arr = j.data || [];
+  const best = arr.map(x => ({ u: String(x.url || ''), r: parseInt(String(x.resolution || '0').replace(/\D/g,'') || '0', 10) })).filter(x => x.u).sort((a,b)=>b.r-a.r)[0];
+  return best ? best.u : '';
+}
+
+
+// ---------- named PY source adapters (Netlify edge) ----------
+async function spiderSearch(site: string, kw: string): Promise<any[]> {
+  if (!kw) return [];
+  try {
+    if (site === "guazi") return await gzSearch(kw);
+    if (site === "wencai") return await wcSearch(kw);
+    if (site === "changzhang" || site === "cz") return await czSearch(kw);
+  } catch (e) {
+    return [];
+  }
+  return [];
+}
+async function spiderPlay(url: URL): Promise<Response> {
+  const site = (url.searchParams.get("site") || "").toLowerCase();
+  let dest = "";
+  try {
+    if (site === "wencai") dest = await wcPlay(url.searchParams.get("id") || "", url.searchParams.get("nid") || "");
+    else if (site === "changzhang" || site === "cz") dest = await czPlay(url.searchParams.get("p") || "");
+    else if (site === "guazi") dest = await gzPlay(url.searchParams.get("vurl_id") || url.searchParams.get("vod_id") || "");
+  } catch {}
+  if (!dest) return new Response(JSON.stringify({ code: 0, msg: "play resolve failed" }), { status: 404, headers: { "Content-Type": "application/json; charset=utf-8", "Access-Control-Allow-Origin": "*" } });
+  return new Response(null, { status: 302, headers: { "Location": dest, "Access-Control-Allow-Origin": "*", "Cache-Control": "no-store" } });
+}
+
 async function handle(req: Request): Promise<Response> {
   if (req.method === "OPTIONS") {
     return new Response(null, {
@@ -358,6 +644,57 @@ async function handle(req: Request): Promise<Response> {
         },
       },
     );
+  }
+
+  if (path === "/watch-api") {
+    const api = url.searchParams.get("api") || "";
+    const q = url.searchParams.get("q") || "";
+    let target: URL;
+    try { target = new URL(api); } catch { return new Response(JSON.stringify({ code: 0, msg: "bad api", list: [] }), { status: 400, headers: { "Content-Type": "application/json; charset=utf-8", "Access-Control-Allow-Origin": "*" } }); }
+    const allowed = new Set([
+      "tvbox-hub.netlify.app",
+      "360zy.com", "api.1080zyku.com", "api.apibdzy.com", "api.ffzyapi.com", "api.guangsuapi.com",
+      "api.juliang.live", "api.ukuapi88.com", "api.wujinapi.com", "api.wujinapi.me", "api.wujinapi.cc",
+      "api.yyzy-tv.vip", "api.zuidapi.com", "app.bfzyapi.com", "bfzy2.tv", "bfzyapi.com",
+      "caiji.dyttzyapi.com", "caiji.moduapi.cc", "cdn.dzzyapi.com", "cj.rycjapi.com", "cj.lziapi.com",
+      "ikunzy.net", "ikunzyapi.com", "ikzy1.com", "iqiyizyapi.com", "jszyapi.com", "taopianapi.com",
+      "www.huyaapi.com", "hhzyapi.com", "www.hongniuzy2.com", "www.hongniuzy3.com", "jinyingzy.com",
+      "jyzyapi.com", "api.niuniuzy.me", "tyyszy.com", "sdzyapi.com", "lovedan.net", "api.yparse.com"
+    ]);
+    if (!allowed.has(target.hostname)) {
+      return new Response(JSON.stringify({ code: 0, msg: "host not allowed", list: [] }), { status: 403, headers: { "Content-Type": "application/json; charset=utf-8", "Access-Control-Allow-Origin": "*" } });
+    }
+    // q carries the original collection-site query string (ac=detail&wd=...).
+    try {
+      const qs = new URLSearchParams(q);
+      for (const [k, v] of qs) target.searchParams.set(k, v);
+    } catch {}
+    for (const [k, v] of url.searchParams) {
+      if (k === "api" || k === "q") continue;
+      target.searchParams.set(k, v);
+    }
+    if (!target.searchParams.has("ac")) target.searchParams.set("ac", "detail");
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 15000);
+    try {
+      const r = await fetch(target.toString(), { headers: { "User-Agent": UA, "Accept": "application/json,text/plain,*/*" }, signal: ctrl.signal, redirect: "follow" });
+      const text = await r.text();
+      return new Response(text, { status: r.status, headers: { "Content-Type": r.headers.get("content-type") || "application/json; charset=utf-8", "Access-Control-Allow-Origin": "*", "Cache-Control": "public, max-age=60" } });
+    } catch {
+      return new Response(JSON.stringify({ code: 0, msg: "upstream fetch failed", list: [] }), { status: 502, headers: { "Content-Type": "application/json; charset=utf-8", "Access-Control-Allow-Origin": "*" } });
+    } finally { clearTimeout(timer); }
+  }
+
+  if (path === "/spider-api" || path.startsWith("/spider-api/")) {
+    const site = (url.searchParams.get("site") || url.pathname.split("/").pop() || "").toLowerCase();
+    const kw = url.searchParams.get("wd") || url.searchParams.get("q") || "";
+    let pg = 1;
+    try { pg = Math.max(1, parseInt(url.searchParams.get("pg") || "1", 10) || 1); } catch { pg = 1; }
+    const items = await spiderSearch(site, kw);
+    return macResponse(items, pg, true);
+  }
+  if (path === "/spider-play" || path.startsWith("/spider-play/")) {
+    return await spiderPlay(url);
   }
 
   if (path.startsWith("/api.php/provide/vod") || path === "/api") {
