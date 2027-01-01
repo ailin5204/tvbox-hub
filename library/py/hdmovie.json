@@ -1,0 +1,9 @@
+{
+  "name": "高清电影",
+  "key": "lib_hd_movie",
+  "enabled": true,
+  "priority": 190,
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+}

@@ -3,6 +3,15 @@
   "wallpaper": "",
   "sites": [
     {
+      "key": "lib_4k_cinema",
+      "name": "4K影院",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/4kcinema.py?v=703c8be8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "lib_51chigua",
       "name": "51吃瓜",
       "type": 3,
@@ -12,13 +21,67 @@
       "filterable": 0
     },
     {
+      "key": "lib_aikanbot",
+      "name": "爱看机器人",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/aikanbot.py?v=295dc63d",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "lib_bantang19",
       "name": "半糖直播",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/ailin5204/tvbox-hub/main/library/py/bantang19.py?v=73240183",
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/bantang19.py?v=73240183",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
+    },
+    {
+      "key": "lib_bianyuan",
+      "name": "边缘影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/bianyuan.py?v=47a1d54e",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_chabeihu",
+      "name": "茶杯狐影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/chabeihu.py?v=d740770d",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_changzhang",
+      "name": "厂长影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/changzhang.py?v=8203ff42",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_clicli",
+      "name": "CliCli动漫",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/clicli.py?v=3bbfbe8a",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_duoduo",
+      "name": "多多影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/duoduo.py?v=fe089863",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "lib_eporner",
@@ -30,6 +93,60 @@
       "filterable": 0
     },
     {
+      "key": "lib_fantuan",
+      "name": "饭团影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/fantuan.py?v=08c7ecfa",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_guangsu",
+      "name": "光速影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/guangsu.py?v=86473f97",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_guazi",
+      "name": "瓜子影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/guazi.py?v=12cf58b5",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_haima",
+      "name": "海马影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/haima.py?v=7d39ebcc",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_hd_movie",
+      "name": "高清电影",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/hdmovie.py?v=ae51646c",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_hema",
+      "name": "河马短剧",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/hema.py?v=75f52840",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "lib_hscangku",
       "name": "黄色仓库",
       "type": 3,
@@ -37,6 +154,24 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
+    },
+    {
+      "key": "lib_jinpai_py",
+      "name": "金牌影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/jinpai.py?v=62b4b4f6",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_juedui",
+      "name": "绝对影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/juedui.py?v=6d96829b",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "lib_kanjuai",
@@ -48,6 +183,42 @@
       "filterable": 0
     },
     {
+      "key": "lib_lieshou",
+      "name": "猎手影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/lieshou.py?v=4b5ab67a",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_lingdu",
+      "name": "零度影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/lingdu.py?v=1cd4aa9f",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_mofang",
+      "name": "魔方影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/mofang.py?v=59283323",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_nongmin",
+      "name": "农民影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/nongmin.py?v=851238c4",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "lib_panjuhe",
       "name": "网盘聚合4K",
       "type": 3,
@@ -55,6 +226,51 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
+    },
+    {
+      "key": "lib_qiyou",
+      "name": "奇优动漫",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/qiyou.py?v=379be8b8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_ruoxi",
+      "name": "若惜影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/ruoxi.py?v=8c3df6ce",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_toule",
+      "name": "偷乐短剧",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/toule.py?v=88a69d43",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_wangwang",
+      "name": "旺旺影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/wangwang.py?v=851238c4",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_wencai",
+      "name": "文才影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/wencai.py?v=a484731d",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "lib_woniu4k",
@@ -73,6 +289,42 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
+    },
+    {
+      "key": "lib_xiaopingguo",
+      "name": "小苹果影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/xiaopingguo.py?v=53d3d4e0",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_yangshi",
+      "name": "央视影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/yangshi.py?v=83d7645e",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_yueman",
+      "name": "粤漫",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/yueman.py?v=da39234a",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lib_yunduo",
+      "name": "云朵影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/library/py/yunduo.py?v=5e116648",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "py_src_46747630",

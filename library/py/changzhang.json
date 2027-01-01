@@ -1,0 +1,9 @@
+{
+  "name": "厂长影视",
+  "key": "lib_changzhang",
+  "enabled": true,
+  "priority": 190,
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+}

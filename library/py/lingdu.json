@@ -1,0 +1,9 @@
+{
+  "name": "零度影视",
+  "key": "lib_lingdu",
+  "enabled": true,
+  "priority": 190,
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+}

@@ -1,0 +1,9 @@
+{
+  "name": "魔方影视",
+  "key": "lib_mofang",
+  "enabled": true,
+  "priority": 190,
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+}

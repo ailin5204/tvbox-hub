@@ -1,0 +1,9 @@
+{
+  "name": "云朵影视",
+  "key": "lib_yunduo",
+  "enabled": true,
+  "priority": 190,
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+}

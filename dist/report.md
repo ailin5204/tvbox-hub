@@ -1,18 +1,19 @@
 # TVBox Hub Build Report
 
-- generated_at: 2026-12-30T08:32:59+00:00
+- generated_at: 2027-01-01T01:53:18+00:00
 - active_feed: 王二小-主源 (`wangerxiao`)
 - spider: `https://cdn.jsdelivr.net/gh/ailin5204/tvbox-hub@main/assets/spiders/d9a7b9f8074eb7fac55ac64a5f045227.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227`
-- published sites: **45** (lite: 12, speed: 10)
-- healthy API upstreams: **25**
+- published sites: **80** (lite: 12, speed: 31)
+- healthy API upstreams: **26**
 - healed modules: **0**
-- total known modules: 2080
+- total known modules: 2109
 - skipped/unhealthy: 1951
 
 ## Fastest API sources
 
 | site | latency | speed | score |
 |---|---:|---:|---:|
+| 闪电资源 | 1400 ms | 8.0 MB/s | 1750.0 |
 | 宝盒|U酷┃资源 | 187 ms | 0.0 MB/s | 1162.6 |
 | 🅱️极速资源 | 216 ms | 0.0 MB/s | 1156.8 |
 | 影视 • 最大 | 280 ms | 0.0 MB/s | 1144.0 |
@@ -27,7 +28,6 @@
 | ❤优质资源 | 659 ms | 0.0 MB/s | 1068.2 |
 | 🕹️淘片┃采集 | 697 ms | 0.0 MB/s | 1060.6 |
 | 🌪️暴风影音 | 771 ms | 0.0 MB/s | 1045.8 |
-| 影视 | 暴風[直连] | 781 ms | 0.0 MB/s | 1043.8 |
 
 ## Failed / skipped (first 30)
 

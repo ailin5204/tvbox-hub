@@ -1,0 +1,37 @@
+{
+  "modules": [
+    {
+      "id": "manual-sdzy",
+      "name": "闪电资源",
+      "type": 1,
+      "enabled": true,
+      "priority": 190,
+      "primary": {
+        "feed_id": "manual",
+        "feed_name": "manual",
+        "feed_priority": 190,
+        "feed_role": "primary",
+        "spider_key": "",
+        "spider_url": "",
+        "spider_md5": null,
+        "tvbox": {
+          "key": "manual_sdzy",
+          "name": "闪电资源",
+          "type": 1,
+          "api": "https://sdzyapi.com/api.php/provide/vod/",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1
+        },
+        "probe": {
+          "type": "maccms",
+          "base_url": "https://sdzyapi.com/api.php/provide/vod/",
+          "keyword": "斗罗",
+          "speed_test": false,
+          "require_speed": false
+        }
+      },
+      "fallbacks": []
+    }
+  ]
+}

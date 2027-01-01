@@ -11,7 +11,7 @@
   "modules": {
     "library-lib_kanjuai": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "manual",
       "active_base": null,
@@ -19,14 +19,14 @@
       "speed_mbps": 0.0,
       "speed_note": null,
       "direct_play": false,
-      "score": 1437.0,
+      "score": 1750.0,
       "sample": null,
       "healed": false,
       "error": null
     },
     "library-lib_panjuhe": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "manual",
       "active_base": null,
@@ -34,14 +34,14 @@
       "speed_mbps": 0.0,
       "speed_note": null,
       "direct_play": false,
-      "score": 1443.0,
+      "score": 1750.0,
       "sample": null,
       "healed": false,
       "error": null
     },
     "library-lib_woniu4k": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "manual",
       "active_base": null,
@@ -49,7 +49,7 @@
       "speed_mbps": 0.0,
       "speed_note": null,
       "direct_play": false,
-      "score": 1440.0,
+      "score": 1750.0,
       "sample": null,
       "healed": false,
       "error": null
@@ -91,7 +91,7 @@
     },
     "t0-site-5b671072e2": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": null,
@@ -106,7 +106,7 @@
     },
     "t0-site-793ec7412c": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": null,
@@ -121,7 +121,7 @@
     },
     "t1-2-0638fe2e33": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
@@ -136,7 +136,7 @@
     },
     "t1-2-1a0bef75d5": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://cj.lzcaiji.com/api.php/provide/vod",
@@ -201,7 +201,7 @@
     },
     "t1-U-2835e34fed": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://api.ukuapi88.com/api.php/provide/vod/",
@@ -216,7 +216,7 @@
     },
     "t1-U-92f5268f3b": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "niubihu",
       "active_base": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
@@ -231,7 +231,7 @@
     },
     "t1-citong-968517a949": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
@@ -246,7 +246,7 @@
     },
     "t1-cms_bfzy2-09fcc046a8": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "https://bfzy2.tv/api.php/provide/vod/",
@@ -271,7 +271,7 @@
     },
     "t1-cms_jinying-3e0e699dcb": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "https://jyzyapi.com/provide/vod/",
@@ -296,7 +296,7 @@
     },
     "t1-cms_subo-6ebfd1d444": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "https://subocj.com/api.php/provide/vod/",
@@ -321,7 +321,7 @@
     },
     "t1-cms_zy360-06ed1cd63e": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:20+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "https://360zy.com/api.php/provide/vod/",
@@ -366,7 +366,7 @@
     },
     "t1-csp_xml-62f014374b": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:21+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "niubihu",
       "active_base": "https://api.xinlangapi.com/xinlangapi.php/provide//vod/",
@@ -381,7 +381,7 @@
     },
     "t1-csp_xml-744c81ef45": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:21+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "niubihu",
       "active_base": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
@@ -396,7 +396,7 @@
     },
     "t1-csp_xml-b5bcc79910": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:21+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "niubihu",
       "active_base": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
@@ -411,7 +411,7 @@
     },
     "t1-csp_xml_ikun-cf83da901a": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:21+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "niubihu",
       "active_base": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
@@ -446,7 +446,7 @@
     },
     "t1-itv_01-7df163aaf9": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:21+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "https://api.yyzy-tv.vip/inc/apijson.php",
@@ -461,7 +461,7 @@
     },
     "t1-itv_02-a79b6ef6b1": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:22+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "https://huyazy.net/api.php/provide/vod/",
@@ -476,7 +476,7 @@
     },
     "t1-itv_03-a44d5e691f": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:22+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/",
@@ -491,7 +491,7 @@
     },
     "t1-itv_04-b164ad7633": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:22+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "https://lzizy8.com/api.php/provide/vod/",
@@ -506,7 +506,7 @@
     },
     "t1-itv_05-91684267d4": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:22+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "http://caiji.jjzyapi.com/api.php/provide/vod/",
@@ -521,7 +521,7 @@
     },
     "t1-itv_06-d57d976b26": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:22+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "http://www.jisuziyuan.com/api.php/provide/vod/",
@@ -536,7 +536,7 @@
     },
     "t1-itv_07-d1c70c1092": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:23+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "https://api.changzhang.tv/api.php/provide/vod/",
@@ -551,7 +551,7 @@
     },
     "t1-itv_08-e8ff9e4b7a": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:23+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "http://dyttzy5.tv/api.php/provide/vod/",
@@ -616,7 +616,7 @@
     },
     "t1-jszy-93fd91ee7d": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:24+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8",
@@ -631,7 +631,7 @@
     },
     "t1-lainisi-e694165675": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:24+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "http://cj.ffzyapi.com/api.php/provide/vod",
@@ -656,7 +656,7 @@
     },
     "t1-site-03a6b4462d": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:24+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
@@ -681,7 +681,7 @@
     },
     "t1-site-0da62e9f05": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:25+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "niubihu",
       "active_base": "http://jinyingzy.com/provide/vod",
@@ -696,7 +696,7 @@
     },
     "t1-site-0fde3bc5d0": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:25+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
@@ -721,7 +721,7 @@
     },
     "t1-site-1b53f66cd4": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:25+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "niubihu",
       "active_base": "https://xiguazy.tv/api.php/provide/vod/",
@@ -736,7 +736,7 @@
     },
     "t1-site-1c05a3e9ea": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:25+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": "https://cj.lziapi.com/api.php/provide/vod/",
@@ -781,7 +781,7 @@
     },
     "t1-site-3be3de70b5": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:26+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "laoliubei",
       "active_base": "https://lzizy1.com/api.php/provide/vod/",
@@ -796,7 +796,7 @@
     },
     "t1-site-4201d195ac": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:26+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://caiji.moduapi.cc/api.php/provide/vod/",
@@ -811,7 +811,7 @@
     },
     "t1-site-4b30a940c5": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:26+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://www.huyaapi.com/api.php/provide/vod/",
@@ -826,7 +826,7 @@
     },
     "t1-site-5233f76ffb": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:26+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://api.juliang.live/api/provide/vod/",
@@ -841,7 +841,7 @@
     },
     "t1-site-59e42aa7df": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:26+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://ikunzy.net/api.php/provide/vod?",
@@ -856,7 +856,7 @@
     },
     "t1-site-5a2af4e12f": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:27+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "laoliubei",
       "active_base": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
@@ -921,7 +921,7 @@
     },
     "t1-site-692b63312f": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:27+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://iqiyizyapi.com/api.php/provide/vod/",
@@ -946,7 +946,7 @@
     },
     "t1-site-74d255c5b5": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:27+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": "https://jszyapi.com/api.php/provide/vod/?ac=list",
@@ -971,7 +971,7 @@
     },
     "t1-site-7efb584bf2": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:28+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://api.wujinapi.com/api.php/provide/vod/",
@@ -1006,7 +1006,7 @@
     },
     "t1-site-91f27a2274": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:28+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://caiji.dyttzyapi.com/api.php/provide/vod/?ac=list",
@@ -1031,7 +1031,7 @@
     },
     "t1-site-95bad1b892": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:29+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": "https://www.hongniuzy2.com/api.php/provide/vod/",
@@ -1076,7 +1076,7 @@
     },
     "t1-site-a4f30cd2b6": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:30+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "laoliubei",
       "active_base": "https://hhzyapi.com/api.php/provide/vod/",
@@ -1101,7 +1101,7 @@
     },
     "t1-site-a939cb5450": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:31+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
@@ -1116,7 +1116,7 @@
     },
     "t1-site-aa36596108": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:31+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://cj.rycjapi.com/api.php/provide/vod/?ac=list",
@@ -1131,7 +1131,7 @@
     },
     "t1-site-ac47920ebd": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:31+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "laoliubei",
       "active_base": "https://app.bfzyapi.com/api.php/provide/vod/",
@@ -1146,7 +1146,7 @@
     },
     "t1-site-ada48ade41": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:31+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://jszyapi.com/api.php/provide/vod/at/json",
@@ -1161,7 +1161,7 @@
     },
     "t1-site-b0564e6a88": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:31+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "niubihu",
       "active_base": "https://cdn.dzzyapi.com/api.php/provide/vod/",
@@ -1206,7 +1206,7 @@
     },
     "t1-site-c53aca10e9": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:32+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
@@ -1221,7 +1221,7 @@
     },
     "t1-site-c85cdf7e44": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:32+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://subocaiji.com/api.php/provide/vod/",
@@ -1236,7 +1236,7 @@
     },
     "t1-site-c8ecb3ede4": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:32+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": "http://cj.lziapi.com/api.php/provide/vod/",
@@ -1271,7 +1271,7 @@
     },
     "t1-site-d8ab0a26f3": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:33+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "http://cj.ffzyapi.com//api.php/provide/vod",
@@ -1286,7 +1286,7 @@
     },
     "t1-site-dc89d77de6": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:34+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
@@ -1311,7 +1311,7 @@
     },
     "t1-site-e760285149": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:34+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
@@ -1326,7 +1326,7 @@
     },
     "t1-site-eb0fff054e": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:34+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": "http://caiji.dyttzyapi.com/api.php/provide/vod",
@@ -1361,7 +1361,7 @@
     },
     "t1-site-ef86fd6b14": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:34+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xiaoma",
       "active_base": "https://api.guangsuapi.com/api.php/provide/vod/",
@@ -1376,7 +1376,7 @@
     },
     "t1-site-f5f8bb46e6": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:35+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "laoliubei",
       "active_base": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
@@ -1401,7 +1401,7 @@
     },
     "t1-taiee96-cc49781590": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:35+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "xycvip_agg",
       "active_base": "https://ww96.taiee.xyz/api.php/provide/vod/",
@@ -1416,7 +1416,7 @@
     },
     "t1-taopian-5d1a457e47": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:35+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "laoliubei",
       "active_base": "https://taopianapi.com/cjapi/mc/vod/json.html",
@@ -1441,7 +1441,7 @@
     },
     "t1-zuidazy-29d9495f84": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:35+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "niubihu",
       "active_base": "https://api.zuidapi.com/api.php/provide/vod/",
@@ -1456,7 +1456,7 @@
     },
     "t1-zy_iKun-b23c0abbfc": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "souljian_all",
       "active_base": "https://ikzy1.com/api.php/provide/vod/",
@@ -1837,7 +1837,7 @@
     },
     "t3-AList-3e45ba46b3": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -1894,7 +1894,7 @@
     },
     "t3-AiNewDuoDuo-661af94864": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -1909,7 +1909,7 @@
     },
     "t3-AiNewGuanYing-3aacb83174": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -1924,7 +1924,7 @@
     },
     "t3-AiNewHuBan-fee53befb5": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -1939,7 +1939,7 @@
     },
     "t3-AiNewJuTou-e63ced55b4": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -1954,7 +1954,7 @@
     },
     "t3-AiNewKuaiYing-fa6c465ed4": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -1969,7 +1969,7 @@
     },
     "t3-AiNewLaBi-dccac6ebbe": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -1984,7 +1984,7 @@
     },
     "t3-AiNewLibvio-be07a7725f": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -1999,7 +1999,7 @@
     },
     "t3-AiNewMuOu-2fd5f35456": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2014,7 +2014,7 @@
     },
     "t3-AiNewPianKu-bd8aba3de5": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2029,7 +2029,7 @@
     },
     "t3-AiNewYiDong4K-cbbe19846b": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2044,7 +2044,7 @@
     },
     "t3-AiPan1Me-23d20249f8": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2059,7 +2059,7 @@
     },
     "t3-AiQwMkv-713e8fbaf1": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2116,7 +2116,7 @@
     },
     "t3-AnimeAiGongHeGuo-2675bd0939": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2131,7 +2131,7 @@
     },
     "t3-AnimeAiMoDu-311e55c48e": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2146,7 +2146,7 @@
     },
     "t3-AnimeCiYuanCheng-4c76a9ea06": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2161,7 +2161,7 @@
     },
     "t3-AnimeVivyTV-6d2ff334c0": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2176,7 +2176,7 @@
     },
     "t3-AnimeXiFan-6bffc371ed": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2215,7 +2215,7 @@
     },
     "t3-AppV7-2ccedef428": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2230,7 +2230,7 @@
     },
     "t3-AppV7-3805b3591a": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2245,7 +2245,7 @@
     },
     "t3-AppV7-b0be9e6c35": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2260,7 +2260,7 @@
     },
     "t3-AppV7-b59b1518f1": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2275,7 +2275,7 @@
     },
     "t3-AppV7-cd95a8dfa8": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2290,7 +2290,7 @@
     },
     "t3-AppV7-cf452adace": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2455,7 +2455,7 @@
     },
     "t3-BookAi23TingShu-33cbd6ba2b": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2470,7 +2470,7 @@
     },
     "t3-BookAiYueTing-e543222d1d": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2485,7 +2485,7 @@
     },
     "t3-BookHeMa-5b57381877": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2500,7 +2500,7 @@
     },
     "t3-BookHongGuo-08f5a7fdf7": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2515,7 +2515,7 @@
     },
     "t3-BookYunTing-4acbef5b4a": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2554,7 +2554,7 @@
     },
     "t3-ChildrenAiBaoBao-57081bf93b": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2569,7 +2569,7 @@
     },
     "t3-ChildrenAiBeiWa-30e2efafd7": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2584,7 +2584,7 @@
     },
     "t3-ChildrenAiTuTu-52855626c9": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2707,7 +2707,7 @@
     },
     "t3-DiyVod-bb17453c21": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2734,7 +2734,7 @@
     },
     "t3-Douban-8dfe0c3d1b": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2749,7 +2749,7 @@
     },
     "t3-Doubanaaaa-59c89561b8": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2764,7 +2764,7 @@
     },
     "t3-DuanJuAiHaoKan-7859ec1b6b": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2779,7 +2779,7 @@
     },
     "t3-DuanJuAiQiMiao-79bfe0d481": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2794,7 +2794,7 @@
     },
     "t3-DuanJuAiWeiGuan-25ef37221c": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2809,7 +2809,7 @@
     },
     "t3-DuanJuAiXingYa-9df7332e70": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2842,7 +2842,7 @@
     },
     "t3-Emby-c4a28ad15a": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2857,7 +2857,7 @@
     },
     "t3-Emby001-e663d447f2": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -2878,7 +2878,7 @@
     },
     "t3-FakeAi115Share-6e8b8a4ff4": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3211,7 +3211,7 @@
     },
     "t3-LiveAiDouYu-49e7e40810": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3226,7 +3226,7 @@
     },
     "t3-LiveAiHuYa-a9f4582f56": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3283,7 +3283,7 @@
     },
     "t3-ManJuAiHeMa-0a3bd25da2": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3298,7 +3298,7 @@
     },
     "t3-ManJuAiHongGuo-38e7c22a87": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3313,7 +3313,7 @@
     },
     "t3-ManJuAiHuoLong-146c4b9003": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3328,7 +3328,7 @@
     },
     "t3-ManJuAiQiMao-04a8ae7d76": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3343,7 +3343,7 @@
     },
     "t3-ManJuAiXiFan-efd307bb2c": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3394,7 +3394,7 @@
     },
     "t3-MusicAi163-ac1513f51e": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3409,7 +3409,7 @@
     },
     "t3-MusicAiIKtv-9b8a5855ec": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3424,7 +3424,7 @@
     },
     "t3-MusicAiKuWo-eb8ea6ae1c": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3439,7 +3439,7 @@
     },
     "t3-MusicAiKuWoa-ad33c3287b": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3454,7 +3454,7 @@
     },
     "t3-MusicAiLiYuan-baf9ec7826": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3469,7 +3469,7 @@
     },
     "t3-MusicAiLunHui-152461d4ab": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3484,7 +3484,7 @@
     },
     "t3-MusicAiQingTing-8a976392e2": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3499,7 +3499,7 @@
     },
     "t3-MusicAiTangDou-ebaca4c1b2": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3526,7 +3526,7 @@
     },
     "t3-MyPan-76c0f0ce55": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3787,7 +3787,7 @@
     },
     "t3-SoAiAiPanSo-207d6f6d37": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3802,7 +3802,7 @@
     },
     "t3-SoAiHaiYin-b3d4e5380e": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3817,7 +3817,7 @@
     },
     "t3-SoAiPanSoo-e233ea96de": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3832,7 +3832,7 @@
     },
     "t3-SoAiQuanPanGuard-b744bc32c2": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3847,7 +3847,7 @@
     },
     "t3-SoKaKa-0ddab4f71d": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3862,7 +3862,7 @@
     },
     "t3-SportAiFeiQiu-15d54b79f4": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3877,7 +3877,7 @@
     },
     "t3-SportAiGuaZi-276b396c0b": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3892,7 +3892,7 @@
     },
     "t3-SportAiKaFei-4e3ce13bb4": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3907,7 +3907,7 @@
     },
     "t3-SportAiKanQiuTong-37e98f4106": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3922,7 +3922,7 @@
     },
     "t3-SportAiKanqiu-56ecb8b82f": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -3937,7 +3937,7 @@
     },
     "t3-SportAiWwe-42011d2a25": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4108,7 +4108,7 @@
     },
     "t3-WexAiBoBo-ffe438bfd1": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4123,7 +4123,7 @@
     },
     "t3-WexAiDuBoKu-fb81cea54c": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4138,7 +4138,7 @@
     },
     "t3-WexAiGuLu-fdb2000bf0": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4153,7 +4153,7 @@
     },
     "t3-WexAiGuaZi-edd02ae6cb": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4168,7 +4168,7 @@
     },
     "t3-WexAiIkanBot-00148a77f1": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4183,7 +4183,7 @@
     },
     "t3-WexAiJuZhi-fcd37f5128": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4198,7 +4198,7 @@
     },
     "t3-WexAiPingGuo-0a629d1220": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4213,7 +4213,7 @@
     },
     "t3-WexAiReBo-904fa35f4e": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4228,7 +4228,7 @@
     },
     "t3-WexAiWenCai-d2545bdd8b": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4243,7 +4243,7 @@
     },
     "t3-WexAiYiYs-6a28785164": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4258,7 +4258,7 @@
     },
     "t3-WexAiYueYue-bdd247e252": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4273,7 +4273,7 @@
     },
     "t3-WexFengYe4K-8c1e1d03b8": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4288,7 +4288,7 @@
     },
     "t3-WexHanXiaoQuan-13b2107375": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4303,7 +4303,7 @@
     },
     "t3-Wexconfig-1ab29b3947": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4780,7 +4780,7 @@
     },
     "t3-bilibili-c9c5238c43": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4801,7 +4801,7 @@
     },
     "t3-bilixiqu-f38ece2289": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4816,7 +4816,7 @@
     },
     "t3-biliych-ed860b214d": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -4831,7 +4831,7 @@
     },
     "t3-biliys-e401d5f97e": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -10288,7 +10288,7 @@
     },
     "t3-push_agent-f65b003f88": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -10609,7 +10609,7 @@
     },
     "t3-site-1865185199": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -10624,7 +10624,7 @@
     },
     "t3-site-1872ba6452": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -10771,7 +10771,7 @@
     },
     "t3-site-2d68b6a08d": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -10828,7 +10828,7 @@
     },
     "t3-site-31c35358c5": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -10963,7 +10963,7 @@
     },
     "t3-site-3b4e29e208": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -11440,7 +11440,7 @@
     },
     "t3-site-70727a4ade": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -11947,7 +11947,7 @@
     },
     "t3-site-9e36a3b7b4": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -12082,7 +12082,7 @@
     },
     "t3-site-b1da7ba5f8": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -12241,7 +12241,7 @@
     },
     "t3-site-c122ba163a": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -12682,7 +12682,7 @@
     },
     "t3-site-f0cedd14cc": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -13711,7 +13711,7 @@
     },
     "t3-webdav-87a5c13c8e": {
       "status": "ok",
-      "checked_at": "2026-12-30T08:30:36+00:00",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
       "selected_index": 0,
       "selected_feed_id": "wangerxiao",
       "active_base": null,
@@ -14135,6 +14135,441 @@
       "speed_mbps": 0.0,
       "score": 0.0,
       "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    "library-lib_4k_cinema": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_aikanbot": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_bianyuan": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_chabeihu": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_changzhang": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_clicli": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_duoduo": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_fantuan": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_guangsu": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_guazi": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_haima": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_hd_movie": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_hema": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_jinpai_py": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_juedui": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_lieshou": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_lingdu": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_mofang": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_nongmin": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_qiyou": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_ruoxi": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_toule": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_wangwang": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_wencai": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_xiaopingguo": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_yangshi": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_yueman": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "library-lib_yunduo": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": null,
+      "latency_ms": 0,
+      "speed_mbps": 0.0,
+      "speed_note": null,
+      "direct_play": false,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
+    },
+    "manual-sdzy": {
+      "status": "ok",
+      "checked_at": "2027-01-01T01:53:17.501108+00:00",
+      "selected_index": 0,
+      "selected_feed_id": "manual",
+      "active_base": "https://sdzyapi.com/api.php/provide/vod/",
+      "latency_ms": 1400,
+      "speed_mbps": 8.0,
+      "speed_note": null,
+      "direct_play": true,
+      "score": 1750.0,
+      "sample": null,
+      "healed": false,
+      "error": null
     }
   }
 }

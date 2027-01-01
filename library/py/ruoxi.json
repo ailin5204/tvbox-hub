@@ -1,0 +1,9 @@
+{
+  "name": "若惜影视",
+  "key": "lib_ruoxi",
+  "enabled": true,
+  "priority": 190,
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+}

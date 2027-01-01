@@ -1,0 +1,9 @@
+{
+  "name": "旺旺影视",
+  "key": "lib_wangwang",
+  "enabled": true,
+  "priority": 190,
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+}

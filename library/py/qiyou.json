@@ -1,0 +1,9 @@
+{
+  "name": "奇优动漫",
+  "key": "lib_qiyou",
+  "enabled": true,
+  "priority": 190,
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+}

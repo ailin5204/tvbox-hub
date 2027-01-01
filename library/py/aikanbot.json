@@ -1,0 +1,9 @@
+{
+  "name": "爱看机器人",
+  "key": "lib_aikanbot",
+  "enabled": true,
+  "priority": 190,
+  "searchable": 1,
+  "quickSearch": 1,
+  "filterable": 1
+}
