@@ -53,9 +53,9 @@ SITES = [
 ]
 
 CUSTOM_SITES = [
-    {"name": "瓜子影视", "api": "https://tvbox-hub.netlify.app/spider-api?site=guazi", "playable": True},
-    {"name": "文才影视", "api": "https://tvbox-hub.netlify.app/spider-api?site=wencai", "playable": True},
-    {"name": "厂长影视", "api": "https://tvbox-hub.netlify.app/spider-api?site=changzhang", "playable": True},
+    {"name": "瓜子影视", "api": "https://malinlin.pages.dev/spider-api?site=guazi", "playable": True},
+    {"name": "文才影视", "api": "https://malinlin.pages.dev/spider-api?site=wencai", "playable": True},
+    {"name": "厂长影视", "api": "https://malinlin.pages.dev/spider-api?site=changzhang", "playable": True},
 ]
 
 ADULT = re.compile(r"伦理|擦边|福利|成人|三级|情色|激情|美女|写真|主播|秀场|直播|黄色|午夜")
