@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-30T08:32:59+00:00",
+  "generated_at": "2027-01-01T01:53:18+00:00",
   "upstreams": [
+    {
+      "id": "manual-sdzy",
+      "key": "manual_sdzy",
+      "name": "闪电资源",
+      "api": "https://sdzyapi.com/api.php/provide/vod/",
+      "score": 1750.0,
+      "latency_ms": 1400,
+      "speed_mbps": 8.0,
+      "priority": 190
+    },
     {
       "id": "t1-itv_03-a44d5e691f",
       "key": "itv_03",

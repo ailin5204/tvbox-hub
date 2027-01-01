@@ -36,6 +36,20 @@ SITES = [
     {"name": "光速资源", "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/"},
     {"name": "最大影视", "api": "https://api.zuidapi.com/api.php/provide/vod/"},
     {"name": "优质资源", "api": "https://api.1080zyku.com/inc/api_mac10.php"},
+    {"name": "巨量4K", "api": "https://api.juliang.live/api/provide/vod/", "playable": True},
+    {"name": "淘片4K", "api": "https://taopianapi.com/cjapi/mc/vod/json.html", "playable": True},
+    {"name": "无尽ME", "api": "https://api.wujinapi.me/api.php/provide/vod/", "playable": True},
+    {"name": "豪华资源", "api": "https://hhzyapi.com/api.php/provide/vod/", "playable": True},
+    {"name": "红牛3", "api": "https://www.hongniuzy3.com/api.php/provide/vod/", "playable": True},
+    {"name": "红牛资源", "api": "https://www.hongniuzy2.com/api.php/provide/vod/", "playable": True},
+    {"name": "金鹰点播", "api": "https://jinyingzy.com/api.php/provide/vod/", "playable": True},
+    {"name": "虎牙资源", "api": "https://www.huyaapi.com/api.php/provide/vod/", "playable": True},
+    {"name": "金鹰资源", "api": "https://jyzyapi.com/api.php/provide/vod/", "playable": True},
+    {"name": "百度云", "api": "https://api.apibdzy.com/api.php/provide/vod/", "playable": True},
+    {"name": "闪电资源", "api": "https://sdzyapi.com/api.php/provide/vod/", "playable": True},
+    {"name": "牛牛点播", "api": "https://api.niuniuzy.me/api.php/provide/vod/", "playable": True},
+    {"name": "天涯资源", "api": "https://tyyszy.com/api.php/provide/vod/", "playable": True},
+    {"name": "无尽CC", "api": "https://api.wujinapi.cc/api.php/provide/vod/", "playable": True},
 ]
 ADULT = re.compile(r"伦理|擦边|福利|成人|三级|情色|激情|美女|写真|主播|秀场|直播|黄色|午夜")
 UA = {"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15"}
